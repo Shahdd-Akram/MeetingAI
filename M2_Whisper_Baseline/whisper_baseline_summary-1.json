@@ -1,0 +1,9 @@
+{
+  "model": "openai/whisper-small.en",
+  "num_test_clips": 2804,
+  "mean_WER": 0.46606215442537224,
+  "median_WER": 0.3333333333333333,
+  "total_processing_time_sec": 972.7877323627472,
+  "mean_processing_time_sec_per_clip": 0.3469285778754448,
+  "total_transcript_segments": 3147
+}
