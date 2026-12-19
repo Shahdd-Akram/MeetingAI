@@ -1,0 +1,404 @@
+[01:31.20 - 01:31.89] Speaker 1: okay.
+[01:52.68 - 01:53.14] Speaker 1: right.
+[01:58.04 - 02:02.61] Speaker 1: conceptual design meeting. right.
+[02:03.19 - 02:05.64] Speaker 1: okay, so...
+[02:09.18 - 02:18.44] Speaker 1: right, well, from the last meeting, i was trying to send you the minutes, but it didn't work out too well.
+[02:19.35 - 02:21.38] Speaker 1: maybe in sort of
+[02:23.39 - 02:26.80] Speaker 1: quick summary of the last meeting.
+[02:28.15 - 02:29.46] Speaker 1: quickly it gives you
+[02:32.91 - 02:34.84] Speaker 1: what we had.
+[02:35.64 - 02:39.51] Speaker 1: right, so
+[02:45.66 - 03:02.35] Speaker 1: right, so we had the fact that we were going to have the logo, the company logo in its colour scheme, cooperated on to the device, the remote device. we had made our decisions about
+[03:04.69 - 03:06.60] Speaker 1: decisions about
+[03:09.98 - 03:12.78] Speaker 1: the device itself is going to be simple to make it
+[03:14.02 - 03:17.51] Speaker 1: and then we'll just complete the project in time. we're gonna have...
+[03:18.04 - 03:28.00] Speaker 1: effectively two pages, the front page which had the features that the customers most wanted and then the backup features on the second page.
+[03:28.51 - 03:29.91] Speaker 1: so that it could
+[03:32.80 - 03:40.38] Speaker 1: meet the technical requirements and the customers will not have to look at them too often only as and when required.
+[03:44.11 - 03:48.72] Speaker 1: so basically what decisions have we made?
+[03:49.32 - 03:51.45] Speaker 1: have there been any changes?
+[03:52.04 - 03:53.63] Speaker 3: i think we will have a presentation again.
+[03:54.75 - 03:55.32] Speaker 3: and then
+[03:55.56 - 03:55.74] Speaker 3: 3
+[04:09.18 - 04:12.14] Speaker 3: see if i make this a little more smoothly in the last one.
+[04:48.06 - 04:49.95] Speaker 3: okay, let's get started.
+[04:53.38 - 04:56.97] Speaker 3: basically, the, for the, let's click back,
+[04:58.56 - 05:28.17] Speaker 3: for the components design. next step is basically the way the remote is going to work is still the same idea as before. we still have the user interface, which is all the buttons we're going to incorporate. then there is a chip and still the sender. so yes, this is that, including the power supply as well. i'll go into my findings in each of these areas. first in the power supply, we have the
+[05:28.17 - 05:31.55] Speaker 3: option of just the standard battery.
+[05:32.30 - 05:34.67] Speaker 3: there's a dynamo.
+[05:35.22 - 05:43.20] Speaker 3: if you think of the old torches which you wind up, there's a kinetic
+[05:43.73 - 05:53.91] Speaker 3: option which said if you've seen those new watches which you kind of you power up by waving around and it just requires a small amount of movement which would mean the batteries wouldn't have to be replaced.
+[05:54.29 - 06:17.04] Speaker 3: option but i think that was going to cost a little more. and then the solar cells, there's a final option. for the buttons, we have an integrated push button which is, oh just to say all of these are supplied by real reaction. so i guess for the ease of quickness needs we should take them from at least one of these options.
+[06:18.20 - 06:32.85] Speaker 3: so if the buttons, there's an integrated push button, which i guess is just the same as the standard ones. it says it's similar to the button on the mouse for a normal, for like a modern computer. there's a scroll wheel.
+[06:33.89 - 06:39.57] Speaker 3: which is, you know the new mouse has just got like this intersection which you can scroll up and down which may be for the volume
+[06:40.82 - 06:54.41] Speaker 3: do that. one issue for the buttons is depending on which material we use, if we use rubber buttons then it requires a rubber case. so we have to go into consideration. moving on to the
+[06:55.75 - 06:56.68] Speaker 1: do we know?
+[06:57.04 - 07:13.96] Speaker 3: that's on the next section. i think there wasn't too much difference in the cast, but it relates to the actual buttons, but it does affect the printed circuit board, which is the next section. basically for the circuit board, which is the middle, let's just see up there on the chip side,
+[07:14.88 - 07:32.23] Speaker 3: the actual workings of the remote. the firm supplies are simple, irregular and an advanced circuit board and there's different prices according to each. so if we got the scroll wheel for one of the buttons that would require a slightly more advanced circuit
+[07:32.96 - 07:35.90] Speaker 3: we just had a standard push button.
+[07:37.03 - 07:44.41] Speaker 3: one final thing, we came over for some information on the speech recognition. there's a small unit available through the company.
+[07:44.96 - 08:05.02] Speaker 3: which obviously would be an extra cost but it wouldn't affect the size of the remote too much and i guess that would require more advanced circuit boards so there is an extra price in that sense. there is an extra cost in that sense. i'm going to my personal preferences. i thought possibly for power we could use kinetic.
+[08:05.83 - 08:06.93] Speaker 3: which is the
+[08:06.93 - 08:25.97] Speaker 3: idea of the watches, you move the remote around to power it up and this would avoid the batteries running out having to replace batteries and such. for the buttons, i thought we'd probably get away with just having the standard push buttons rather than the scroll wheel.
+[08:27.22 - 08:41.93] Speaker 3: and for the circuit board, again, depends on which features we want in the actual remote. so if we wanted the scroll wheel and wanted the voice recognition, then we'd have to get a more costly circuit board. and that's it.
+[08:47.33 - 08:47.57] Speaker 1: okay.
+[08:52.88 - 08:54.86] Speaker 1: we're going for the
+[08:55.47 - 09:02.18] Speaker 3: it kind of depends if we can have a speech recognition we'd have to probably get in advance when i'm
+[09:03.27 - 09:04.81] Speaker 3: but i don't know so that is something
+[09:05.86 - 09:06.33] Speaker 2: for
+[09:06.92 - 09:09.28] Speaker 3: last but not least, decision follows.
+[09:10.66 - 09:12.01] Speaker 1: so we're able to make that
+[09:13.16 - 09:13.79] Speaker 1: sense that
+[09:14.33 - 09:15.25] Speaker 1: this is the point.
+[09:18.09 - 09:19.71] Speaker 1: would it not be best to
+[09:20.48 - 09:29.73] Speaker 1: rather than, i mean, one way is to do each of the presentations and then make decisions going back to the various presentations as they were. the other way would be to do the
+[09:30.47 - 09:32.62] Speaker 1: and then make the decision at that point in time.
+[09:34.50 - 09:36.16] Speaker 4: better one to discuss it straight away.
+[09:36.83 - 09:41.08] Speaker 1: because at that point, then you've got the details up there. so if we wanted to know, for instance, that.
+[09:41.72 - 09:41.96] Speaker 1: you
+[09:42.87 - 09:47.84] Speaker 1: the scrofia required the regular and what required advance.
+[09:48.28 - 09:53.44] Speaker 1: see that down and we could make the decision at that point in time and then that would be the end of that issue.
+[09:54.32 - 09:55.29] Speaker 1: makes sense.
+[09:56.57 - 09:58.79] Speaker 4: a lot of the information there, it might not be very clear.
+[10:01.73 - 10:02.03] Speaker 4: yes.
+[10:02.64 - 10:03.70] Speaker 4: the plug it back into yours.
+[10:04.34 - 10:05.12] Speaker 3: umm...
+[10:06.17 - 10:10.10] Speaker 3: okay, so yeah, um, yeah, we should quickly play it.
+[10:18.82 - 10:22.91] Speaker 3: as i say, it only specified that we need a more advanced circuit board for the scroll wheel
+[10:24.05 - 10:27.04] Speaker 3: recognition came as a set of pieces of information.
+[10:27.74 - 10:29.49] Speaker 1: the screw required the regulars
+[10:29.88 - 10:31.43] Speaker 3: if you let down them...
+[10:31.68 - 10:32.51] Speaker 1: hm.
+[10:32.80 - 10:39.86] Speaker 3: this is the speed of the bomb which i've highlighted but the score requires a minimally irregular chip which is in a higher price range.
+[10:44.35 - 10:46.46] Speaker 1: chip, the display requirement advanced chip.
+[10:49.92 - 10:51.44] Speaker 3: and the lab here
+[10:53.52 - 10:53.98] Speaker 1: okay.
+[10:55.22 - 10:58.68] Speaker 3: and note that the push button just requires a simple chip so that would keep the
+[11:00.68 - 11:00.98] Speaker 4: yeah, and if
+[11:01.81 - 11:10.26] Speaker 4: sexy. i think a scroll wheel is maybe a bit kind of bulky. i've got pictures, well i've seen pictures, really kind of sticking off the side a bit.
+[11:13.13 - 11:14.32] Speaker 3: simple push-button and that
+[11:16.00 - 11:24.01] Speaker 1: long for okay so prince of the world is
+[11:30.05 - 11:32.96] Speaker 2: should we go for the simple one?
+[11:33.19 - 11:33.60] Speaker 4: yes.
+[11:37.03 - 11:38.05] Speaker 3: recognition.
+[11:38.65 - 11:45.32] Speaker 3: it was basically what we said before, the idea that you were recording a set message and then it picks up that message.
+[11:46.46 - 11:47.17] Speaker 3: of a pi sg.
+[11:47.71 - 12:01.13] Speaker 3: so it is basically the concept we discussed before. but then we don't know for sure whether it was requiring more complicated circuit board. i'm guessing it would, but i've just got the depth of information. maybe we should go on what we're saying or not, rather than.
+[12:01.92 - 12:08.42] Speaker 1: so we go for the simple push button. so effectively we're going for the simple printed circuit board, are we? or are we going for the regular?
+[12:09.92 - 12:12.62] Speaker 3: if it's just the push button, then it just needs a simple second
+[12:13.76 - 12:14.22] Speaker 1: but
+[12:15.84 - 12:25.27] Speaker 1: is there any other, i mean, okay, that's true for the, for, for that element, but we have to take all elements into consideration.
+[12:25.93 - 12:28.62] Speaker 1: and so if there is one element that requires
+[12:29.56 - 12:32.63] Speaker 1: more expensive one or say the regular one.
+[12:33.13 - 12:35.24] Speaker 1: advance then that would have to be the same for all of
+[12:37.88 - 12:43.05] Speaker 2: we need to find out what circuit board that requires. maybe we need to make a decision.
+[12:45.06 - 12:51.23] Speaker 4: that. it doesn't seem to send out a signal to the tele, it's like a power to just
+[12:57.45 - 12:59.98] Speaker 3: we'd have a simple circuit board and that would be an extra.
+[13:01.97 - 13:07.81] Speaker 4: perform any of the remote functions with it because the example that they've given me is good morning coffee machine good morning
+[13:08.92 - 13:10.34] Speaker 4: useful to see like where are your
+[13:11.28 - 13:12.23] Speaker 4: i am.
+[13:15.13 - 13:16.09] Speaker 4: one.
+[13:16.53 - 13:17.10] Speaker 1: okay.
+[13:17.44 - 13:17.62] Speaker 3: yeah.
+[13:17.94 - 13:22.45] Speaker 3: yeah, that makes sense. so we'd stick with a simple circuit board and then think of the speech recognition as next.
+[13:23.56 - 13:23.63] Speaker 3: you
+[13:24.86 - 13:25.00] Speaker 1: little
+[13:26.17 - 13:26.75] Speaker 1: haha
+[13:28.01 - 13:31.04] Speaker 1: simple circuit board, simple push button.
+[13:34.23 - 13:35.38] Speaker 1: okay...
+[13:39.52 - 13:40.47] Speaker 1: power supply.
+[13:40.82 - 13:45.45] Speaker 3: i thought so just for ease and arming to replace the batteries.
+[13:47.56 - 13:49.57] Speaker 1: and how does it get charged up?
+[13:50.08 - 14:00.15] Speaker 3: is um... you were exposed to have some kind of bull bangs inside some someone watches which you you can review shake to power that
+[14:01.03 - 14:02.55] Speaker 3: inside powers up
+[14:03.93 - 14:06.52] Speaker 3: move the remote around a little bit and then that powers it up to use it.
+[14:07.61 - 14:14.03] Speaker 1: so the speech recognition was, are we going for a speech recognition? no, because that required the advanced.
+[14:14.32 - 14:16.69] Speaker 4: i think it would be helpful to find it.
+[14:17.11 - 14:17.28] Speaker 4: thank you.
+[14:19.36 - 14:21.61] Speaker 3: didn't affect the circuit board, it just affected.
+[14:22.99 - 14:23.32] Speaker 3: calling
+[14:25.39 - 14:26.68] Speaker 1: requires advanced
+[14:27.87 - 14:29.74] Speaker 3: yeah, that's what i thought, but maybe it doesn't.
+[14:34.51 - 14:35.58] Speaker 1: you reckon then
+[14:39.64 - 14:43.75] Speaker 1: and so we would want it in as an extra because it doesn't appear to cost too much.
+[14:48.34 - 14:48.89] Speaker 3: okay, so
+[14:52.30 - 14:53.95] Speaker 1: it wouldn't really cost anymore would it?
+[14:55.51 - 14:56.59] Speaker 4: just check what it said.
+[15:00.72 - 15:07.01] Speaker 4: actually i don't think it really says anything about the cost but it says that it's already in the coffee machines.
+[15:08.43 - 15:09.13] Speaker 4: it's already
+[15:09.59 - 15:10.94] Speaker 3: who would cast extroverts?
+[15:12.00 - 15:15.00] Speaker 3: maybe we'll find out how much that does cost.
+[15:16.37 - 15:19.79] Speaker 1: change on everything at the last minute.
+[15:29.73 - 15:36.22] Speaker 4: okay, so very brief presentation.
+[15:38.34 - 15:43.26] Speaker 4: from looking at the remotes out there at the minute none of them are particularly sleek and sexy.
+[15:43.95 - 15:57.36] Speaker 4: i haven't actually got the examples of the scroll button there, but there's some curved cases that you can see, a range of sizes. all of them have quite a lot of buttons here. they seem to just have the rubber buttons.
+[15:58.83 - 15:59.44] Speaker 4: some movies.
+[16:00.50 - 16:00.88] Speaker 4: sonny?
+[16:01.21 - 16:02.26] Speaker 4: it just seems to be skipping on
+[16:04.17 - 16:04.81] Speaker 1: and try and get it.
+[16:06.47 - 16:07.82] Speaker 3: can then go into a previous slide.
+[16:08.32 - 16:08.94] Speaker 4: oh, it's all right.
+[16:12.85 - 16:19.90] Speaker 4: some of the remotes i looked at, one of the models that did actually have voice recognition where you could
+[16:21.00 - 16:36.72] Speaker 4: where it was connected to the remote control functions and it was quite a swish model where it can control four devices, tv, cable, satellite, video, dvd, audio. so that's a bit of competition there.
+[16:37.89 - 16:43.52] Speaker 4: i mean maybe it's better not to try and compete with that sort of thing and just to market it as a completely different
+[16:44.61 - 16:45.68] Speaker 4: like different viewpoint.
+[16:46.80 - 16:55.11] Speaker 4: finding your lost control rather than trying to compete with the functions. the scroll buttons, as you've already mentioned,
+[16:56.29 - 17:04.22] Speaker 4: there's examples of those, but they don't look as sleek as other models. and there's no real advantage, and because it impacts on
+[17:06.00 - 17:06.85] Speaker 4: in the price.
+[17:08.80 - 17:09.71] Speaker 1: the scroll buttons.
+[17:10.39 - 17:15.08] Speaker 4: there was a specialist type of reward that we could think about.
+[17:16.88 - 17:28.54] Speaker 4: there was children's remote where they just had a very limited range of buttons and they were bright and colourful and you could programme them so that they could only look at certain channels.
+[17:29.99 - 17:31.92] Speaker 4: but i don't know if that's really in our field.
+[17:33.44 - 17:35.40] Speaker 3: the biggest market and maybe not a bit.
+[17:36.79 - 17:38.85] Speaker 3: was it specified that we went for the biggest?
+[17:39.18 - 17:42.59] Speaker 1: well, to go for the international market rather than a local market.
+[17:42.94 - 18:06.20] Speaker 1: wouldn't necessarily preclude. the one thing that you can often do with products is you can make small modifications. you have your basic model which you would sell at whatever and then you could have additional features in you know like a you have model 1, model 2 and model 3 and therefore you can subdivide your market up but that's really what you're feeling.
+[18:08.47 - 18:11.97] Speaker 3: the children's remote should be like a next step, but maybe hasn't been for hours before.
+[18:12.65 - 18:25.61] Speaker 1: add on for an extra package. but on this basic one, i'm reckoning that we're going for the basic model to be discussed here and that you would have for future reference the possibility of adding in extra features, extra
+[18:27.36 - 18:27.46] Speaker 1: to
+[18:29.20 - 18:30.52] Speaker 1: specialist market.
+[18:31.60 - 18:32.99] Speaker 4: okay.
+[18:36.54 - 18:36.65] Speaker 4: to
+[18:39.49 - 18:44.37] Speaker 4: i think because there's already a very good voice recognition technology out there.
+[18:45.52 - 18:49.06] Speaker 4: might not cover the same functions that the leading brands do.
+[18:49.75 - 18:53.01] Speaker 4: market it as a finder function.
+[18:53.71 - 18:57.04] Speaker 1: the finder function rather than as a speech function to
+[18:59.94 - 19:06.21] Speaker 3: going for the international market that some maybe older people might not like the speech recognition.
+[19:07.31 - 19:07.98] Speaker 3: so
+[19:10.68 - 19:11.54] Speaker 3: it would make it quite
+[19:13.74 - 19:15.87] Speaker 3: as these keeps it fairly simple and then
+[19:16.90 - 19:17.15] Speaker 4: mm-hmm.
+[19:18.06 - 19:22.04] Speaker 4: yeah, because i think you program this one yourself, like,
+[19:23.60 - 19:24.54] Speaker 4: want to your question.
+[19:26.28 - 19:30.30] Speaker 2: yeah and ours is quite a cheap device so i don't know how much we'll be able to put into it.
+[19:30.74 - 19:31.07] Speaker 2: yeah.
+[19:32.29 - 19:35.91] Speaker 1: finder feature rather than a voice recognition.
+[19:37.91 - 19:38.51] Speaker 4: else comes up
+[19:39.02 - 19:41.45] Speaker 1: and you're talking about scroll buttons.
+[19:41.71 - 19:47.63] Speaker 4: yeah, i think we've decided that it's going to increase the cost and
+[19:49.94 - 19:52.12] Speaker 4: and it's going to decrease from the slickness of it.
+[19:52.38 - 19:54.98] Speaker 1: alright so we're just going to have the rubber button.
+[19:56.69 - 20:05.44] Speaker 4: and just to be aware that there are kind of specialist functions and specialist remotes, but we probably don't want to focus on those, like such as the
+[20:06.46 - 20:08.05] Speaker 1: so not to be focused.
+[20:09.55 - 20:25.74] Speaker 4: there was a mention just as kind of a warning about button design just to avoid ambiguity. so it gave the example of say your volume buttons for up and down that might both have a v on for volume.
+[20:27.06 - 20:28.69] Speaker 4: let's think how they did this.
+[20:30.35 - 20:31.04] Speaker 1: good en...
+[20:33.39 - 20:37.58] Speaker 1: 180 degrees and never up and down and upside down v.
+[20:40.78 - 20:43.00] Speaker 1: whereas the one underneath which see the volume going down.
+[20:43.64 - 20:56.74] Speaker 4: i think the thing was that if you decide to do this, to have triangular buttons, somebody might look at this one and see, oh well this triangular button is pointing up, and that's the first thing that they see.
+[20:59.09 - 21:01.09] Speaker 4: i will know, they might see...
+[21:02.72 - 21:03.94] Speaker 4: yeah, the mates see this pointing
+[21:05.32 - 21:09.40] Speaker 4: right, that's going to turn the volume down, whereas the actual button's pointing
+[21:10.60 - 21:11.50] Speaker 4: to turn the button off.
+[21:14.02 - 21:16.66] Speaker 4: what you put on the buttons and be careful of the shape that you make.
+[21:17.44 - 21:18.83] Speaker 4: might be kind of too
+[21:22.06 - 21:26.52] Speaker 3: maybe we can have volume written on the side and then up and down on the buttons themselves.
+[21:27.62 - 21:27.88] Speaker 1: it up.
+[21:28.64 - 21:33.08] Speaker 1: and volume... volume up down
+[21:35.28 - 21:41.74] Speaker 1: and because the idea was to have limited it was to have sizable amount of information only
+[21:43.11 - 21:43.19] Speaker 1: of
+[21:44.67 - 21:46.21] Speaker 1: because there was 16 buttons, wasn't it?
+[21:46.85 - 21:46.92] Speaker 1: subs by www.zeoranger.co.uk
+[21:47.75 - 21:48.32] Speaker 3: not too many.
+[21:51.48 - 21:54.59] Speaker 4: and i think that's all i had to say for that.
+[21:56.82 - 21:57.18] Speaker 4: okay.
+[21:59.86 - 22:02.97] Speaker 4: so what was the decision on the design of the volume button?
+[22:03.88 - 22:04.59] Speaker 3: um...
+[22:07.42 - 22:10.24] Speaker 3: we are going to go through the design of all the buttons at the moment or we
+[22:11.95 - 22:13.43] Speaker 2: to say about possible design.
+[22:18.26 - 22:18.50] Speaker 2: cool.
+[22:32.55 - 22:36.54] Speaker 2: right, i've been looking at some trends.
+[22:37.66 - 23:04.92] Speaker 2: in sort of basically fashion on top of doing the research into the remote control market. that's the one i talked about last time that we'd sort of asked people about remote controls and what was good about them, what was bad, what they used. and we've also been looking at sort of fashions and what people are wanting out of consumer goods at the moment. so we've had people in paris and milan watching the fashion
+[23:11.97 - 23:22.05] Speaker 2: so just to summarize, the most important things which came out of the remote control market investigation, the most important thing was that the things sort of look and felt fancy rather than just
+[23:23.49 - 23:28.71] Speaker 2: and second, there should be some technological innovation. and then third,
+[23:29.67 - 23:32.41] Speaker 2: less important than the other two that there should be an ease of use as well.
+[23:33.57 - 23:51.05] Speaker 2: and apparently, the fashion trends are that people want clothes and shoes and things with fruit and vegetables theme. the field of the material should be spongy, which is contrary to last year, apparently.
+[23:51.83 - 23:53.43] Speaker 2: it must have been not.
+[23:53.43 - 23:56.47] Speaker 2: so
+[23:58.42 - 24:03.31] Speaker 2: we need to emphasize the fancy design on our remote control.
+[24:04.24 - 24:28.32] Speaker 2: above all else, and then also try and add in technological innovation, which could be our sort of find a thing with a hand clap. and then we need to make it easy to use as a third priority. so perhaps fewer buttons and functions as we've discussed. and then maybe find a way to incorporate these trends so that we sort of capture people's imaginations.
+[24:28.77 - 24:48.92] Speaker 2: so maybe we could make the buttons shaped like fruit and veg, or the buttons could be spongy somehow. maybe we could make them out of rubber rather than sort of hard plastic. and then sort of even whackier than that, we could maybe have a fruit or vegetable shaped remote, say in the shape of a banana or something like that.
+[24:50.42 - 24:57.54] Speaker 2: right, so maybe a banana or a courgette or something.
+[24:59.91 - 25:11.86] Speaker 2: how far we actually want to go along and follow the trends? do you think the trends are particularly important for this type of gadget or do they not matter that much?
+[25:12.37 - 25:16.87] Speaker 4: i think if you start making the buttons fruit shaped it might make it more complicated to use.
+[25:17.14 - 25:22.57] Speaker 1: well you were just talking about you've got to be careful about how you shape your buttons because you can misdirect people on
+[25:24.03 - 25:29.88] Speaker 1: because people get cheesed off by having to read instructions, etc.
+[25:42.97 - 25:47.51] Speaker 1: button. that incorporates the trend whilst at the same time not confusing
+[25:48.90 - 25:50.94] Speaker 1: if you're looking for functionality.
+[25:51.48 - 25:55.28] Speaker 3: i guess maybe fruit and vegetables maybe pop in the moment but as we
+[26:00.14 - 26:05.18] Speaker 1: but okay, but you can incorporate that if you change all the
+[26:06.44 - 26:12.34] Speaker 1: then you've got the problem that this year's fruit and revenge, next year's, i was going to say animals are
+[26:14.88 - 26:18.04] Speaker 1: constantly changing your production schedule and you've got to make
+[26:18.61 - 26:19.98] Speaker 1: and everything else so that's not a good
+[26:21.81 - 26:27.02] Speaker 2: what the sort of time scale we're thinking of selling the product over is, i don't know.
+[26:27.08 - 26:32.11] Speaker 3: it just seems realistic that the remote control market isn't the kind of thing which takes in those kinds of
+[26:33.28 - 26:36.13] Speaker 3: to something which is maybe more universal.
+[26:36.68 - 26:36.93] Speaker 3: mm-hmm.
+[26:37.48 - 26:38.58] Speaker 4: as long as it's quite a syllable.
+[26:43.17 - 26:43.64] Speaker 3: us.
+[26:43.72 - 26:44.04] Speaker 3: yeah.
+[26:44.19 - 26:44.71] Speaker 1: on the
+[26:49.76 - 26:50.72] Speaker 1: well, yep.
+[26:51.12 - 26:53.47] Speaker 3: maybe saw the rapid design we could.
+[26:53.60 - 27:00.18] Speaker 1: was that in this sort of fashion sense? or the spongy feel was that sort of fashion it was, wasn't it?
+[27:02.51 - 27:05.05] Speaker 4: rubber cases as well as buttons.
+[27:05.30 - 27:05.62] Speaker 4: yeah.
+[27:06.84 - 27:07.02] Speaker 3: yeah.
+[27:07.74 - 27:08.22] Speaker 3: time
+[27:08.74 - 27:12.90] Speaker 4: and that you can make them curved or double curved and that would be the kind
+[27:14.14 - 27:16.69] Speaker 3: if you had rubber buttons then you had to have a rubber case.
+[27:19.21 - 27:27.31] Speaker 3: so if you use a rubber double curved case, then you must use rubber buttons. that's the way around. if you have the rubber case, then you have to have the rubber buttons to go with it.
+[27:28.36 - 27:29.42] Speaker 3: makes sense.
+[27:30.13 - 27:30.41] Speaker 3: right.
+[27:31.80 - 27:32.97] Speaker 1: require rubber
+[27:34.88 - 27:35.70] Speaker 4: what would never happen?
+[27:36.29 - 27:37.80] Speaker 4: you'll have everything rubber
+[27:38.54 - 27:47.87] Speaker 1: the main problem is how frequently do the fashions change because in essence in the production you want things to stay, you
+[27:48.73 - 27:51.09] Speaker 1: mint them out because if you've got
+[27:51.81 - 27:58.73] Speaker 1: fashion changes and that you're incorporating, then it means that your stock is
+[27:59.25 - 28:03.90] Speaker 1: you are stuck and therefore you are selling it or having to sell it at discounted rate which you wouldn't
+[28:04.50 - 28:11.40] Speaker 1: whereas if you kept the product the same but you could have a difference from year to year, it seems to me that you
+[28:12.38 - 28:17.47] Speaker 1: a fashion statement if you like, rather than changing the whole, getting
+[28:18.55 - 28:19.64] Speaker 1: just changing.
+[28:20.26 - 28:26.18] Speaker 1: one aspect like like the standby button or something like that and especially because then you could make it something
+[28:28.02 - 28:29.69] Speaker 3: the far east left with the logo on the
+[28:32.99 - 28:33.17] Speaker 1: today.
+[28:34.87 - 28:39.40] Speaker 1: you're obviously going to find it out fairly quickly when you move over to your kit modeling stage.
+[28:41.28 - 28:43.69] Speaker 1: how much, how much, how pliable as
+[28:47.72 - 28:52.65] Speaker 3: cases they've changed a bit of the fashion like the nokia phones where you could take the casing off the outside
+[28:53.19 - 28:57.36] Speaker 3: whether that would be too much to incorporate in production, whether that would just
+[29:01.82 - 29:03.92] Speaker 1: about changing
+[29:05.84 - 29:06.54] Speaker 1: changing
+[29:07.31 - 29:11.27] Speaker 3: the actual look from the outside, so the buttons would stay the same.
+[29:11.68 - 29:16.22] Speaker 3: general function of the remote was still the same but then you could change the way it looked
+[29:16.61 - 29:20.66] Speaker 4: yeah and then you could have, oh but you still would have to have the logo on every new
+[29:22.25 - 29:23.51] Speaker 4: pink cases for girls
+[29:26.85 - 29:31.17] Speaker 1: i mean that's effectively what they do with a mobile phone.
+[29:31.72 - 29:33.28] Speaker 1: and blue, some in red, some in
+[29:33.99 - 29:36.10] Speaker 1: and blacker, you know.
+[29:36.60 - 29:41.91] Speaker 1: you want as long as it's black.
+[29:41.94 - 29:43.52] Speaker 3: there's a possibility.
+[29:43.67 - 29:47.14] Speaker 4: but we are supposed to use the company colasco-mortow.
+[29:50.32 - 29:52.29] Speaker 4: it won't do both, but it might clash with sin.
+[29:52.94 - 30:05.28] Speaker 1: not necessarily because you could have your company or meant to be finishing up, you could have your company badge and low i mean a lot of computers for instance like like on the one you've
+[30:06.23 - 30:11.80] Speaker 1: it actually has a sort of stick on badge. so what you would, all you would really need.
+[30:12.41 - 30:14.29] Speaker 1: whether the case can be
+[30:14.83 - 30:21.26] Speaker 1: any color could be any color but that badge would then have to stick out on top of it so that
+[30:21.90 - 30:22.05] Speaker 1: in
+[30:23.37 - 30:25.37] Speaker 1: with a logo like that.
+[30:25.90 - 30:32.20] Speaker 1: because it's on a white background, the only color that it might not stick out so well on would be a white casing.
+[30:32.92 - 30:33.06] Speaker 1: because
+[30:33.76 - 30:39.43] Speaker 1: you're badging it. in fact, a lot of companies get somebody else to make them and literally just batch them themselves
+[30:40.49 - 30:41.43] Speaker 1: badge over the
+[30:42.56 - 30:49.28] Speaker 1: and in fact, the way they've got that there, even if you had that on a white, which is the predominant color of the windows.
+[30:49.81 - 30:52.78] Speaker 1: batch, you'd still be able to see it clearly.
+[30:53.67 - 30:54.27] Speaker 1: you know, white.
+[30:55.72 - 30:56.19] Speaker 1: product.
+[30:57.33 - 31:03.28] Speaker 3: big enough market to have this secondary market of selling the cases.
+[31:03.96 - 31:04.27] Speaker 4: no.
+[31:04.37 - 31:06.11] Speaker 4: what if it's for young people?
+[31:07.47 - 31:09.31] Speaker 4: phone generation.
+[31:09.76 - 31:12.86] Speaker 4: go down well. and the market research has been on that side of things, hasn't it?
+[31:13.18 - 31:18.22] Speaker 2: yeah, i mean, people say that it's the look. they want a fancy looking thing, but i'm...
+[31:19.49 - 31:30.53] Speaker 2: yeah, i'm not convinced on whether having changeable covers would be something that people would buy into. i think with the mobiles, it's a communication device people see you with it all about.
+[31:30.75 - 31:30.97] Speaker 2: yeah.
+[31:32.49 - 31:32.88] Speaker 2: do a
+[31:36.87 - 31:39.81] Speaker 4: if we just went for one colour of the red.
+[31:41.21 - 31:47.44] Speaker 1: change case, color and we're sort of saying no to that
+[31:48.05 - 31:53.02] Speaker 4: do we decide on the rubber case? the spoons you feel, or did we think that that might go as a trend?
+[31:53.73 - 32:00.11] Speaker 2: well, it was different last year, the trend was different last year apparently, it was not a spudgy field, but
+[32:02.08 - 32:05.12] Speaker 2: i don't know whether the trend will change. i don't know whether it's from those things that
+[32:06.57 - 32:12.14] Speaker 2: like sort of having all fruit shaped keys that probably would go out of fashion very quickly.
+[32:13.18 - 32:15.95] Speaker 2: fact that it was a rubber case is probably less less
+[32:17.89 - 32:20.12] Speaker 2: gonna end up hating in a year.
+[32:21.85 - 32:22.06] Speaker 1: well
+[32:22.93 - 32:26.14] Speaker 1: fashion trends like that, you'd have to have interchangeable cases.
+[32:26.92 - 32:28.06] Speaker 1: so that you could
+[32:28.75 - 32:29.25] Speaker 1: because otherwise
+[32:29.77 - 32:32.49] Speaker 1: to buy a complete new remote rather than just a case.
+[32:32.89 - 32:33.13] Speaker 3: mm.
+[32:33.28 - 32:38.85] Speaker 3: anyway, this seems to make sense that we just maybe stick with the standard rubber case and then have the standard rubber buttons as well.
+[32:41.20 - 32:46.63] Speaker 4: about the curvature of the case. it's flat, it's single curved and it's double curved.
+[32:47.33 - 32:48.08] Speaker 3: um...
+[32:49.33 - 32:49.81] Speaker 4: exactly
+[32:51.38 - 32:56.22] Speaker 3: like this anymore static feel the double curve when you require us to perform miracles with
+[33:01.88 - 33:05.14] Speaker 2: when he said double curved, what exactly does that mean?
+[33:05.16 - 33:06.38] Speaker 4: i'm not exactly
+[33:08.86 - 33:09.51] Speaker 4: i'll show you.
+[33:11.98 - 33:14.40] Speaker 4: the remotes that i've got. see how uh
+[33:15.62 - 33:16.50] Speaker 4: let's just get a lot bigger.
+[33:18.05 - 33:20.21] Speaker 4: see how the one...
+[33:24.75 - 33:28.14] Speaker 1: one thing to consider is that in some ways you want
+[33:30.34 - 33:36.84] Speaker 1: standard case it means they can all fit together on top of each other therefore for storage purposes and shops and the like and it makes it easier you can
+[33:38.64 - 33:45.87] Speaker 1: whereas if you do fancy things with it, you then got to put it in a packaging box that does that.
+[33:46.90 - 33:51.65] Speaker 1: and the cost of packaging could be quite important vis-a-vis the total cost of the
+[33:53.74 - 33:57.83] Speaker 3: so we should go through quickly and just work out what we've decided on.
+[34:00.96 - 34:01.87] Speaker 4: very clear up there.
+[34:02.48 - 34:04.15] Speaker 4: some of them have got bulges.
+[34:05.16 - 34:05.50] Speaker 4: and
+[34:06.34 - 34:11.78] Speaker 4: where there's a curve there. i don't know if a double curve is maybe it comes up.
+[34:12.77 - 34:13.84] Speaker 2: i was trying to work out.
+[34:14.98 - 34:15.16] Speaker 2: but
+[34:16.72 - 34:18.01] Speaker 4: if you've got curves in there.
+[34:18.32 - 34:18.48] Speaker 4: so
+[34:18.81 - 34:22.13] Speaker 1: so you want to go for curves, more curves?
+[34:24.70 - 34:26.78] Speaker 1: meeting in about a minute or so.
+[34:26.84 - 34:27.08] Speaker 1: yeah.
+[34:27.19 - 34:27.32] Speaker 1: okay.
+[34:28.20 - 34:28.89] Speaker 4: just
+[34:29.45 - 34:30.15] Speaker 3: single kid.
+[34:31.41 - 34:33.84] Speaker 1: curved or double curved to its single curve.
+[34:34.02 - 34:37.00] Speaker 3: so did we decide on the kinetic power supply?
+[34:39.93 - 34:40.65] Speaker 3: umm...
+[34:44.21 - 34:45.16] Speaker 4: and the rubber push
+[34:45.95 - 34:46.75] Speaker 4: yes.
+[34:48.44 - 34:49.69] Speaker 2: of a buttons in case.
+[34:51.57 - 34:55.66] Speaker 4: and we don't really know much about the class scheme on logo yet, do we?
+[34:57.54 - 35:03.58] Speaker 3: yeah, we'll still have the... are we gonna go for the simple circuit board just to keep the cast stamp? i think we can.
+[35:04.60 - 35:06.14] Speaker 3: anything too complicated keeping that
+[35:07.59 - 35:10.96] Speaker 4: and the voice recognition, we're going to use that car word just to find it.
+[35:14.28 - 35:18.78] Speaker 3: you could always decide against it if something comes up. that's just something to leave out.
+[35:21.08 - 35:26.12] Speaker 2: ok. and then are we going for sort of one button?
+[35:29.28 - 35:33.18] Speaker 4: you wouldn't do too much harm in a couple of years. what sort of shape do you want?
+[35:35.01 - 35:35.28] Speaker 1: i
+[35:36.47 - 35:39.14] Speaker 1: feel buttons as well, have we?
+[35:39.75 - 35:40.38] Speaker 1: was that
+[35:40.47 - 35:41.58] Speaker 2: that's rubber buttons.
+[35:41.82 - 35:41.88] Speaker 2: have
+[35:42.80 - 35:44.83] Speaker 1: it's not really spongy feel buttons. it's just rubber.
+[35:48.95 - 35:50.94] Speaker 1: and the standby button is going to be different.
+[35:51.29 - 35:52.08] Speaker 2: yeah, okay.
+[35:53.56 - 35:59.89] Speaker 4: i think an apple would be a good recognisable shape if you start getting into kind of aubergines and things again.
+[36:01.70 - 36:03.05] Speaker 1: what shape are we making the standby
+[36:04.74 - 36:05.22] Speaker 1: apple.
+[36:06.65 - 36:07.22] Speaker 4: should we vote on it?
+[36:10.78 - 36:11.55] Speaker 2: quite a big one as well.
+[36:15.71 - 36:16.12] Speaker 4: be red
+[36:16.96 - 36:18.41] Speaker 2: could be right up. yeah.
+[36:19.65 - 36:20.75] Speaker 2: i don't mind.
+[36:20.82 - 36:21.16] Speaker 2: already
+[36:22.81 - 36:26.24] Speaker 4: we want to incorporate a bit of colour if we can, once we find out.
+[36:27.52 - 36:31.52] Speaker 3: are you going to work on keeping the best in design quite simple?
+[36:32.95 - 36:34.72] Speaker 3: just working out what we're gonna do for the next time.
+[36:35.98 - 36:36.26] Speaker 3: mm-hmm.
+[36:36.52 - 36:37.08] Speaker 3: um...
+[36:37.81 - 36:38.45] Speaker 4: yeah.
+[36:39.97 - 36:41.16] Speaker 4: yeah, that seems pretty history.
+[36:42.22 - 36:46.83] Speaker 4: because most of them will just be kind of mainly circular or like very plain.
+[36:46.99 - 36:47.63] Speaker 1: okay.
+[36:47.64 - 36:47.79] Speaker 1: the
+[36:49.88 - 36:50.32] Speaker 1: okay.
+[36:53.21 - 36:54.53] Speaker 1: sorry, what was that last thing again?
+[36:56.24 - 36:57.77] Speaker 4: the shape of the button symbol.
+[36:59.09 - 37:02.97] Speaker 1: i don't know why you have much option on that. i thought you were going for a single curve.
+[37:04.98 - 37:06.70] Speaker 4: shape of the buttons.
+[37:07.25 - 37:08.49] Speaker 1: alright.
+[37:08.98 - 37:13.34] Speaker 3: and just keeping the labeling of them fairly simple as possible.
+[37:14.72 - 37:16.30] Speaker 3: fairly sort of self-explanatory.
+[37:16.95 - 37:19.22] Speaker 1: no, so the shape of buttons, simple.
+[37:28.42 - 37:30.52] Speaker 1: okay, so
+[37:31.30 - 37:37.89] Speaker 1: that's that i guess. would you now go away and get these things sorted out? i guess you two are on plasticine duty or
+[37:40.01 - 37:42.22] Speaker 1: okay, so, um...
+[37:46.58 - 37:47.40] Speaker 3: till the end.
+[37:48.10 - 37:50.29] Speaker 2: looks like it.
+[37:52.61 - 37:53.36] Speaker 1: okay
