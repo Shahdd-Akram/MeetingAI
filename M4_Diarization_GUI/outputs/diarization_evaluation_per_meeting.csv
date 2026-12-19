@@ -1,0 +1,9 @@
+meeting_id,num_ref_clips,num_ref_speakers,num_pred_speakers,num_windows,num_merged_turns,num_aligned_transcript_segments,total_ref_speech_sec,matched_overlap_sec,time_weighted_agreement,ref_coverage_agreement,clip_level_accuracy,speaker_mapping,processing_time_sec
+ES2004a,192,4,4,695,180,209,579.26,558.19,0.9736,0.9636,0.8229,"{""Speaker 4"": ""A"", ""Speaker 2"": ""B"", ""Speaker 3"": ""C"", ""Speaker 1"": ""D""}",72.78
+ES2004b,350,4,4,2100,333,390,1670.04,1646.53,0.9902,0.9859,0.8857,"{""Speaker 4"": ""A"", ""Speaker 1"": ""B"", ""Speaker 3"": ""C"", ""Speaker 2"": ""D""}",204.65
+ES2004c,382,4,4,2030,345,427,1641.89,1623.41,0.9958,0.9887,0.8848,"{""Speaker 4"": ""A"", ""Speaker 1"": ""B"", ""Speaker 3"": ""C"", ""Speaker 2"": ""D""}",193.54
+ES2004d,449,4,4,1614,425,478,1319.82,1287.9,0.9844,0.9758,0.8775,"{""Speaker 2"": ""A"", ""Speaker 1"": ""B"", ""Speaker 4"": ""C"", ""Speaker 3"": ""D""}",167.94
+ES2014a,143,4,4,920,199,187,732.02,621.2,0.8533,0.8486,0.7133,"{""Speaker 1"": ""A"", ""Speaker 2"": ""B"", ""Speaker 4"": ""C"", ""Speaker 3"": ""D""}",88.49
+ES2014b,363,4,4,1920,333,419,1548.55,1523.87,0.9902,0.9841,0.8843,"{""Speaker 1"": ""A"", ""Speaker 3"": ""B"", ""Speaker 4"": ""C"", ""Speaker 2"": ""D""}",195.34
+ES2014c,368,4,4,1850,340,404,1497.89,1476.36,0.9917,0.9856,0.8804,"{""Speaker 1"": ""A"", ""Speaker 3"": ""B"", ""Speaker 4"": ""C"", ""Speaker 2"": ""D""}",196.4
+ES2014d,557,4,4,2332,578,633,1909.79,1840.82,0.9705,0.9639,0.8941,"{""Speaker 1"": ""A"", ""Speaker 4"": ""B"", ""Speaker 3"": ""C"", ""Speaker 2"": ""D""}",228.41
