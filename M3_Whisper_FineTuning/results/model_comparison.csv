@@ -1,0 +1,3 @@
+model,num_test_clips,mean_WER,median_WER,corpus_WER,total_processing_time_sec,mean_processing_time_sec_per_clip,total_transcript_segments,vad_fallback_count,gpu
+whisper_baseline_retest,2804,0.46606215442537224,0.3333333333333333,0.29812321619050364,896.3516034520289,0.31966890280029564,3147,3,Tesla T4
+whisper_finetuned,2804,0.17979368445028915,0.045454545454545456,0.10750425231354686,1122.7927317950207,0.40042536797254663,3147,3,Tesla T4
