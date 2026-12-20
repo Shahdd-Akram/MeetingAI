@@ -252,6 +252,7 @@ class ECAPASpeakerDiarizer:
             turns=turns,
             window_assignments=win_assignments,
             num_windows=len(windows),
-            effective_num_speakers=effective_k,
+            effective_num_speakers=len({turn.speaker for turn in turns}),
             embeddings_normalized=emb_norm,
         )
+

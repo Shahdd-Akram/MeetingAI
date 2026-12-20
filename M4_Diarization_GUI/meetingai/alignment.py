@@ -49,6 +49,41 @@ def compute_overlap(a_start: float, a_end: float, b_start: float, b_end: float) 
     return max(0.0, min(a_end, b_end) - max(a_start, b_start))
 
 
+def speaker_conditioned_chunks(speech_intervals, speaker_turns: Sequence[SpeakerTurn], max_sec: float = 30.0) -> List[SpeakerTurn]:
+    """Partition VAD speech by diarized boundaries before ASR; preserve uncovered speech as Unknown."""
+    if max_sec <= 0:
+        raise ValueError("max_sec must be positive")
+    turns = sorted(speaker_turns, key=lambda t: (t.start, t.end))
+    if any(a.end > b.start + 1e-6 for a, b in zip(turns, turns[1:])):
+        raise ValueError("Speaker turns must be non-overlapping")
+    result: List[SpeakerTurn] = []
+
+    def append(speaker: str, start: float, end: float) -> None:
+        while end - start > 1e-6:
+            stop = min(start + max_sec, end)
+            result.append(SpeakerTurn(speaker, start, stop))
+            start = stop
+
+    for interval in sorted(speech_intervals, key=lambda x: x.start):
+        cursor = float(interval.start)
+        end = float(interval.end)
+        for turn in turns:
+            if turn.end <= cursor:
+                continue
+            if turn.start >= end:
+                break
+            start = max(cursor, turn.start)
+            if start > cursor + 1e-6:
+                append("Unknown", cursor, start)
+            stop = min(end, turn.end)
+            if stop > start:
+                append(turn.speaker, start, stop)
+                cursor = stop
+        if end > cursor + 1e-6:
+            append("Unknown", cursor, end)
+    return result
+
+
 def align_transcript_with_speakers(
     transcript_segments: Sequence[TranscriptSegment],
     speaker_turns: Sequence[SpeakerTurn],
@@ -57,7 +92,7 @@ def align_transcript_with_speakers(
     """
     Assign each ASR segment to the speaker turn with maximum timestamp overlap.
     Preserves strict chronological order. If no turn overlaps (e.g., tiny rounding gap),
-    falls back to the temporally nearest speaker turn, or 'Speaker 1' if turns are empty.
+    marks the speaker Unknown rather than guessing a speaker identity.
     """
     if not transcript_segments:
         return []
@@ -74,7 +109,7 @@ def align_transcript_with_speakers(
         if not sorted_turns:
             aligned.append(
                 AlignedTranscriptEntry(
-                    speaker="Speaker 1",
+                    speaker="Unknown",
                     start=seg.start,
                     end=seg.end,
                     text=text,
@@ -96,16 +131,7 @@ def align_transcript_with_speakers(
                 speaker_overlaps.items(), key=lambda kv: (kv[1], kv[0])
             )
         else:
-            seg_mid = 0.5 * (seg.start + seg.end)
-            nearest_turn = min(
-                sorted_turns,
-                key=lambda t: min(
-                    abs(seg_mid - t.start),
-                    abs(seg_mid - t.end),
-                    abs(seg_mid - 0.5 * (t.start + t.end)),
-                ),
-            )
-            best_speaker = nearest_turn.speaker
+            best_speaker = "Unknown"
             best_overlap = 0.0
 
         aligned.append(
@@ -153,3 +179,4 @@ def export_aligned_txt(entries: Sequence[AlignedTranscriptEntry]) -> str:
             f"[{format_timestamp(e.start)} - {format_timestamp(e.end)}] {e.speaker}: {e.text}"
         )
     return "\n".join(lines)
+

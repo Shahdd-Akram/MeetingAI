@@ -1,0 +1,419 @@
+[00:57.32 - 00:59.00] Speaker 1: right
+[01:02.70 - 01:04.35] Speaker 1: so um
+[01:09.88 - 01:13.71] Speaker 1: so where's the powerpoint presentation
+[01:16.68 - 01:17.58] Speaker 1: sony
+[01:21.37 - 01:23.22] Speaker 1: i can show the powerpoint right
+[01:28.79 - 01:32.28] Speaker 2: right okay so
+[01:37.74 - 01:38.16] Unknown: right
+[01:41.50 - 01:43.51] Speaker 1: okay so we've got uh
+[01:48.67 - 01:52.16] Speaker 1: so we've got new project requirements um
+[01:56.20 - 02:05.40] Speaker 1: so basically we've got three things we've got forty minutes in which to uh for this meeting to uh to discuss the various options um
+[02:07.29 - 02:08.73] Speaker 1: three presentations
+[02:10.86 - 02:13.99] Speaker 3: that we have a i guess we have a presentation each so i've got one
+[02:14.52 - 02:14.65] Unknown: okay
+[02:16.17 - 02:25.17] Speaker 1: that's nice to know one from each of you um new project requirements um so do we want to do the presentation first or do we want to um
+[02:27.41 - 02:33.00] Speaker 1: w i i got um if you use or or three things basically um
+[02:33.79 - 02:38.19] Speaker 1: relating to remote being only for t.v. we discussed that last
+[02:39.29 - 02:39.47] Unknown: and i
+[02:40.09 - 02:44.07] Speaker 1: that was pr pretty well what we came up with anyway so
+[02:44.64 - 02:55.23] Speaker 1: actually f we maybe forestall in a sense um we've got uh teletext outdated um did you get any information on
+[02:59.60 - 03:08.45] Speaker 1: was the uh final thing so i i got that in email form um
+[03:09.22 - 03:10.94] Speaker 1: right okay so
+[03:12.39 - 03:15.19] Speaker 1: i guess if we go ahead with the uh
+[03:15.84 - 03:20.33] Speaker 1: with the three presentations so we'll start with
+[03:21.95 - 03:24.31] Speaker 1: that uh
+[03:24.33 - 03:28.41] Speaker 3: i'll just um i'll grab the white out of the back of this one
+[03:28.54 - 03:29.34] Speaker 1: sorry yep
+[04:00.82 - 04:01.20] Unknown: um
+[04:02.39 - 04:03.35] Unknown: control f eight
+[04:03.90 - 04:05.84] Speaker 3: control and f
+[04:11.03 - 04:12.24] Speaker 3: does this need to be quite working at the
+[04:12.87 - 04:13.68] Speaker 4: that big
+[04:14.49 - 04:14.96] Unknown: can that look
+[04:16.50 - 04:17.49] Unknown: heart function yeah a bit
+[04:21.06 - 04:22.59] Speaker 3: again not doing anything
+[04:23.23 - 04:25.72] Speaker 2: there's usually a little thing in the top right for the
+[04:28.98 - 04:30.25] Speaker 3: best about five times now
+[04:38.17 - 04:39.61] Speaker 3: okay let's meet our practice
+[05:05.87 - 05:07.97] Speaker 3: okay and let's go in again
+[05:15.43 - 05:16.48] Speaker 1: how's it going
+[05:19.52 - 05:20.67] Speaker 3: i hope that should be at this time
+[05:29.11 - 05:30.54] Speaker 3: okay i think with that looks good
+[05:32.07 - 05:33.42] Unknown: 'kay um
+[05:39.08 - 05:59.70] Speaker 3: okay i'm gonna be looking at the working design um of the of the remote control um i've just got three sections first is the research i made on uh on the remote control itself um and then that involves the components required in it and the systems like design of the actual the actual remote
+[06:01.16 - 06:07.34] Speaker 3: um so having researched the existing models within the market um i found my research off the internet
+[06:08.06 - 06:30.61] Speaker 3: um i've established what the components require for the remote controller function that's the r and then also the methods in which these components interact together for the remote to actually do what you wanted to do and how it connects with the television um the basic components are an energy source which i guess um in most existing models will be a battery supply
+[06:31.17 - 06:36.40] Speaker 3: whether that'll be sort of two batteries four batteries um it may vary we then
+[06:37.03 - 06:53.31] Speaker 3: interface which is basically the b like the the buttons on the actual remote um the various functions you can do sort of changing channel uh channel up and down volume things like that um there's also a chip inside the remote which does all the computer type things
+[06:53.89 - 06:56.72] Speaker 3: and then the standard which um
+[06:58.85 - 07:13.01] Speaker 3: is usually i've found an infrared device which sends a signal to the actual television um and the last part is receiver which is important in the system but it's not actually part of the remote itself because that's obviously found in the television
+[07:13.87 - 07:21.23] Speaker 3: uh skip on um i'm gonna have to actually draw on the board because it was a little tricky on powerpoint to get this working so
+[07:22.28 - 07:23.57] Speaker 3: just go through the
+[07:24.84 - 07:28.32] Speaker 3: and um do we have a cloth to wipe this down with or
+[07:30.18 - 07:31.14] Speaker 1: rubber and uh
+[07:42.58 - 07:43.22] Unknown: 'kay that's great
+[07:46.21 - 07:54.67] Speaker 3: okay so we start off with a um battery supply uh no a power supply which we've probably it's probably gonna be the battery um
+[07:56.44 - 07:57.31] Speaker 3: we then have
+[07:58.82 - 08:15.28] Speaker 3: a particular button which may be i mean that's obviously there's lots and lots of different buttons um but this is how the basic system works um that sends if after you press that it sends a message to the chip which um then sends
+[08:16.74 - 08:23.20] Speaker 3: it sort of interprets which button you've pressed and then sends the appropriate message to the sender
+[08:34.23 - 08:34.87] Speaker 3: um
+[08:36.02 - 08:42.80] Speaker 3: so that's that's the emotion itself that's components of the remote and how they work together so this is the uh user
+[08:44.10 - 08:45.05] Speaker 3: interface
+[08:48.42 - 08:54.64] Speaker 3: um this is the chip itself which then sends the send that's the that's the infrared
+[08:56.45 - 08:59.81] Speaker 3: and uh and then on the separate thing we have on the
+[09:01.22 - 09:02.19] Speaker 3: on the television
+[09:04.56 - 09:05.23] Speaker 3: we have a
+[09:06.78 - 09:07.33] Unknown: receive a
+[09:09.54 - 09:13.20] Speaker 3: and the sender sends a message to the receiver okay
+[09:18.45 - 09:20.10] Speaker 1: so the the top bit's the power source
+[09:25.61 - 09:46.44] Speaker 3: going onto personal preferences i've said the battery seems the best option for the actual remote just because of the size you don't want a a cable attached to the remote otherwise it's not it's not really remote um and then the sender and the infrared um has been used quite successfully if the battery's on reasonable power they always seem to work fairly well you don't have to be pointing directly at the television
+[09:48.07 - 09:48.79] Speaker 1: is the in the
+[09:51.88 - 09:53.74] Speaker 3: 'kay and that's it for the moment
+[09:53.88 - 09:54.22] Unknown: okay
+[09:56.93 - 10:00.29] Speaker 1: okay so now more
+[10:04.37 - 10:04.78] Unknown: thank you
+[10:09.22 - 10:12.46] Speaker 4: mine's not quite as complicated as all that
+[10:12.89 - 10:15.11] Speaker 1: that's what we like to hear
+[10:15.98 - 10:16.65] Unknown: mm
+[10:20.09 - 10:22.96] Unknown: then i press function yeah
+[10:30.32 - 10:30.99] Speaker 1: is it control
+[10:31.56 - 10:32.11] Unknown: oh
+[10:34.77 - 10:51.28] Speaker 4: so i'm gonna talk a bit about the technical functions design um louisa the user interface designer as you know um so the m basic method of this is to send a signal from the remote to the television set so that a desired function is performed
+[10:51.86 - 10:58.89] Speaker 4: um an example of the function could be to change the volume up or down uh so obviously you need two different buttons for that
+[10:59.44 - 11:02.62] Speaker 4: um to change the channel either by pressing the
+[11:03.15 - 11:04.46] Speaker 4: number that you want all by
+[11:04.46 - 11:12.34] Speaker 4: channel up or down um to switch the television on or off maybe a stand-by button um here are two example remotes
+[11:13.28 - 11:24.07] Speaker 4: um by the look of it they both have um kind of play and fast forward rewind functions so i think they incorporate a kind of video function which we won't have to worry about
+[11:24.74 - 11:34.30] Speaker 4: uh but as you can see the left remote is quite um quite busy lookin' quite complicated um whereas the right remote is
+[11:34.30 - 11:37.22] Speaker 4: much simpler it looks much more user-friendly
+[11:38.85 - 12:07.36] Speaker 4: um so my personal preference would be the right remote so it's got nice big buttons it's got a very limited number of buttons um the nice kinda clearly labelled um i like the use of the kind of um symbols like the triangles and squares and the arrows as well as the words on the m kinda play functions and all that so it's very very user friendly um it's got a little splashy colour could maybe do a small colour um
+[12:07.85 - 12:20.90] Speaker 1: well there's a couple of things there um we have to remember that we have our own um logo and colour scheme so basically we'd have to uh
+[12:21.53 - 12:23.90] Speaker 1: we'd have to be putting that on
+[12:24.65 - 12:27.81] Speaker 1: um the the product
+[12:27.83 - 12:30.28] Speaker 4: hmm do we get to see that to be
+[12:34.21 - 12:46.50] Speaker 1: but uh i got uh i got an email uh that basically said to uh make sure that uh whatever device we come up with at the end of the day had to incorporate um the corporate colour and slogan
+[12:47.00 - 12:51.38] Speaker 1: so uh i'm guessing that uh
+[12:52.00 - 12:54.80] Speaker 1: i i noticed on the bottom there it's got uh
+[12:56.16 - 13:08.50] Speaker 1: what's that a p o g e e that might be the corporate colour scheme although the only the only colour i can see in that is their
+[13:10.51 - 13:20.71] Speaker 3: would you be able to get rid of the the x buttons here the the sort of circular section because that seems to be for a video as well so we could dispense with that a little bit as well and just get it down to just the numbers and the
+[13:22.77 - 13:23.29] Unknown: section like
+[13:24.25 - 13:26.33] Speaker 3: just a little bit is that i think that's still in my
+[13:27.82 - 13:29.42] Speaker 3: parts where maybe we could get rid of that as well
+[13:29.67 - 13:30.55] Speaker 4: yeah and i don't
+[13:32.36 - 13:38.91] Speaker 4: numbers i mean how often do you seven eight nine i think just one to six and then channel up and down should be enough
+[13:41.96 - 13:50.64] Speaker 1: uh for for general television purposes obviously you have channels one to five at this point in time and we'd have to have some room for
+[13:51.19 - 13:53.11] Speaker 1: uh future such
+[13:55.40 - 13:56.55] Speaker 3: didn't have them
+[13:58.34 - 14:06.23] Speaker 1: possibly but the the other thing is that with um the current expansion of uh channels uh in the process of taking place
+[14:07.67 - 14:18.93] Speaker 1: turning the button up and down but i i mean how many channels do we have to um actual television channels do we have to uh prepare for i would have thought that uh
+[14:21.10 - 14:29.55] Speaker 1: it's forever expanding and y in the moment we've got although you've w you've got the five standard you've got the b-b-c have come up with a further six and uh there's
+[14:30.95 - 14:37.52] Speaker 1: know exactly how many channels there are on uh when you take into account uh sky and
+[14:39.20 - 14:41.38] Speaker 1: um maybe others
+[14:41.83 - 15:01.36] Speaker 1: would have thought that we wouldn't you know rather than okay if the time of flicking from one to other but presumably it'll take a second because you have to be able to stop it maybe you could have a fast-forward on the on the channels that w and then you could dispense with more otherwise y you want you want to get fairly quickly to the channel that you wanted
+[15:02.80 - 15:11.10] Speaker 4: um some remotes have kind of favourite options where if you always flick from channel one to channel six um if that's your favourite you just like
+[15:12.57 - 15:12.96] Unknown: to five
+[15:13.94 - 15:23.74] Speaker 1: yeah i i suppose in a sense you could have um if you've got a hundred channels then if you had sort of an easy way of getting rather than having to go one to a hundred you could go one to
+[15:24.50 - 15:25.42] Speaker 1: ten
+[15:25.69 - 15:29.01] Speaker 1: twenty and then have a sittin button to
+[15:29.64 - 15:32.49] Speaker 1: to the actual channel you want then that would cut down your
+[15:36.13 - 15:42.88] Speaker 4: um like cable and sky and stuff that would be tuned to one channel and then you'd have another remote for all of those channels
+[15:43.66 - 15:45.02] Speaker 4: five and higher
+[15:47.54 - 15:48.00] Speaker 1: okay
+[15:48.51 - 15:51.98] Speaker 1: let me put the number of buttons user friendly
+[15:52.62 - 15:54.12] Speaker 4: but i suppose nine's not really
+[15:56.60 - 16:02.09] Speaker 3: which makes a tent means you uh it's like a multiple scene put them together so you can make any number so with that we're kinda
+[16:02.72 - 16:03.30] Speaker 3: puppins move
+[16:04.03 - 16:04.81] Speaker 1: well that's true yeah
+[16:05.24 - 16:06.65] Speaker 1: fifty by five and a zero
+[16:08.03 - 16:10.32] Speaker 3: that facilitates having all the numbers you could have in the
+[16:10.84 - 16:11.09] Speaker 3: yeah
+[16:11.49 - 16:11.85] Speaker 3: um
+[16:15.07 - 16:16.60] Speaker 1: a circular thing that you were
+[16:17.04 - 16:20.75] Speaker 4: um i think that's just for our video so we wouldn't need any of that at all
+[16:21.40 - 16:21.84] Unknown: so we could get
+[16:23.57 - 16:25.85] Speaker 1: which is what it is at the moment
+[16:26.41 - 16:26.65] Unknown: mm
+[16:27.30 - 16:33.44] Speaker 3: should we get the honey buns that we got we just got ten eleven twelve th we got fourteen that we need i guess
+[16:33.81 - 16:34.11] Unknown: mm
+[16:34.65 - 16:37.92] Speaker 3: um which isn't really too many that'd be quite easy to make a user guide for
+[16:38.35 - 16:39.07] Speaker 3: better remote
+[16:40.27 - 16:51.13] Speaker 1: well we've we've got um that's remote for t.v. only otherwise project would become too complex with uh which would endanger the time to
+[16:52.62 - 16:54.60] Speaker 1: was one of the considerations i'm i don't
+[16:55.13 - 16:57.52] Speaker 1: did you have that information be in the marketing or
+[16:58.33 - 16:59.45] Speaker 1: you that information
+[16:59.67 - 17:02.84] Speaker 2: i'm not sure i had i've had some market information
+[17:03.58 - 17:04.54] Speaker 2: the company no
+[17:04.95 - 17:08.05] Speaker 1: right okay so basically time to market seems to be important
+[17:09.26 - 17:16.33] Speaker 1: speed of delivery we've only got about another four hours left
+[17:16.69 - 17:18.75] Speaker 4: okay so is everyone happy with that
+[17:19.03 - 17:19.29] Speaker 4: oh yeah
+[17:19.80 - 17:20.30] Unknown: this seems kinda
+[17:21.33 - 17:23.85] Speaker 4: right well that's the end of my presentation
+[17:24.54 - 17:24.71] Unknown: 'kay
+[17:30.98 - 17:32.63] Unknown: i'm gonna pull this off
+[18:05.46 - 18:06.59] Speaker 3: i think we'll just give it a second
+[18:09.16 - 18:09.59] Unknown: to
+[18:12.10 - 18:13.19] Speaker 3: she will have my lens today
+[18:17.91 - 18:19.06] Speaker 2: i think we get another go
+[18:29.43 - 18:30.20] Speaker 2: yeah there we go
+[18:36.08 - 18:45.26] Speaker 2: right we've done some research into the functional requirements that people want out of their remote control and first off we should state that
+[18:45.86 - 18:48.13] Speaker 2: the the remote controls for controlling the t-v
+[18:49.22 - 19:08.27] Speaker 2: and um how do people use it we asked them sort of which buttons were useful for them um how d how does a remote control look and feel for them and what improvements would would they like to remote control and we did that by sort of giving them a questionnaire that we prepared and asking them to fill in the answers
+[19:10.29 - 19:21.21] Speaker 2: and three quarters of them found that remote controls were ugly and that a sort of even higher proportion would spend more for a sort of a fancy remote control
+[19:22.92 - 19:52.68] Speaker 2: and that of all the buttons on the remote control the sort of setting buttons for sort of the picture picture and brightness and the audio settings um they weren't used very often at all people concentrated on the channel buttons and the volume buttons and the power buttons um we also asked them about speech recognition uh for remote control and young people were quite receptive to this but as soon as we got sort of over about
+[19:52.80 - 20:03.78] Speaker 2: into a thirty five to forty age forty five age group and older people are quite so keen on speech recognition there's a lot more there's a lot more older people who didn't know
+[20:04.31 - 20:05.91] Speaker 2: whether they wanted it or not as well
+[20:06.84 - 20:10.11] Speaker 2: um we also asked what frustrated people about remote controls
+[20:10.79 - 20:12.57] Speaker 2: and the number one frustration was that
+[20:13.12 - 20:14.98] Speaker 2: the remote was lost somewhere else in the room
+[20:16.07 - 20:17.96] Speaker 2: and that they couldn't find it
+[20:18.60 - 20:21.63] Speaker 2: and the second second biggest frustration was that if they got a new remote
+[20:21.64 - 20:22.24] Speaker 2: control
+[20:23.26 - 20:28.63] Speaker 2: it was difficult to learn um all the buttons and all the functions and to find your way around it
+[20:30.46 - 20:31.09] Unknown: okay
+[20:31.80 - 20:35.91] Speaker 2: so first my preference is from the marketing
+[20:36.42 - 20:40.88] Speaker 2: is that we need to come up with some sort of sleek sort of good looking high t high tech
+[20:41.46 - 20:45.25] Speaker 2: a design which looks high tech basically um
+[20:45.78 - 20:50.95] Speaker 2: and that we should come up with fewer buttons than most of the controls on the market and we should sort of concentrate
+[20:50.99 - 20:57.90] Speaker 2: on the channels and sort of power and also volume and that sort of thing as as louise has said
+[20:58.68 - 20:59.19] Speaker 2: um
+[21:00.21 - 21:04.82] Speaker 2: we could maybe come up with a menu a sort of a an l-c-d menu for other functions
+[21:05.57 - 21:07.87] Speaker 2: on the remote control that's worth thinking about
+[21:08.43 - 21:09.47] Speaker 2: um and
+[21:10.04 - 21:13.47] Speaker 2: maybe we could think about speech recognition as well because um
+[21:14.33 - 21:15.13] Speaker 2: so young people are
+[21:16.29 - 21:21.80] Speaker 2: perhaps the ones that are gonna buy buy our new products if we aim it at sort of you know sort of a high tech design
+[21:23.22 - 21:25.73] Speaker 2: that might be the market that we're we're looking for
+[21:27.28 - 21:32.77] Speaker 2: and we could maybe think about using speech re recognition as a way to find the control if it's lost in a room
+[21:33.62 - 21:35.02] Speaker 2: rather than sort of um
+[21:35.53 - 21:38.66] Speaker 2: having it to to make recognition to change the channel
+[21:39.70 - 21:44.73] Speaker 2: 'cause there's a problem with that in that the television makes noise so it could end up talking to itself and changing its
+[21:46.38 - 21:50.28] Speaker 2: okay um and that's the end of the slide show that's it cool
+[21:56.74 - 21:59.90] Speaker 1: but that was only for young people that prefer the older people
+[22:00.26 - 22:11.60] Speaker 2: young people prefer yeah they s they said that they'd be interested in a remote control which offered that possibility and as you go up through the age groups people got less and less interested in sort of a a remote control that you could talk to so
+[22:12.23 - 22:13.50] Speaker 3: oh what do you think is um
+[22:14.92 - 22:19.30] Speaker 3: it seems the technology would be quite advanced for that and it might end up costing more than a twelve fifty budget
+[22:22.61 - 22:23.04] Unknown: um
+[22:24.12 - 22:33.77] Speaker 3: and possibly the thing about the by the remote being lost we could have you know your mobile phone you lose that you can ring it maybe we can have some kind of sensor which has kept somewhere where you can basically have a buzz assist in between the
+[22:34.51 - 22:36.82] Speaker 3: you can press a button which is always kept in one place and then
+[22:37.52 - 22:38.10] Unknown: maybe it buzzes
+[22:39.34 - 22:40.83] Speaker 3: else wherever the remote actually is
+[22:41.22 - 22:44.65] Speaker 2: yeah we'd have to that that would mean we'd have to put two products together as well
+[22:45.84 - 22:46.93] Speaker 2: would probably be a bit
+[22:47.58 - 22:47.71] Unknown: well
+[22:47.88 - 22:51.21] Speaker 4: there's key rings um that you kind of whistle at or clap at or
+[22:52.04 - 22:53.44] Speaker 4: and then the whistle back or something like
+[22:54.89 - 22:55.87] Speaker 4: simple itchy
+[22:59.85 - 23:02.94] Speaker 3: to the or like the same technology could be put inside the
+[23:04.68 - 23:16.27] Speaker 1: trying to avoid having a second product because obviously you could have a second product that gave you the right pitch which would set the remote off to see here i am sort of thing you know without sound recognition but if you
+[23:18.30 - 23:23.43] Speaker 1: i know um it's gonna see a sharp noise you know clapping of hand or whatever
+[23:26.20 - 23:28.53] Speaker 1: you'd want to try and just have the one product
+[23:29.32 - 23:31.02] Unknown: if if
+[23:32.29 - 23:32.75] Speaker 3: yeah if you
+[23:33.10 - 23:35.29] Speaker 3: it in the actual mode and everything in
+[23:35.83 - 23:36.37] Speaker 3: one
+[23:37.39 - 23:44.72] Speaker 1: um i dunno and talking about a vo i mean obviously if you've got voice and recognition then you can do it
+[23:45.31 - 23:50.43] Speaker 1: in that way because it'll recognise the voice and you can give it a command a set command whatever that happened to
+[23:51.59 - 23:55.86] Speaker 1: but you've then got the point if you if you're not going with uh voice recognition then
+[23:56.06 - 23:58.32] Speaker 3: could have an option to turn it off or
+[23:59.78 - 24:01.25] Speaker 3: perhaps um
+[24:01.56 - 24:02.07] Speaker 3: yeah
+[24:02.41 - 24:05.63] Speaker 3: that was solved with the problems with the t-v kinda speaking to the remote and changing it so
+[24:07.27 - 24:12.70] Speaker 1: so uh any suggestion well any conclusions
+[24:13.02 - 24:18.94] Speaker 2: um would it take quite a while to sort of develop this speech recognition software in the remote
+[24:20.69 - 24:21.72] Speaker 1: if it does then we
+[24:22.63 - 24:31.14] Speaker 1: it's that simple because we've got uh th th three um primary um uh requisites from uh
+[24:32.51 - 24:34.76] Speaker 1: from a new meal uh that was sent to me
+[24:35.83 - 24:41.30] Speaker 1: whereby we had the design logo was one which we've already mentioned we've got um
+[24:41.84 - 24:46.46] Speaker 1: the remote was only for the television and not for because that would make it too complex and we have to get our market
+[24:47.69 - 24:59.24] Speaker 1: and the uh third thing was that um teletext uh as far as uh the management is concerned um has become outdated uh due to the popularity of the internet
+[25:00.92 - 25:09.14] Speaker 1: that means that uh uh so these are the sort of three um extra parameters that have been put on this uh
+[25:10.76 - 25:15.93] Speaker 1: so we're being focused effectively directly at a television
+[25:16.82 - 25:24.62] Speaker 1: to me that the management is uh wanting us to go down a narrow path and not opening out so anything that uh
+[25:25.25 - 25:28.07] Speaker 1: is to be added such as voice recognition at
+[25:30.06 - 25:36.28] Speaker 1: be very simple and has to be very quick because time to market is is
+[25:40.33 - 25:42.52] Speaker 3: quick and simple that would give us an advantage of other
+[25:44.76 - 25:49.20] Speaker 1: but probably quick and simple is primary rather than
+[25:49.65 - 25:50.45] Unknown: 'kay
+[25:50.70 - 25:59.17] Speaker 1: added extras added extras would be nice but the primary considerations to get the project finished within uh this short time
+[25:59.91 - 26:04.10] Speaker 1: effect right now is sort of four hours so
+[26:04.71 - 26:13.03] Speaker 1: and if um we gotta get to the end i think i think first and foremost we gotta get to the end then get to the end with some added extras if possible
+[26:13.33 - 26:13.50] Unknown: mm
+[26:13.57 - 26:13.82] Unknown: mm-hmm
+[26:18.87 - 26:23.76] Speaker 1: and a bunk of me alright okay uh so i need to
+[26:27.04 - 26:31.87] Speaker 1: right so i don't know how long we have left over uh time
+[26:32.48 - 26:33.27] Unknown: but we have
+[26:34.74 - 26:36.38] Speaker 1: oh no
+[26:37.15 - 26:39.01] Speaker 1: the remote control functions
+[26:40.18 - 26:45.80] Speaker 1: and how we were planning to proceed show that at the next uh meeting
+[26:47.08 - 26:50.70] Speaker 1: each person that's got a uh a task to do is
+[26:51.08 - 26:52.95] Speaker 1: from this meeting what that task
+[26:56.73 - 26:59.58] Speaker 1: when the next meeting is i um
+[27:00.56 - 27:10.20] Speaker 1: so we'll know how long we've got to complete that task and then we can report back at the next meeting and say right okay yes we've achieved this or we haven't achieved this this is how far we've progressed
+[27:11.12 - 27:12.95] Speaker 1: make reasonable
+[27:15.15 - 27:34.41] Speaker 1: so we have to come effectively to the decision on the remote functions so that you can decide what you're gonna be doing and if you between the time of this meeting finishing and the next meeting starting if you get any additional information that uh only you have
+[27:34.94 - 27:43.35] Speaker 1: in time you'd think would be relevant to other people in terms of their de decision making um process then we should communicate that as quickly as
+[27:43.95 - 27:46.55] Speaker 1: not wait until the next meeting do it
+[27:48.77 - 27:56.02] Speaker 1: so that rather than coming you know if you get the information just before the next meeting that's fine come along with the next meeting we can discuss it then
+[27:57.26 - 28:03.82] Speaker 1: actions appropriate but if you get it well before the next meeting let everybody else know because that might have an impact on their
+[28:06.37 - 28:09.71] Speaker 1: what they come up with at the next meeting
+[28:12.14 - 28:13.10] Speaker 1: alright is there
+[28:13.94 - 28:16.40] Speaker 2: so do we need to decide on the functions now
+[28:16.93 - 28:19.57] Speaker 1: i would guess so
+[28:20.39 - 28:26.28] Speaker 4: well i think it'd be really easy and it'd be a big advantage if we did have some sort of um kind of whistle
+[28:27.41 - 28:27.48] Unknown: of
+[28:29.01 - 28:31.46] Speaker 4: that will solve kind of the frustration of losing it
+[28:31.73 - 28:33.47] Speaker 2: yeah and that was that was the number one sort of
+[28:36.26 - 28:38.80] Speaker 2: i don't think there's anything else on the market that does that so
+[28:39.00 - 28:39.32] Speaker 4: yeah
+[28:40.96 - 28:43.64] Speaker 4: i don't really know about the voice recognition thing
+[28:45.46 - 28:47.79] Speaker 1: i uh w well uh uh
+[28:48.18 - 28:50.11] Speaker 3: maybe we should concentrate just on the whistle back
+[28:52.47 - 28:59.16] Speaker 1: consideration is to get it there in time time short you want something to meet the major concerns of the
+[29:00.37 - 29:01.74] Speaker 1: so that we can
+[29:02.43 - 29:05.65] Speaker 1: point for the product something that's quick and
+[29:07.98 - 29:13.19] Speaker 4: off the kind of older generation either because everyone can whistle or clap and they wouldn't have to be kind of scared of this new
+[29:14.29 - 29:14.43] Speaker 1: so
+[29:14.92 - 29:26.58] Speaker 1: clap rather than a whistle would be a on the basis that if we've got if we're catering to the whole age range you want something that's easy to do now something that
+[29:29.79 - 29:33.87] Speaker 1: you think that more people can whistle than clap then that's fine then go for that option but if i
+[29:37.48 - 29:38.58] Speaker 1: a sort of clap
+[29:49.74 - 29:50.26] Speaker 4: okay
+[29:50.56 - 29:53.24] Speaker 4: 'kay we've already decided that we don't need a teletext button haven't we
+[29:56.24 - 29:57.92] Speaker 1: that's what the that's what they're saying that
+[29:58.51 - 30:01.13] Speaker 1: uh if people are now using the internet then you don't need teletext
+[30:02.95 - 30:03.90] Speaker 1: a text
+[30:04.74 - 30:04.90] Unknown: do we
+[30:05.61 - 30:09.39] Speaker 3: having the ten um the ten numbers and then
+[30:11.68 - 30:12.18] Speaker 2: or which kind of
+[30:12.66 - 30:13.40] Speaker 2: she's put in scale
+[30:13.69 - 30:18.62] Speaker 2: i think nowadays you can just get ones where it gives you a sort of a second or two to press another
+[30:19.74 - 30:22.97] Speaker 2: you can press any two and it will sort of put them together
+[30:23.40 - 30:26.28] Speaker 3: okay ten numbers and then some kind of device to allow uh
+[30:26.78 - 30:27.12] Speaker 3: yeah
+[30:27.94 - 30:29.44] Speaker 3: i'll put delay to allow
+[30:30.72 - 30:31.41] Speaker 3: multiple numbers
+[30:32.89 - 30:33.79] Speaker 3: or multiple digits
+[30:34.34 - 30:34.49] Unknown: yep
+[30:37.80 - 30:48.07] Speaker 3: do we decide anything about um the other functions as in setting the audio and tuning it and stuff like that you hadn't an idea about the menu
+[30:48.69 - 30:55.56] Speaker 2: uh we could possibly put an out uh sort of a l c d menu in but that again is probably an expense that
+[30:56.33 - 31:01.72] Speaker 3: but just thinking um people probably i mean you don't have you don't have to put between the t-v ones but you have to be able to tune it that
+[31:02.84 - 31:06.87] Speaker 3: so in the f and the t-v breaks getting you one you're gonna have to be able to tune it you can't really
+[31:08.23 - 31:10.45] Speaker 3: the new digital markets we should do about themselves
+[31:11.33 - 31:11.61] Speaker 3: yeah
+[31:11.62 - 31:11.80] Speaker 3: so
+[31:13.11 - 31:16.04] Speaker 1: relying on the television market
+[31:17.76 - 31:24.93] Speaker 1: and if it is at the moment that's fine but at the moment it's not so it seems to me that you have to have a device that caters
+[31:25.75 - 31:26.35] Speaker 1: it could make it
+[31:27.17 - 31:29.32] Speaker 1: your device would become
+[31:30.66 - 31:31.85] Speaker 1: operable and certain
+[31:33.80 - 31:35.80] Speaker 1: the idea is to have an international market which
+[31:37.34 - 31:44.75] Speaker 1: and it's also m it's the the product we've got is something that's at the i would have said the lower end of the s of the cost scale
+[31:45.10 - 31:47.53] Speaker 1: not really going for something that's uh
+[31:48.63 - 31:49.09] Unknown: nice p
+[31:51.30 - 31:54.70] Speaker 2: if people are buying remotes then they're probably buying it to replace another
+[31:56.64 - 31:58.32] Speaker 2: telly's come with remote so
+[31:58.88 - 32:06.06] Speaker 2: we're maybe talking about replacing remotes for slightly older televisions so we maybe need to keep the the tuning function
+[32:07.38 - 32:14.78] Speaker 3: how would this menu function wait would you maybe have like one menu button and you'd use the other buttons maybe the number buttons to actually do the separate functions
+[32:16.89 - 32:17.22] Unknown: okay
+[32:18.45 - 32:22.04] Speaker 4: yeah cause you do need um kind of brightness and contrast and everything as well my
+[32:22.32 - 32:27.14] Speaker 4: watching a film the other week and it was too dark so i had to go through it and turn the brightness up
+[32:27.83 - 32:45.82] Speaker 3: gonna have the the individual numbers and then the menu function and maybe sort of a slightly more advanced um instruction booklet to come with it to guide but you uh i think it'd be quite hard just for people to grasp um just stuff like the menu but that you don't use different buttons maybe you have to have like some better instructions of
+[32:46.29 - 32:46.89] Unknown: actually work
+[32:47.37 - 32:54.48] Speaker 2: i'm not sure whether sort of having people have a booklet because one the second most annoying thing that people found was something to learn the new
+[32:56.83 - 33:04.21] Speaker 2: next to each of the buttons you know each of them could have a number and then also a function written next to it so you're basically pressing
+[33:04.85 - 33:12.58] Speaker 3: but that also goes back to the original design when we saw those two and there was the one on the left hand side which had all like double functions and stuff which kinda looked too busy and
+[33:12.91 - 33:13.57] Speaker 3: much on this so
+[33:16.37 - 33:18.79] Speaker 4: it's sleep sleep and sexy as well have you seen
+[33:19.72 - 33:21.71] Speaker 4: um the bottom bit slides down so
+[33:22.13 - 33:22.50] Unknown: of that
+[33:30.16 - 33:31.63] Speaker 1: so you keep
+[33:33.03 - 33:36.02] Speaker 1: five minutes before we wind up those meetings so i've been
+[33:37.09 - 33:37.59] Speaker 1: you've got the
+[33:40.21 - 33:41.63] Speaker 1: so so keep
+[33:44.35 - 33:47.63] Speaker 1: detailed functions
+[33:48.58 - 33:49.45] Speaker 1: um
+[33:50.28 - 33:51.57] Speaker 1: hidden at the back
+[33:52.24 - 33:57.16] Speaker 4: hmm and that would be better for the older generation as well cause well my dad doesn't
+[33:58.79 - 33:59.00] Unknown: through it
+[34:00.32 - 34:01.23] Speaker 4: can pretty much read a
+[34:03.11 - 34:03.65] Unknown: probably
+[34:04.02 - 34:09.76] Speaker 3: so um we're gonna have to have to work out what's gonna be on these other functions as well so
+[34:10.16 - 34:10.37] Speaker 2: to
+[34:11.92 - 34:12.67] Speaker 3: this i guess
+[34:13.01 - 34:13.34] Speaker 3: yeah
+[34:14.23 - 34:15.51] Speaker 1: data functions hidden at
+[34:16.92 - 34:17.43] Speaker 1: out when
+[34:18.74 - 34:21.16] Speaker 2: detailed ones will be sort of
+[34:24.19 - 34:28.29] Speaker 1: right so we're just so you've got which ones are gonna be on the front which ones are gonna be on the
+[34:29.72 - 34:30.24] Speaker 1: just say
+[34:30.95 - 34:31.11] Unknown: she's
+[34:31.44 - 34:32.66] Speaker 3: next couple of minutes and then
+[34:32.84 - 34:33.01] Speaker 1: yeah
+[34:33.26 - 34:34.23] Speaker 1: i guess so
+[34:34.75 - 34:35.61] Speaker 3: so on the
+[34:36.55 - 34:37.05] Unknown: so
+[34:37.57 - 34:38.66] Speaker 1: on front
+[34:38.73 - 34:40.37] Speaker 3: about the number number balance
+[34:41.27 - 34:42.81] Speaker 1: numbers
+[34:45.11 - 34:46.08] Speaker 3: volume level down
+[34:46.11 - 34:47.46] Speaker 1: volume
+[34:48.49 - 34:49.07] Speaker 3: button as well
+[34:49.75 - 34:50.12] Speaker 3: sorry
+[34:50.15 - 34:50.98] Speaker 3: a mute button is
+[34:52.34 - 34:52.98] Unknown: mm
+[34:54.78 - 34:58.65] Speaker 2: mm-hmm and probably a power one as well taniel
+[35:02.77 - 35:04.01] Speaker 4: oh it's probably like um
+[35:05.69 - 35:15.19] Speaker 4: not an issue to raise here but um the whole thing about not using a stand-by uh because of the like waste of electricity and have you seen the adverts like if
+[35:15.49 - 35:16.47] Unknown: to get all that full it's a
+[35:17.48 - 35:22.89] Speaker 4: stand-by it powers black people for a certain amount of time yeah we should maybe try to discourage people from stand-by
+[35:23.08 - 35:25.15] Speaker 3: but then they might not buy it if they haven't got one
+[35:31.71 - 35:32.79] Speaker 1: front line
+[35:32.79 - 35:33.64] Speaker 3: i think we probably should
+[35:33.87 - 35:36.82] Speaker 4: yeah but a little bit smaller
+[35:40.48 - 35:41.85] Speaker 3: down as well as the number buttons
+[35:42.32 - 35:47.82] Speaker 2: um because yeah the market research said there was quite a lot of people do just zap
+[35:52.48 - 35:56.22] Speaker 3: so we've got ten thousand twelve thousand fifteen sixteen there
+[35:58.16 - 36:00.43] Speaker 1: i'm doing what else we got what was that
+[36:00.99 - 36:02.31] Speaker 2: is ten volume is
+[36:04.05 - 36:04.80] Unknown: twelve
+[36:07.65 - 36:08.42] Speaker 2: one up one down
+[36:08.94 - 36:09.88] Speaker 1: uh okay
+[36:11.67 - 36:12.21] Unknown: on mute
+[36:13.10 - 36:15.02] Speaker 2: and a mu yeah that's sixteen isn't it yeah
+[36:15.11 - 36:16.78] Speaker 3: so anything else um
+[36:18.70 - 36:19.64] Speaker 2: i don't think so no
+[36:20.45 - 36:25.29] Speaker 1: power button standby channel up and down so is that it
+[36:26.13 - 36:26.35] Unknown: so
+[36:26.84 - 36:31.25] Speaker 1: okay that's sixteen buttons you reckon and then at the back
+[36:32.92 - 36:33.41] Speaker 1: you've got
+[36:34.53 - 36:37.01] Speaker 2: brightness and contrast
+[36:38.70 - 36:44.74] Speaker 3: gonna run out of time one of us should come out with a list of these and then get back at the next meeting just at the start and see what we're gonna be
+[36:45.97 - 36:46.67] Speaker 1: on the back
+[36:47.91 - 36:50.87] Speaker 1: i love brightness contrast anything
+[36:54.52 - 36:54.76] Unknown: that's it
+[36:55.56 - 36:57.37] Speaker 3: tune uh up and down i guess
+[36:58.08 - 36:58.40] Unknown: yeah
+[36:59.74 - 37:01.23] Speaker 1: tuner would that have up and down
+[37:06.80 - 37:07.13] Unknown: okay
+[37:08.79 - 37:10.53] Speaker 2: then maybe sort of an end to button for
+[37:12.61 - 37:19.59] Speaker 2: sort of s you know th saying that you want that particular thing tuned in so you go up and down and then it
+[37:22.68 - 37:23.53] Speaker 2: to select it yeah
+[37:27.68 - 37:33.67] Speaker 3: um i guess we're keeping it simple we don't really need any other audio fen sh functions because it's just volume up
+[37:34.60 - 37:35.30] Speaker 1: yeah i would have thought
+[37:36.09 - 37:36.44] Unknown: yeah
+[37:37.39 - 37:38.40] Unknown: so i think um
+[37:40.15 - 37:44.09] Speaker 4: there's quite a lot of like dolby surround pseudo surround sort of things
+[37:44.39 - 37:44.76] Unknown: yeah
+[37:46.99 - 37:50.88] Speaker 3: controls on their actual products then what would you have to do via the remote
+[37:51.70 - 37:55.37] Speaker 4: um i think they've got their own controls in this kind of like hidden panel
+[37:55.43 - 37:58.20] Speaker 3: yeah as soon as we got the i think got the remote controls on we can avoid it for
+[37:59.50 - 37:59.83] Unknown: yeah
+[38:00.42 - 38:02.96] Speaker 4: oh no i mean um like there's kind of individual buttons for
+[38:04.10 - 38:05.11] Unknown: like on the t.v
+[38:06.66 - 38:08.13] Speaker 4: i don't really know what the fault i've never used
+[38:09.22 - 38:10.01] Unknown: there's something to do
+[38:11.56 - 38:12.30] Speaker 3: up then we should
+[38:13.10 - 38:15.66] Speaker 1: research
+[38:16.68 - 38:19.21] Speaker 3: well should we look into that and then just get back together and
+[38:21.20 - 38:26.12] Speaker 1: so i'll do the minutes of uh this meeting and we'll meet back
+[38:26.83 - 38:32.36] Speaker 1: uh i'm not sure um forty minutes i believe is the

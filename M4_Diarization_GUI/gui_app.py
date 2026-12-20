@@ -33,6 +33,8 @@ from meetingai.audio_utils import (
 )
 from meetingai.config import (
     DiarizationConfig,
+    M3_ADAPTER_DIR,
+    M3_RESULTS_DIR,
     OUTPUTS_DIR,
     OVERLAPPING_SPEECH_LIMITATION,
     TEST_CLIPS_CSV,
@@ -78,8 +80,8 @@ class MeetingAIGUI:
         self.var_audio_path = tk.StringVar(value="No audio loaded")
         self.var_num_speakers = tk.IntVar(value=2)
         self.var_whisper_mode = tk.StringVar(value="baseline")
-        self.var_finetuned_dir = tk.StringVar(value="")
-        self.var_vad_threshold = tk.DoubleVar(value=0.008)
+        self.var_finetuned_dir = tk.StringVar(value=str(M3_ADAPTER_DIR) if (M3_ADAPTER_DIR / "adapter_config.json").is_file() else "")
+        self.var_vad_threshold = tk.DoubleVar(value=VADConfig().threshold)
         self.var_window_sec = tk.DoubleVar(value=1.5)
         self.var_hop_sec = tk.DoubleVar(value=0.75)
         self.var_merge_same = tk.BooleanVar(value=False)
@@ -696,9 +698,13 @@ class MeetingAIGUI:
     def _load_evaluation_summary(self, member3_summary: dict | None = None) -> None:
         lines = ["=== MeetingAI Project Evaluation Summary ===", ""]
 
-        base_wer = load_baseline_wer_summary()
+        comparison_base = M3_RESULTS_DIR / "whisper_baseline_retest_summary.json"
+        has_retest = comparison_base.is_file()
+        base_wer = load_baseline_wer_summary(comparison_base) if has_retest else load_baseline_wer_summary()
+        if member3_summary is None:
+            member3_summary = load_baseline_wer_summary(M3_RESULTS_DIR / "whisper_finetuned_summary.json")
         if base_wer:
-            lines.append("[Whisper Baseline — Member 2 (openai/whisper-small.en)]")
+            lines.append("[Whisper Baseline — M3 same-hardware retest]" if has_retest else "[Whisper Baseline — Member 2 historical result; not a matched timing comparison]")
             lines.append(
                 f"  Test Clips: {base_wer.get('num_test_clips')} | "
                 f"Mean WER: {base_wer.get('mean_WER', 0.0):.4f} | "
@@ -719,16 +725,23 @@ class MeetingAIGUI:
             )
 
         lines.append("")
-        diar_summary_path = OUTPUTS_DIR / "diarization_evaluation_summary.json"
+        diar_summary_path = OUTPUTS_DIR / "integrated_v2" / "diarization_evaluation_summary.json"
         if diar_summary_path.is_file():
             ds = json.loads(diar_summary_path.read_text(encoding="utf-8"))
             lines.append("[Speaker Diarization — Member 4 (Frozen ECAPA-TDNN + L2 + K-means)]")
+            lines.append(f"  Protocol: {ds.get('evaluation_protocol', 'Not specified')}")
             lines.append(
                 f"  Test Meetings Evaluated: {ds.get('num_meetings')} | "
                 f"Total Clips: {ds.get('total_clips')} | "
                 f"Mean Time-Weighted Agreement: {ds.get('mean_time_weighted_agreement', 0.0) * 100:.2f}% | "
                 f"Mean Clip-Level Agreement: {ds.get('mean_clip_level_accuracy', 0.0) * 100:.2f}%"
             )
+            if "mean_diarization_error_rate" in ds and "mean_ref_coverage_agreement" in ds:
+                lines.append(
+                    f"  Mean DER (non-overlap): {ds['mean_diarization_error_rate'] * 100:.2f}% | "
+                    f"Reference Coverage Agreement: {ds['mean_ref_coverage_agreement'] * 100:.2f}%"
+                )
+                lines.append("  Time-weighted agreement measures label agreement on covered reference speech, not overall diarization accuracy.")
             if "per_meeting" in ds:
                 lines.append("  Per-Meeting Breakdown:")
                 for m in ds["per_meeting"]:
@@ -777,3 +790,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

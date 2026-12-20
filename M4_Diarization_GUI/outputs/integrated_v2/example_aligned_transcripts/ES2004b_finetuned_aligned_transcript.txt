@@ -1,0 +1,390 @@
+[00:00.20 - 00:04.83] Speaker 1: help maybe
+[00:08.18 - 00:10.80] Speaker 1: it's up there but the screen's black
+[00:37.05 - 00:39.72] Speaker 1: oh right okay okay that's fine
+[00:48.39 - 00:49.18] Speaker 2: and
+[00:55.45 - 00:55.86] Unknown: mm
+[01:06.81 - 01:13.64] Speaker 1: right okay um and i might be a bit all over the place
+[01:14.23 - 01:14.69] Speaker 1: um
+[01:15.22 - 01:16.84] Speaker 1: right our agenda for today
+[01:17.75 - 01:18.86] Speaker 1: you want us to give you a second
+[01:20.31 - 01:21.21] Speaker 2: uh no that's okay
+[01:22.35 - 01:23.40] Speaker 1: um
+[01:25.93 - 01:28.70] Speaker 1: i'll go over what we decided last meeting
+[01:29.12 - 01:29.38] Speaker 1: mm-hmm
+[01:30.54 - 01:31.15] Speaker 1: um
+[01:32.63 - 01:39.12] Speaker 1: we decided upon a universal control one handset for all t.v. video
+[01:41.81 - 02:03.09] Speaker 1: um that it was important that the product is accessible to a wide range of consumers wide age range not limiting anyone we decided it was important to reflect the company's image in our product we put fashion in electronics you know that kind of thing um our budget would have to affect
+[02:03.75 - 02:09.48] Speaker 1: um try not to reflect our budget um that we might
+[02:11.42 - 02:39.24] Speaker 1: have a bit of oh oh you can see it okay um dissonance between what our budget was and what we wanted to look like um wanted to look uncluttered undaunting to the customer we discussed a flip-open design um reducing the size of the control and an electronic panel um for further features like programming things like that
+[02:41.19 - 02:46.80] Speaker 1: 'kay um three presentations i've got written here so
+[02:48.66 - 02:50.62] Speaker 1: shall we hear from marketing first
+[02:51.04 - 02:54.53] Speaker 2: um is it okay if i postpone that to later i just want to get access to a little bit more
+[02:55.87 - 02:56.12] Unknown: that's
+[02:57.32 - 02:58.93] Speaker 3: f s can i grab
+[02:59.55 - 02:59.82] Unknown: me
+[03:02.12 - 03:03.41] Speaker 3: thanks
+[03:11.55 - 03:13.26] Speaker 3: what do i have to press o f eight
+[03:14.00 - 03:16.64] Speaker 1: um f-n function
+[03:20.97 - 03:21.45] Speaker 1: okay
+[03:23.67 - 03:24.57] Speaker 1: maybe
+[03:29.34 - 03:29.78] Speaker 3: yep
+[03:29.98 - 03:30.62] Speaker 3: good there we go
+[03:32.50 - 03:38.49] Speaker 3: 'kay this is uh the working design presented by me the uh industrial designer extraordinaire
+[03:40.00 - 03:43.53] Speaker 3: 'kay this is where i went a bit mad with powerpoints i
+[03:44.67 - 04:06.90] Speaker 3: what the first thing question i asked was what are we trying to design well a device which basically just sends the signal to the t-v to change its state whether that be the power or the channel um or the volume everything is just um some sort of signal to change the state of the t-v or other appliance that it's sending the signal to
+[04:09.03 - 04:20.06] Speaker 3: um so i decided i'd have a look at what other people have designed and try and take some inspiration from that but uh although we will want to be taking
+[04:21.48 - 04:49.38] Speaker 3: ideas from other people we wanna make sure that our design stands out and i thought that was something that well it wasn't really my area because i'm dealing with the inside really so i'm yeah i ran out of time so i couldn't do this one as fun as the last one um and uh i found out that most uh controls use some form of infrared to send signals to the t-v presumably because
+[04:49.92 - 04:51.25] Speaker 3: of the cost issue of
+[04:51.25 - 05:18.01] Speaker 3: uh something like uh the same thing that computers use wireless and you don't need to send very much information um most of them are powered by some form of battery now r1 i'm i'm not sure whether we want to look at the size issue because most of them are powered by triple a batteries but those can be quite bulky so i d i didn't know if you wanted to look at something else um so it could shrink down the
+[05:23.05 - 05:25.15] Speaker 2: you're saying the triple a batteries are small or d other carry
+[05:26.79 - 05:30.50] Speaker 3: you look at if you look at most remote controls they're quite they're quite chunky
+[05:31.24 - 05:35.92] Speaker 3: of the size of the batteries they have to be obviously this certain size to fit
+[05:38.97 - 05:41.37] Speaker 3: you can get the sort of circular round
+[05:42.57 - 05:44.81] Speaker 3: about power consumption and how much you need to
+[05:46.33 - 06:00.32] Speaker 3: the data across um and which leads sort of onto the next point about them being small and easy to carry around um now the ones at the moment are small but i was just wondering if we could look at something a bit smaller
+[06:01.64 - 06:27.75] Speaker 3: now the main components i came up with um were obviously the power source for the batteries cause otherwise it's not gonna work uh as i said about the w which batteries we were gonna choose we can uh discuss that later and then you obviously need something to decode the information that you're putting in from from the controller and to turn it into an i uh infrared signal
+[06:28.43 - 06:31.38] Speaker 3: which we're going to use to send the
+[06:31.38 - 06:35.69] Speaker 3: information now these have a wireless range of up to about five metres which is
+[06:36.29 - 06:55.17] Speaker 3: sort of suitable for anyone who's watching their t.v. unless they're in a cinema which not most people do so as we're applying to the most audience that should be fine and then i was uh just had a quick look at the external design but i i left that mostly to the
+[06:56.31 - 06:57.86] Speaker 3: uh interface designer
+[06:59.19 - 07:05.50] Speaker 3: and so this is what i had as the basic idea of what we wanna do it's not a proper circuit
+[07:06.19 - 07:21.80] Speaker 3: i'm not sure if it'll work or not i'm not even confident that those are the real um the real way you'd wire it up but anyway we've just got the the power going to the infrared bulb with the chip and the uh ui interface um
+[07:23.35 - 07:38.81] Speaker 3: which would basically when you when you pressed anything it would the chip would convert it into some form via data which could be decoded by the t-v receiver which obviously means that we're gonna have to conform to whatever
+[07:39.94 - 07:40.69] Speaker 3: um
+[07:41.40 - 07:51.59] Speaker 3: why the form of communication that the t-v's are already using and since that that's another use uh reason to use uh infrared because that's what all t-v's use at the moment
+[07:52.16 - 07:54.94] Speaker 3: and then finally um we want
+[07:55.97 - 08:01.40] Speaker 3: uh the it to be available to a wide audience at a low cost so all the components
+[08:01.91 - 08:09.60] Speaker 3: that i've put forward are uh lowering costs so that that should be good um it should should be different
+[08:09.60 - 08:20.21] Speaker 3: enough um from the alternative products to get a good consumer base we were talking about it before and also just something that i was thinking about uh because there
+[08:21.09 - 08:28.75] Speaker 3: they're also easy to lose so if we could look into some way of t don't know some anti going down the side of the
+[08:30.91 - 08:35.37] Speaker 3: thing that you could have i th that was just sort of a general point
+[08:39.04 - 08:41.41] Speaker 2: market research findings too so i can refer to
+[08:44.16 - 08:47.61] Speaker 3: yeah that's that's what i came up with there
+[08:48.67 - 08:51.23] Speaker 1: much um would you like to
+[08:54.45 - 08:54.60] Unknown: mm-hmm
+[08:58.65 - 08:58.99] Unknown: with me
+[09:05.16 - 09:05.49] Unknown: for the
+[09:32.80 - 09:32.98] Unknown: oops
+[09:51.04 - 09:53.79] Speaker 2: was it looking a bit right
+[09:54.77 - 09:55.46] Unknown: f
+[10:03.44 - 10:04.17] Speaker 4: oh is it in the right
+[10:04.86 - 10:06.68] Speaker 2: the plug hasn't come out at the
+[10:08.16 - 10:08.33] Unknown: is
+[10:12.74 - 10:13.08] Unknown: oh
+[10:14.77 - 10:18.52] Speaker 4: yeah actually m some of my points might overlap with what
+[10:19.20 - 10:35.47] Speaker 4: just mentioned but basically my method was like uh whatever brainstorming we did in the last meeting just took up a valuable points and started developing on that and there might be some missing loops in this thing which i think will uh take a feedback from the marketing because
+[10:36.91 - 10:52.98] Speaker 4: um i haven't had some marketing data and basically every product is market driven so purpose as william already said i would put it to simplify the interaction with t.v to make make it as simple as possible and to summarise i i would say it's it should be user-friendly by being easy to use
+[10:54.05 - 11:01.92] Speaker 4: rather than having a lot of complex buttons because you can have an engineering driven maybe having hundred buttons and maybe having uh a remote control which has the main features
+[11:03.15 - 11:06.22] Speaker 4: like volume control or channel ch changing the channel or whatever
+[11:07.41 - 11:37.36] Speaker 4: but we are to to make it unique so that people want to buy it will punch in these two uh features together so what the concept is to have a flip-top model the main functions such as which are like often used will be on the top and the complex functions which say you you can say like the young generation or trendy generation want to pro say program their favourite channels or whatever can be put in the middle part of the f flip flip-top so it's like it could be accessed by a wider range
+[11:37.36 - 11:46.54] Speaker 4: of audience and we can punch in new features such as uh added features such as shock-proof body and maybe a design to appeal to a lot of people
+[11:48.26 - 12:15.47] Speaker 4: findings most people prefer use user friendly rather than complex remote controls because there are times like uh people have used a remote control for say a year or something and they they are not used maybe thirty p to forty percent of the buttons so it's not of no use of punching in the uh trying to put in those things in on the top of the remote control and try to confuse a user as we saw we we have to make a profit also so we we can maybe go for an economies of of a higher production by fifty million we
+[12:16.49 - 12:23.78] Speaker 4: yeah with that i think we'll be able to achieve economies of scale also so we can given add in more features and make it less costly
+[12:25.44 - 12:26.11] Speaker 4: um
+[12:27.62 - 12:32.12] Speaker 4: that's so this is if you ask me personally i would make a
+[12:34.47 - 12:42.29] Speaker 4: flip-top with the trendy uh design and s maybe w we should look at also like the buttons w whether they are like soft or little hard because they
+[12:43.22 - 12:49.03] Speaker 4: tend to be a bit hard after uh continuous usage usage and all that so in overall a simple and a
+[12:50.84 - 12:51.76] Speaker 4: user friendly design
+[12:52.45 - 12:53.00] Speaker 2: mm
+[12:53.02 - 12:53.10] Speaker 2: i
+[12:53.75 - 12:54.69] Unknown: like if you want
+[12:55.51 - 12:57.99] Speaker 1: um i think we'll chat about it at the
+[12:59.42 - 13:02.32] Speaker 1: if anyone wants to write something down they want to bring up the
+[13:08.55 - 13:10.91] Speaker 2: oh it's diverging towards strange
+[13:12.60 - 13:13.39] Unknown: oh my gosh
+[13:22.68 - 13:23.03] Unknown: mm
+[13:27.27 - 13:28.56] Speaker 4: you'll have to this
+[13:31.85 - 13:32.76] Speaker 2: uh
+[13:35.94 - 13:37.96] Speaker 2: might manage a bit more
+[13:46.60 - 13:46.76] Unknown: there we
+[13:47.86 - 13:48.11] Unknown: more
+[13:50.72 - 13:50.98] Speaker 2: there we go
+[13:51.36 - 13:52.35] Speaker 2: is that okay
+[13:54.36 - 13:55.50] Speaker 4: yeah they pull it out now
+[13:56.79 - 13:59.65] Speaker 2: thank you just pull it closer a little bit
+[14:00.09 - 14:00.64] Speaker 3: you should be able
+[14:03.92 - 14:03.98] Unknown: yeah
+[14:04.90 - 14:05.43] Unknown: okay
+[14:05.64 - 14:16.76] Speaker 2: okay um i'm going to look at the functional requirements from the marketing point of view and uh obviously our starting point with marketing is always market research
+[14:17.27 - 14:35.44] Speaker 2: um so that's where we started we used our our usability lab the company's usability lab we did our usual selection methods to get a cross section of the general public male and female all age groups from fifteen upwards and um we observed them in the lab just their general use of the remote control you can see we had a hundred subjects
+[14:35.44 - 14:36.25] Speaker 2: there
+[14:37.29 - 14:40.89] Speaker 2: our findings lots of findings i've just summarised some of them here
+[14:41.53 - 14:55.49] Speaker 2: the overall thing which i've i've got at the top there in italics is that users dislike the look and feel of current remote controls so that has obvious design implications there um we found that seventy five per cent of users find most remote controls ugly
+[14:56.95 - 15:11.59] Speaker 2: 80% would spend more money when a remote control would look fancy we were quite surprised by that finding but um that's quite a high proportion of our our you know international target group are prepared to spend more money for something that's a bit nicer looking
+[15:12.21 - 15:22.52] Speaker 2: um current remote controls do not match well with the operating behaviour of the user overall for example you can see below there seventy five percent of users zap a lot so you've got
+[15:22.99 - 15:27.82] Speaker 2: person sunk back in the sofa channel hopping so again there's power implications there
+[15:28.43 - 15:41.08] Speaker 2: um fifty percent of users only use ten percent of the buttons so again a big design issue there um and possibly we can also cut back on cost if we don't have so many functions actually on the remote control
+[15:42.55 - 15:43.05] Speaker 2: um
+[15:46.90 - 16:02.15] Speaker 2: the biggest frustrations that people found with regard to personal preferences were um something that you you mentioned earlier uh remote controls are often lost in the room it's the slipping down the back of the sofa type of thing uh fifty percent were were particularly frustrated by that
+[16:02.71 - 16:06.99] Speaker 2: uh thirty four percent of people take said they take too much time to learn to use
+[16:07.50 - 16:15.21] Speaker 2: and i think that ties in with the um the previous finding of people only using ten percent of the buttons they just can't be bothered to learn about the other functions
+[16:16.07 - 16:16.46] Unknown: um
+[16:17.13 - 16:22.77] Speaker 2: slightly more than a quarter of people said it was bad for a repetitive strain injury
+[16:23.60 - 16:28.01] Speaker 2: you know the small movements of the remote control can lead to kind of shoulder and elbow problems
+[16:28.80 - 16:39.11] Speaker 2: um the vast majority of the thirty five and under age group would like um a liquid crystal display and speech recognition again that was to aid i think in uh
+[16:39.90 - 16:45.85] Speaker 2: when they've lost the actual remote control some kind of speech recognition something we didn't put to them but which i'm
+[16:45.88 - 16:54.21] Speaker 2: thinking of now is um even if perhaps the lost control can give off a bleep every now and again until you find it or a flashing light possibly
+[16:54.82 - 17:06.31] Speaker 2: um that trend reverses in the older age groups so thirty-five and unders who would like those two features that kind of evens out thirty five to forty five and in the older age group it kind of reverses they're not so bothered with this
+[17:08.36 - 17:14.55] Speaker 2: i had marvellous tables and things that i could show you but i think i'll just keep it simple if there's any more information i can email you extra
+[17:16.31 - 17:16.51] Unknown: yeah
+[17:20.32 - 17:20.58] Unknown: mm
+[17:21.72 - 17:24.86] Speaker 1: we have new project requirements um
+[17:31.11 - 17:32.98] Speaker 1: we're not going to be using
+[17:36.01 - 17:41.39] Speaker 1: partner consumers consider outdated with the internet now um
+[17:42.40 - 17:54.53] Speaker 1: our control is only going to be for t-v it's not going to be a combined control which limits you know all of the different things that it limits the cost for us but
+[17:55.54 - 17:56.73] Speaker 1: makes it easier to
+[17:58.75 - 17:59.32] Speaker 2: with this remote
+[18:00.64 - 18:04.48] Speaker 1: says for t.v. only so it looks like
+[18:05.51 - 18:11.80] Speaker 1: yeah i think maybe sky things like that might be incorporated into it but
+[18:14.25 - 18:17.17] Speaker 1: i don't know what do you think it just said for t-v-i
+[18:21.12 - 18:22.13] Speaker 1: video as well
+[18:23.65 - 18:24.39] Speaker 3: well i don't well i
+[18:26.06 - 18:28.28] Speaker 1: can you get combined t.v. and videos
+[18:30.13 - 18:37.76] Speaker 3: if you've got a sky box uh one of those sky plus boxes now you can record straight off the t v
+[18:38.84 - 18:42.32] Speaker 3: on to on to like the t-v hard drive or something
+[18:42.45 - 18:45.58] Speaker 1: i think we assumed it still got play and stop functions
+[18:47.86 - 18:53.87] Speaker 4: about that on the market research or something like regarding whether people want a combined something like that
+[18:54.29 - 19:00.55] Speaker 2: um we didn't really look into that but remember we found that finding that most people only use about
+[19:01.50 - 19:01.70] Unknown: of the
+[19:03.16 - 19:06.18] Speaker 2: that those did tend to be the basic channel-hopping things
+[19:06.60 - 19:13.11] Speaker 2: off for the video fast forwarding so on and i think it's sort of general knowledge that people do find programming their videos
+[19:15.12 - 19:15.80] Speaker 2: that's something we need
+[19:16.77 - 19:19.24] Speaker 3: as an idea on the uh speech recognition
+[19:20.38 - 19:21.70] Speaker 3: it would probably be quite
+[19:22.78 - 19:25.69] Speaker 3: and call for an entire speech recognition thing and they're not that
+[19:26.39 - 19:27.52] Speaker 2: called up that table
+[19:28.56 - 19:36.60] Speaker 2: those two questions the table relates to both questions so we didn't differentiate would you prefer an l-c-d screen that's multifunction remote and would you pay
+[19:38.08 - 19:42.34] Speaker 2: in a remote control so you can see how the the yes no
+[19:43.28 - 19:47.80] Speaker 2: the age group there a a substantial number of don't-knows in the older age group i think that's just general fear of new
+[19:50.49 - 19:56.20] Speaker 3: on on that again i just thought cause you can get those key chains now and you whistle and then
+[19:57.03 - 19:58.65] Speaker 3: a loud noise to let you know where it
+[20:00.03 - 20:00.68] Speaker 1: could be quite a
+[20:00.74 - 20:10.07] Speaker 1: we do have a budget limitation that we can't control ourselves so i think when we can take a cheaper option which still does
+[20:10.83 - 20:11.52] Speaker 1: kind of thing
+[20:12.19 - 20:21.92] Speaker 1: um because it is something i it needs to be the thing that you use to find it needs to be something that you don't lose you
+[20:23.67 - 20:32.03] Speaker 1: maybe on the t-v you could put like a pack on the t-v or something so you can't see the remote you go and press the button on top of the t-v and it beeps
+[20:32.95 - 20:33.11] Unknown: if
+[20:37.49 - 20:37.95] Speaker 1: yeah
+[20:38.00 - 20:52.53] Speaker 1: um the third thing was that we have to make sure the corporate image is very much incorporated into the handset um so we want logo we want um
+[20:54.90 - 21:03.71] Speaker 1: fashionable trendy i mean what you were talking about with the marketing um people paying more for it to look good
+[21:04.92 - 21:07.25] Speaker 1: um do we need to focus on that as
+[21:07.81 - 21:13.72] Speaker 2: further market research will be needed to kind of focus on what that is it's gonna be different for a fifteen year old than for somebody who's
+[21:14.70 - 21:22.25] Speaker 2: and also across the world of framing at the international market what is um attractive to a trendy new yorker and what is attractive to a retired south
+[21:24.65 - 21:34.06] Speaker 2: you get the idea it's it's gonna vary round the world at the end of the day the the engineering design is one thing it's the user interface design that may and that the sort
+[21:35.25 - 21:39.67] Speaker 2: fashionable aspect of it we might have to change the different markets round the world
+[21:40.43 - 21:45.39] Speaker 4: are we talking of a single model or maybe five six designs and all that
+[21:46.73 - 21:48.76] Speaker 3: y yeah you could you could have a number of different
+[21:49.22 - 21:51.65] Speaker 3: i mean inside that'd be essentially exactly the
+[21:52.25 - 21:52.61] Unknown: mm-hmm
+[21:56.75 - 21:57.16] Unknown: yeah
+[21:58.07 - 21:58.59] Unknown: so
+[22:00.38 - 22:02.09] Speaker 1: what about you were talking about the
+[22:03.95 - 22:14.69] Speaker 1: um the controls that are coming out now have kind of big rubber buttons not tiny little big rubber buttons but what about i mean because we've got to make it original
+[22:15.28 - 22:15.94] Speaker 1: 'kay
+[22:16.20 - 22:17.36] Speaker 1: what about
+[22:18.69 - 22:20.17] Speaker 1: um you know with the touch
+[22:22.06 - 22:22.57] Speaker 3: what i was
+[22:25.12 - 22:32.70] Speaker 1: so you it's like a little panel that you touch rather than a button which shouldn't wear out as much either
+[22:34.01 - 22:34.94] Speaker 3: wouldn't have to you don't
+[22:36.26 - 22:37.34] Speaker 1: have to put you some onto
+[22:38.40 - 22:46.28] Speaker 1: um i think that might appeal i'm thinking kind of japan i'm thinking uh young
+[22:50.89 - 22:51.70] Speaker 2: to sections of the
+[22:52.98 - 23:00.28] Speaker 1: but quite um easily labelled so that anyone can t oh yeah that's obvious what that's
+[23:00.98 - 23:02.59] Speaker 1: and it's not daunting to maybe the
+[23:05.71 - 23:22.28] Speaker 3: but also erg ergonomics as we're saying with the different designs ergonomics uh there's sort of physically different things cause um if you've ever seen the x-box they had to make two different sized controllers because people in japan wouldn't buy it because the
+[23:23.75 - 23:25.71] Speaker 3: too big because um
+[23:26.93 - 23:30.42] Speaker 3: they're cut just generally uh japanese people have small
+[23:31.96 - 23:36.21] Speaker 3: go around the controller which is uh so if you
+[23:36.76 - 23:43.76] Speaker 3: i don't know what cause you obviously you could have bigger buttons for some countries or something and smaller ones for others
+[23:44.36 - 23:53.88] Speaker 4: yeah uh maybe to as a it was indicated the uh risk uh uh for repeated use the injuries maybe your touch screen could be a better option for
+[23:55.31 - 23:55.73] Unknown: yeah
+[23:56.72 - 24:05.61] Speaker 4: so a bigger b okay so you you're dividing designs based on not only segment age groups you're desi uh dividing it according to the countries also the
+[24:06.33 - 24:08.78] Speaker 4: maybe for u.s. and all you can have a slightly bigger
+[24:09.97 - 24:11.62] Speaker 4: and maybe in japan i know you m you do have a
+[24:13.08 - 24:14.50] Speaker 1: have to
+[24:14.91 - 24:15.15] Unknown: one
+[24:16.56 - 24:21.67] Speaker 1: then the company can take it wherever they want to in in the sense that they can make it smaller or
+[24:22.23 - 24:23.65] Speaker 1: bigger or they can change features
+[24:25.43 - 24:27.83] Speaker 2: the internal d engineering design has got to remain the
+[24:29.60 - 24:30.84] Speaker 1: to focus on just one
+[24:31.80 - 24:34.68] Speaker 1: bog down in lots of different um
+[24:36.55 - 24:37.15] Unknown: um
+[24:37.56 - 24:41.52] Speaker 2: i'm concerned when you raise the the r.s.i. issue again repetitive strain injury
+[24:42.27 - 24:48.97] Speaker 2: i don't think just moving your finger round on a small screen is going to deal with that enough i think that is still a kind of question mark issue how we deal with that
+[24:52.30 - 24:54.62] Speaker 2: to be caused by repetitive small movement
+[24:56.07 - 24:58.13] Speaker 2: i'm d i really can't get my hair drawn this one this
+[24:58.70 - 25:01.74] Speaker 2: to spawn to a future meeting but it's something we should think about
+[25:01.92 - 25:04.56] Speaker 3: i yeah i was just thinking about how you could combat that
+[25:05.54 - 25:10.16] Speaker 3: without without doing something where you have to move your
+[25:18.06 - 25:19.09] Speaker 1: way that you kind of
+[25:20.84 - 25:21.77] Speaker 1: that kind of issue
+[25:22.14 - 25:28.75] Speaker 2: do we have to initially um you know looking at the findings here focus on
+[25:30.20 - 25:36.26] Speaker 2: younger age group initially and then broaden out the market later do we really have to go for everyone right
+[25:38.36 - 25:39.40] Speaker 4: on the biggest market
+[25:39.65 - 25:40.20] Speaker 2: mm
+[25:41.54 - 25:42.65] Speaker 4: of twenty to thirty five
+[25:43.74 - 25:47.45] Speaker 2: ideas we're automatically talking about business people young people trying to
+[25:48.15 - 25:50.02] Speaker 1: we're talking about um
+[25:52.03 - 26:03.88] Speaker 1: the type of company that we're working for as well that they want um it to be fashionable they want it to be trendy and you wouldn't automatically assume associate that with the older
+[26:05.20 - 26:11.44] Speaker 1: now with the baby boomers the older generations are actually larger they have a greater
+[26:12.47 - 26:12.63] Unknown: that's
+[26:14.18 - 26:17.53] Speaker 1: but i don't think we're focusing on that i think we are focusing on a sort of
+[26:19.27 - 26:19.83] Unknown: um
+[26:21.24 - 26:22.56] Speaker 1: business kind of class
+[26:23.65 - 26:31.19] Speaker 2: thinking of budgetary issues too for when it does get to the sort of broad scale marketing stage we want to you know not waste money not be
+[26:33.03 - 26:33.35] Unknown: uh
+[26:35.40 - 26:42.60] Speaker 2: you know focus on where the idea will be taken up first it's most likely to be taken up first of all where the main purchasing power is coming from for a product like this
+[26:44.71 - 26:51.50] Speaker 1: okay so the remote control functions um we've got the
+[26:52.95 - 26:56.12] Speaker 1: we've got the video now there is um
+[26:57.50 - 27:01.37] Speaker 1: i can't remember what it's called the little code at the end of program
+[27:05.80 - 27:11.91] Speaker 1: we could use that as an alternative to programming in times things like
+[27:13.67 - 27:15.23] Speaker 1: i always find that really easy when i
+[27:17.06 - 27:17.55] Unknown: um
+[27:18.84 - 27:27.58] Speaker 1: because you've got your general record anyway so if you there's a programme on you want to put record on that's fine but if you do want to take
+[27:29.19 - 27:36.11] Speaker 1: if you're going to you put the number in and it's just a number it's not a date it's not time it's not a channel it's not when it finishes it's
+[27:38.96 - 27:42.37] Speaker 3: and you wouldn't you wouldn't need a a whole host of extra buttons for that
+[27:42.93 - 27:44.21] Speaker 3: what because you've already gotten
+[27:46.49 - 27:48.17] Speaker 2: i've not come across that function but it sounds
+[27:50.41 - 27:51.71] Speaker 1: um if you look in the
+[27:52.70 - 27:55.75] Speaker 1: guide or any t v guide there's a five
+[27:57.05 - 27:59.04] Speaker 1: afterwards and that's number you put
+[28:00.39 - 28:09.53] Speaker 1: recorded that it's going to be on on tuesdays at ten o'clock on the seventeenth things like that so you don't have to worry about dates and you don't have to worry about
+[28:11.04 - 28:13.46] Speaker 1: um and it has been around for
+[28:14.58 - 28:16.53] Speaker 3: for a long time it's just it's not very well
+[28:19.24 - 28:20.13] Speaker 1: awareness was kinda
+[28:21.19 - 28:22.04] Speaker 1: to the forefront about
+[28:23.32 - 28:30.94] Speaker 3: though if you if you've got something like sky anyway you can just click on it you can just press the button on the program once and it'll record that
+[28:32.33 - 28:34.57] Speaker 3: you press it on it twice and it will record the whole series
+[28:34.61 - 28:35.90] Speaker 3: excellent
+[28:37.01 - 28:37.33] Unknown: that
+[28:38.63 - 28:40.64] Speaker 3: but just have that s function
+[28:41.36 - 28:42.03] Speaker 3: would be really good
+[28:42.21 - 28:42.94] Unknown: okay so
+[28:43.21 - 28:51.96] Speaker 2: can i just run this past you while it occurs to me i don't mean to quickly jump from one subject to another but just discussing the different age groups and targeting the different age groups
+[28:52.47 - 29:00.12] Speaker 2: it occurs to me we're already a producer on mobile phones that that's kind of what led us onto comparing t-v remote controls with with their design features um
+[29:01.10 - 29:07.40] Speaker 2: chain companies like carphone warehouse you can pop it any time with a phone that you bought for them if you've got any problems with it and they'll fix it
+[29:08.31 - 29:08.55] Unknown: you can
+[29:10.81 - 29:12.55] Speaker 2: is it worthwhile with with our
+[29:13.09 - 29:22.19] Speaker 2: retail outlets having a a similar um kind of service so that if older users were deterred from buying this if they know they can just pop into one of our high street outlets
+[29:23.15 - 29:29.14] Speaker 2: that you know which button is that i press for this that that's a free as a free aspect of our service would that not make it more attractive to them
+[29:29.22 - 29:42.38] Speaker 3: mm but the only problem is that with a mobile phone you signed for a contract so they um the companies who uh who you deal with have actually they've they've got an obligation
+[29:45.48 - 29:53.75] Speaker 3: i mean it's it's fair enough that i have some sort of help service but i i'm not sure how much the cost would be
+[29:54.43 - 30:00.41] Speaker 1: the functionality of it in the sense that you're sitting there you're pressing this button and your t.v. is not doing it
+[30:00.71 - 30:01.17] Speaker 1: oh right
+[30:01.25 - 30:02.49] Speaker 1: taking your t.v. and
+[30:03.69 - 30:05.92] Speaker 1: this is what i'm doing it's not working i want to do an i d
+[30:06.07 - 30:13.23] Speaker 2: if it was something as simple as you couldn't change the channel but i mean for if there were any more or are we absolutely definite it's only gonna be for t.v. and video
+[30:16.39 - 30:18.22] Speaker 3: i mean in stu instruction books
+[30:20.24 - 30:23.07] Speaker 1: they're there's customer service
+[30:24.17 - 30:25.01] Unknown: service
+[30:26.72 - 30:28.35] Speaker 1: thing that you can phone up and speak
+[30:29.09 - 30:32.90] Speaker 1: and that way there's no call out charge there's no extra the
+[30:33.39 - 30:33.92] Speaker 1: to walk to a
+[30:36.38 - 30:39.35] Speaker 4: of an effort for a person to for a phone maybe he might walk down the
+[30:40.36 - 30:41.83] Speaker 4: but for a remote he will just
+[30:45.95 - 30:46.92] Speaker 1: on making the manual
+[30:49.39 - 30:50.90] Speaker 1: because a lot of them are just
+[30:51.75 - 30:52.55] Unknown: and lots and lots of
+[30:55.96 - 30:58.16] Speaker 1: something goes wrong and then you try and search through it
+[31:01.23 - 31:19.22] Speaker 1: um what other functions we need i'm not sure if we need a design um decision now but we should think about c c cause you've got the dilemma between oh batteries that's what i was thinking about what about phone batteries what kind of battery is that
+[31:19.58 - 31:28.51] Speaker 3: um the the specially made for the for the mobile phones but they come with the charger i mean you could you could bundle a
+[31:30.18 - 31:30.69] Unknown: quite long
+[31:31.92 - 31:36.61] Speaker 1: and if you had uh when you s the thing that you get with um mobile house
+[31:38.13 - 31:40.21] Speaker 1: it in its charger when you're not using it
+[31:41.69 - 31:44.95] Speaker 1: but it doesn't really matter because it never really runs out because it lasts a long time
+[31:45.40 - 31:48.26] Speaker 1: charged um something like that should
+[31:50.09 - 31:57.27] Speaker 3: yeah if you if you had if you had one of those uh just coming back to your other point about pressing the button and setting off the bleeper in the room that could uh
+[31:58.20 - 31:58.96] Speaker 1: yeah it could be on
+[32:00.57 - 32:01.07] Speaker 1: okay
+[32:03.61 - 32:05.37] Speaker 4: are we talking of a concept of a rechargeable
+[32:06.72 - 32:07.24] Speaker 3: station
+[32:10.74 - 32:12.61] Speaker 1: so the rechargeable would be your
+[32:13.39 - 32:13.69] Unknown: yeah
+[32:14.68 - 32:15.70] Speaker 3: yeah that that would be
+[32:16.78 - 32:19.30] Speaker 3: that would mean they wouldn't have to go out buying batteries all the
+[32:20.59 - 32:21.32] Speaker 1: it's cheaper in the
+[32:21.80 - 32:32.95] Speaker 1: um um the the shape you got trendy i don't want a big box with lots of things you don't want a tiny sort
+[32:33.85 - 32:34.09] Unknown: thing
+[32:35.26 - 32:37.97] Speaker 1: then you have got the repetitive strain engine no matter how
+[32:39.66 - 32:42.45] Speaker 1: and watch you try and make it simple um
+[32:42.61 - 32:46.08] Speaker 2: and we don't w i mean so many remote controls look absolutely identical
+[32:47.12 - 32:55.35] Speaker 2: things with the same coloured buttons or crammed in on the surface we definitely an o an obvious thing a very simple thing is to get away from these brown rectangles
+[32:56.19 - 32:56.69] Speaker 2: we don't want
+[33:00.08 - 33:00.74] Speaker 1: um
+[33:02.82 - 33:11.45] Speaker 4: what i was thinking of a design which nokia uh ha came off with almost six or seven years back basically we have a flat one it it looks like a
+[33:12.79 - 33:14.74] Speaker 4: that's very strenuous because your thumb is slightly
+[33:15.85 - 33:23.72] Speaker 4: so they come up with something like this covered up so here and you don't have to you know bend your thumb too much so it's like a you can say
+[33:25.98 - 33:26.53] Unknown: okay
+[33:27.44 - 33:29.83] Speaker 4: uh so what happens is you don't have to
+[33:30.41 - 33:32.85] Speaker 4: press your thumb two down like so it's
+[33:36.55 - 33:38.79] Speaker 4: was like you know moulded according to your
+[33:40.20 - 33:43.59] Speaker 4: you hold of it's kind of semi-circular in the bottom something like that
+[33:44.01 - 33:44.51] Speaker 4: okay
+[33:44.82 - 33:46.08] Speaker 4: i wouldn't say exactly semi-subglue
+[33:47.82 - 33:50.26] Speaker 1: the company logo
+[33:51.50 - 33:59.21] Speaker 1: um things that are associated with the company in view to try and incorporate that into the design of the
+[34:03.22 - 34:10.75] Speaker 1: for example if it was a c or something like that you could have it in a vague c shape that opens up
+[34:13.94 - 34:18.75] Speaker 1: um something along those lines to be able to incorporate it quite
+[34:20.40 - 34:26.45] Speaker 1: um obviously into the design while also making it quite different from anything else that's there
+[34:27.28 - 34:27.77] Speaker 4: we could look in
+[34:28.39 - 34:29.23] Speaker 2: mobile
+[34:30.96 - 34:32.74] Speaker 4: what we were talking is to make it uh
+[34:34.10 - 34:43.05] Speaker 4: rather than like seashells logo could become means you could put a logo in the corner of a the model rather than you know trying to make it like a seashell over your tel tell
+[34:43.69 - 34:45.99] Speaker 1: need to think about how it is gonna look different
+[34:47.03 - 34:50.17] Speaker 2: i think that's that sounds a really attractive idea
+[34:51.31 - 34:54.69] Speaker 2: like that before if it kind of yeah and that opens out into your
+[34:56.67 - 35:08.26] Speaker 2: to ho you can make it lightweight plastic nice to hold in the palm of the hand and just because you're having to actually insert in between the two covers that's gonna take care of some of the additive strain injury try and prevent a lot of it i would think
+[35:08.82 - 35:09.70] Speaker 2: i think it's a really nice
+[35:11.89 - 35:20.01] Speaker 2: you can get you know even though we're using plastic you can still i mean think of the designs you can get in plastic we can do a nice conch shell or scallop shell
+[35:20.58 - 35:21.21] Speaker 2: exterior
+[35:21.65 - 35:26.46] Speaker 1: or you could do um different like you get with mobile phones different
+[35:28.28 - 35:30.00] Speaker 1: different kind of
+[35:31.11 - 35:33.18] Speaker 1: you could have like psychedelic
+[35:34.77 - 35:37.97] Speaker 1: younger people and sleek ones
+[35:38.59 - 35:42.47] Speaker 2: chance of it being lost too it's not like a chocolate brown lozenge that's gonna go down the
+[35:43.71 - 35:50.22] Speaker 2: to put it on their mantle piece or whatever as a c if it looks attractive enough as a kind of ornament they don't they're not gonna lose it so much then either
+[35:51.63 - 35:52.59] Speaker 2: it's easiest a bit nice to
+[35:55.57 - 35:58.59] Speaker 4: some say five six designs and then choose which one
+[35:59.84 - 36:00.31] Unknown: like
+[36:00.83 - 36:01.63] Speaker 4: most common design
+[36:02.96 - 36:04.61] Speaker 4: we can like think of five six three cents
+[36:04.98 - 36:07.49] Speaker 1: right i think we have to round it up um
+[36:07.99 - 36:08.45] Unknown: can i just
+[36:09.31 - 36:14.89] Speaker 2: over the new project requirements so that i haven't missed anything so it's no teletext it's only for t.v. and by implication
+[36:16.14 - 36:21.32] Speaker 2: corporate image should be incorporated in the remote control um something about video plus
+[36:22.36 - 36:28.45] Speaker 1: that was um in cutting down the number that was kind of separate that was cutting down the
+[36:31.01 - 36:33.69] Speaker 1: it simpler so instead of having lots
+[36:36.02 - 36:38.95] Speaker 2: you that comes up on the l-c-d-o reminder about using video plus
+[36:39.57 - 36:40.87] Speaker 2: so that they will look at the guide and
+[36:42.34 - 36:46.24] Speaker 2: or is is this nothing to do with the project requirements is this just that was an add-on feature
+[36:46.97 - 36:48.48] Speaker 1: which kinda takes the place
+[36:49.29 - 36:51.48] Speaker 1: a button to press for the date and having
+[36:51.95 - 36:53.33] Speaker 1: to press for the channel things
+[36:58.36 - 37:14.94] Speaker 1: an advert advertisement feature um rather than design feature you know drawing attention to that and also paid um lip service in the instruction manual because it's very simple so putting it down in words should be
+[37:15.69 - 37:16.68] Speaker 2: and the rechargeable battery
+[37:17.53 - 37:19.88] Speaker 2: or anything else there that we i
+[37:20.70 - 37:21.93] Speaker 2: requirements
+[37:29.95 - 37:32.52] Speaker 1: go up the buttons but i think
+[37:33.31 - 37:35.22] Speaker 1: that with the design of
+[37:37.11 - 37:39.18] Speaker 2: that's not at the moment a requirement it's something we're looking
+[37:41.04 - 37:41.75] Speaker 2: research at some
+[37:43.29 - 37:45.00] Speaker 1: um there being an alarm or something i'm
+[37:47.95 - 37:48.45] Unknown: um
+[37:50.05 - 38:00.31] Speaker 1: learning how to use it should be as simple as possible but there aren't gonna be that fun that many functions incorporated into it so it should be fine and the i d the instruction manual
+[38:00.86 - 38:03.84] Speaker 1: i don't know if we deal with that um
+[38:05.95 - 38:06.43] Speaker 1: i think
+[38:11.41 - 38:11.78] Unknown: what's that
+[38:13.25 - 38:14.14] Speaker 1: i think that's us
+[38:14.55 - 38:14.76] Unknown: what would
+[38:15.93 - 38:20.03] Speaker 2: to look at before the next meeting or shall i just sort of generally look at all the issues involved
+[38:20.12 - 38:23.75] Speaker 1: i th think you might get guidance but um
+[38:25.50 - 38:25.64] Unknown: i
+[38:27.17 - 38:28.46] Speaker 1: ensure in the manuals
+[38:29.04 - 38:29.62] Speaker 1: could be a
+[38:31.60 - 38:38.51] Speaker 1: demonised thing uh there everyone's got like a big pile of them but no one really uses them
+[38:38.57 - 38:39.14] Speaker 1: okay
+[38:39.32 - 38:39.74] Speaker 1: um
+[38:49.28 - 38:49.81] Unknown: good back to
+[38:50.87 - 38:51.50] Unknown: right okay
+[38:53.43 - 38:57.39] Speaker 1: i think you can email me if there's any more questions
+[38:59.29 - 39:01.97] Speaker 1: i think we have to have some more

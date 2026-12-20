@@ -7,10 +7,10 @@
   - Applies **L2 normalization** and **`scikit-learn` K-means** clustering (`2–4` user-selected speakers).
   - Merges adjacent speaker turns and assigns anonymous labels (`Speaker 1`, `Speaker 2`, ...) in order of appearance.
 - **Transcript Alignment (`meetingai/alignment.py`)**:
-  - Aligns Whisper ASR segments with diarized speaker turns via **maximum timestamp overlap** (falling back to nearest turn on zero overlap) while preserving strict chronological order.
+  - Runs diarization before ASR and splits each VAD interval at estimated speaker boundaries, then recognizes each ≤30-second speaker-conditioned chunk and assigns its label. Uncovered intervals are marked Unknown.
 - **Integrated Pipeline & Evaluation (`meetingai/pipeline.py`, `meetingai/evaluation.py`, `run_evaluation.py`)**:
-  - Connects Member 1's audio preprocessing, Member 2's energy-based RMS VAD + `openai/whisper-small.en` baseline (and boundary repetition removal), Member 3's fine-tuned / LoRA Whisper checkpoint support, and Member 4's diarization + alignment.
-  - Evaluates speaker turns on all 8 held-out AMI test meetings (`ES2004a–d`, `ES2014a–d`) using optimal **Hungarian label-matched agreement** (`scipy.optimize.linear_sum_assignment`).
+  - Connects Member 1's audio preprocessing, Member 2's energy-based RMS VAD + `openai/whisper-small.en` baseline, Member 3's fine-tuned / LoRA Whisper checkpoint, and Member 4's diarization + alignment. Non-overlapping speaker chunks retain genuine repeated words.
+  - Evaluates speaker turns on all 8 reconstructed held-out AMI test meetings (`ES2004a–d`, `ES2014a–d`) using audio-derived VAD and Hungarian label matching, reporting agreement and non-overlap DER. See `INTEGRATION_NOTES.md` for protocol limitations.
 - **Desktop GUI (`gui_app.py`)**:
   - Upload **WAV/MP3** files or load a sample from the 8 AMI test meetings.
   - Audio playback (**Play / Pause-Resume / Stop**, clickable transcript timestamps, live playhead).
@@ -20,13 +20,15 @@
   - Handles **invalid/corrupted audio files** and **empty/silent speech** gracefully.
 
 ## Disk Safety
-All downloaded HuggingFace & SpeechBrain model weights are cached inside `model_cache/` on `D:\` (configured automatically in `meetingai/config.py`), keeping `C:\` clean.
+Downloaded HuggingFace and SpeechBrain weights are cached in the module's `model_cache/` (or an existing compatible sibling cache). Do not commit cache or dataset files.
 
 ## Overlapping Speech Handling & Limitation
-> Simultaneous speech separation is not performed: each time segment is assigned to the single dominant speaker cluster with maximum timestamp overlap. When multiple speakers talk simultaneously, the transcript reflects the dominant or mixed ASR output under one speaker label.
+> Simultaneous speech separation is not performed. Speech is split at estimated speaker boundaries before transcription, but short turns and imperfect clustering may still cause attribution errors.
 
 ## Setup & Run Instructions
-1. Install dependencies (already installed in active Python 3.10 environment):
+See `INTEGRATION_NOTES.md` for M1/M3 local path setup and release checks. The revised implementation passed real-model integration with M3, and the eight-meeting evaluation is in outputs/integrated_v2. The reconstructed non-overlapping protocol produced mean DER 18.41%, clip-level accuracy 83.30%, covered-time agreement 98.33%, and reference coverage agreement 82.66%. These are not overlapping-speech or full live-ASR benchmark scores.
+
+1. Install dependencies in a compatible Python virtual environment:
    ```powershell
    pip install -r requirements.txt
    ```
@@ -38,7 +40,10 @@ All downloaded HuggingFace & SpeechBrain model weights are cached inside `model_
    ```powershell
    python run_evaluation.py
    ```
-4. Run automated unit & end-to-end verification tests:
+4. Run automated unit & end-to-end verification tests (the latter requires dataset and M3 adapter):
    ```powershell
+   python -m unittest test_speaker_chunks -v
    python test_member4.py
+   python test_integrated_m3.py
    ```
+

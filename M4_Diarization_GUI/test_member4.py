@@ -21,6 +21,7 @@ from meetingai.alignment import (
     TranscriptSegment,
     align_transcript_with_speakers,
     export_aligned_txt,
+    speaker_conditioned_chunks,
 )
 from meetingai.audio_utils import InvalidAudioError, load_and_normalize_audio
 from meetingai.config import AUDIO_PACKAGE_DIR, TEST_CLIPS_CSV, VADConfig
@@ -132,11 +133,11 @@ def test_end_to_end_pipeline_and_empty_speech() -> None:
             vad_config=VADConfig(threshold=0.005),
         )
         assert res.empty_speech is False, "Expected non-empty speech on AMI composite"
-        assert len(res.diarization.turns) >= 1
-        assert len(res.aligned_entries) >= 1
+        assert len({t.speaker for t in res.diarization.turns}) == 2
+        assert len({e.speaker for e in res.aligned_entries if e.speaker != 'Unknown'}) == 2
         payload = res.to_json_dict()
         assert "transcript" in payload and len(payload["transcript"]) >= 1
-        assert json.loads(json.dumps(payload))["num_speakers_clustered"] <= 2
+        assert json.loads(json.dumps(payload))["num_speakers_clustered"] == 2
         print(
             f"[PASS] End-to-end real Whisper + ECAPA pipeline: "
             f"{len(res.aligned_entries)} aligned entries, "
@@ -165,3 +166,4 @@ if __name__ == "__main__":
     test_end_to_end_pipeline_and_empty_speech()
     test_gui_smoke()
     print("\nALL MEMBER 4 TESTS PASSED.")
+

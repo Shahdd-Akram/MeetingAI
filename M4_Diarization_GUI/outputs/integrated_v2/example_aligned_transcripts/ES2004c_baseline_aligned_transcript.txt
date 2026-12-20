@@ -1,0 +1,427 @@
+[00:00.02 - 00:02.03] Speaker 1: i'll wait until your om picked up.
+[00:17.57 - 00:19.13] Speaker 1: look at the creams.
+[00:22.85 - 00:23.19] Unknown: okay.
+[00:29.76 - 00:30.24] Unknown: okay.
+[00:50.13 - 00:50.55] Unknown: oh.
+[00:52.39 - 00:52.79] Speaker 1: better anyway
+[00:54.47 - 00:54.75] Unknown: thanks.
+[01:18.08 - 01:18.56] Speaker 2: okay.
+[01:19.22 - 01:19.60] Speaker 1: hmm
+[01:20.08 - 01:20.79] Speaker 1: welcome back.
+[01:23.28 - 01:23.87] Speaker 1: have fun!
+[01:25.13 - 01:25.36] Speaker 1: you
+[01:25.44 - 01:28.20] Speaker 1: right, this is our conceptual design.
+[01:31.52 - 01:33.52] Speaker 1: i think we're slightly ahead of ourselves.
+[01:34.77 - 01:35.34] Speaker 1: from the last
+[01:38.49 - 01:39.69] Speaker 1: yeah.
+[01:41.04 - 01:49.75] Speaker 1: this is where we talk about properties, materials, user interface.
+[01:50.75 - 01:51.60] Speaker 1: trend watching.
+[01:51.92 - 01:52.28] Speaker 1: hmm
+[01:52.69 - 01:55.01] Speaker 1: so i think we've touched on a few things.
+[01:56.64 - 01:58.91] Speaker 1: to that already but we'll just go over it.
+[02:00.40 - 02:01.07] Speaker 1: umm...
+[02:02.98 - 02:23.36] Speaker 1: the minutes from last time, we had a couple of changes in our plans in that we couldn't use teletext, it wasn't going to be a control for everything, and that we had to incorporate the image of the company into it somehow.
+[02:24.72 - 02:45.39] Speaker 1: we have decided on leaving out the voice recognition. we've decided on there being a flip design and a different shape from what's normal. we were thinking a shell, but something along those lines is just a different shape from what's normal.
+[02:48.97 - 02:52.10] Speaker 1: you were going to look into the rechargeable batteries
+[02:52.32 - 02:52.65] Speaker 1: yep.
+[02:53.31 - 02:57.41] Speaker 1: and we're going to think about the port and an alarm for getting it.
+[02:58.09 - 03:07.15] Speaker 1: things like that. and our market was going to be young business, kind of.
+[03:08.62 - 03:10.53] Speaker 1: okay, so shall we start with the first?
+[03:13.33 - 03:14.51] Speaker 2: we just connect up.
+[03:21.10 - 03:21.44] Unknown: thank you.
+[03:37.91 - 03:48.53] Speaker 2: okay, so we decided on our market and so this feedback from the marketing department is really about trend watching.
+[03:49.82 - 03:52.39] Speaker 2: the methods we use to decide on
+[03:54.62 - 04:09.33] Speaker 2: current trends and so on, market trends, or that we did our usual market research study with our 100 subjects. and the general feedback from them is that the most, i'm sorry, i'm slightly tongue tied after lunch,
+[04:11.19 - 04:28.83] Speaker 2: we decided on the most important aspect required in a remote control device and we'll come to that later. so that was one of the first things we did. also with our company being forerunners in putting fashion into technology, we also looked at a fashion update using our consultants on fashion and design in paris and milan.
+[04:30.29 - 04:38.00] Speaker 2: so the general findings from that was in the market trends, the most important aspects for remote controls were
+[04:38.60 - 04:49.55] Speaker 2: people want a fancy look and feel rather than the current functional look and feel of remote controls. they also want a remote control to be technologically innovative.
+[04:50.90 - 05:06.40] Speaker 2: and of course as we predicted that it should be easy to use. now i should point out that the first of those findings, fancy look and feel, is the most important, it's twice as important as the second, technologically innovative, which is in turn twice as important as being easy to use.
+[05:07.84 - 05:15.98] Speaker 2: so possibly that the feature that we put first is actually third. it's still important, but it's third in order of preference for the subject that we looked at.
+[05:16.96 - 05:39.12] Speaker 2: ok. now the fashion update, which relates to very personal preferences among our subject group, we found from our consultants in paris and milan, who attended all the design and fashion fairs then, that fruit and vegetables are going to be the theme for clothes, shoes, and furniture. so should we be thinking of using something like that in our remote control design too?
+[05:40.14 - 05:56.39] Speaker 2: there also seems to be a trend towards a spongy feel to materials, again, in contrast to last year. so a lot of interesting feedback. they're both in our market research departments and from our people in paris and milan. it'd be interesting to see what our design people make of that.
+[05:56.94 - 05:57.17] Speaker 1: you
+[05:57.29 - 06:00.19] Speaker 1: okay, thank you very much.
+[06:00.73 - 06:00.82] Unknown: you
+[06:01.49 - 06:03.18] Speaker 1: let's start from the inside and work our way around.
+[06:05.95 - 06:07.42] Speaker 2: has any questions about that.
+[06:11.04 - 06:13.09] Unknown: yes, thank you
+[06:20.97 - 06:21.13] Unknown: you
+[06:28.56 - 06:29.72] Speaker 1: i hate those little things.
+[06:29.94 - 06:30.29] Speaker 1: yeah.
+[06:30.96 - 06:35.20] Speaker 1: especially if you do them on too tight and you can't get the leverage on them, won't it?
+[06:43.02 - 06:44.54] Unknown: okay.
+[06:51.89 - 07:01.69] Speaker 3: this is all about the design of the edge components and the availability of the components we have in stock at the moment.
+[07:02.51 - 07:05.01] Speaker 3: first, the
+[07:06.23 - 07:30.53] Speaker 3: into the method, the main idea of the whole thing is just so you just press buttons and it should activate things on the tv and we discussed last meeting that it should be easy to find. also in this study i've looked into the availability of some of the materials because some of the things that we looked at last time unfortunately aren't available.
+[07:31.06 - 07:31.40] Unknown: okay.
+[07:32.68 - 07:52.11] Speaker 3: i've got my nice little picture there. this is the chip called the ta111835 which is what's used in pretty much every remote control because it sends out standard signals based on your input and it's pretty much used for all
+[07:52.50 - 07:58.53] Speaker 3: remotes at the moment and then we're looking into battery options.
+[07:59.86 - 08:17.42] Speaker 3: there's actually no rechargeable option available so i saw the standard aa and aaa which we thought were a bit too bulky at the moment. dynamo charging, i thought that might be a bit silly to
+[08:18.90 - 08:19.90] Speaker 3: it's
+[08:22.82 - 08:24.46] Speaker 3: up your remote control before you use
+[08:26.77 - 08:28.39] Speaker 1: long can you get out of that i mean can
+[08:29.23 - 08:31.87] Speaker 1: up and then wind it for two minutes and then that's it for the
+[08:32.68 - 08:46.88] Speaker 3: yeah, i presume you wouldn't have to wind it for very long, but i don't think it's really sort of necessary when you think of the next two options like the solar charging.
+[08:47.42 - 08:50.97] Speaker 3: because most people have the light on in the room anyway
+[08:53.21 - 08:53.58] Unknown: just
+[08:58.83 - 08:59.10] Speaker 1: you
+[08:59.17 - 08:59.45] Speaker 1: to be
+[09:00.83 - 09:10.99] Speaker 4: regarding the sizes which one you think will be like because we have to take into consideration size also so maybe it's standard triple m might take lesser space and dynamo might take
+[09:12.20 - 09:16.95] Speaker 3: yeah, the dynamo would take more space because you actually need a physical sort of handle to wind
+[09:17.47 - 09:19.69] Speaker 1: make sure the solar is from the sun.
+[09:21.02 - 09:21.30] Unknown: thank you.
+[09:23.13 - 09:24.05] Speaker 1: know.
+[09:27.04 - 09:30.71] Speaker 1: you don't want to limit your market. i mean people who live in basement flats, there's not that many.
+[09:33.59 - 09:34.43] Speaker 2: if we're ever marketing.
+[09:35.36 - 09:35.49] Unknown: and
+[09:36.27 - 09:39.51] Speaker 3: most people also watch tv in the
+[09:40.59 - 09:46.63] Speaker 1: but then it would be charging through the day. i think the point is it charges through the day and then you've got it
+[09:49.01 - 09:49.89] Speaker 3: the next one.
+[09:50.62 - 09:54.83] Speaker 3: the kinetic charging which is like you get it in wrist
+[09:56.27 - 10:08.04] Speaker 3: you don't even notice it. i mean the amount of probably moving around you'd be doing all the time would charge it up. i don't think you'd ever need to actually physically start shaking it up to make it work.
+[10:08.54 - 10:13.33] Speaker 4: and are this like a, what is the life of the kinetic battery? it runs for long.
+[10:14.12 - 10:19.50] Speaker 3: yeah, it charges into some form of, it's a smaller
+[10:20.80 - 10:22.03] Speaker 3: charges into.
+[10:22.69 - 10:27.53] Speaker 3: and the size of a watch battery because they use them quite
+[10:28.74 - 10:32.10] Speaker 3: and thou that would would last for
+[10:32.84 - 10:34.39] Speaker 3: um...
+[10:34.94 - 10:39.12] Speaker 3: well i'm not entirely sure how long it would last but i've never seen one run
+[10:40.72 - 10:44.45] Speaker 1: watch it's on your wrist. so it's on your whole body. it's on your body the whole time
+[10:45.90 - 10:49.24] Speaker 1: so you're walking around, you're doing things. it is moving a lot of the time.
+[10:51.43 - 10:52.89] Speaker 1: to tv and then you put it on the side.
+[10:53.30 - 10:54.69] Speaker 1: it up to change it and then you put it on the
+[10:57.42 - 11:01.93] Speaker 3: i think it is because if you think about it, the watch, although it's only a tiny
+[11:02.56 - 11:05.59] Speaker 3: amount it's it's um...
+[11:06.30 - 11:11.97] Speaker 3: it's always moving for the whole day and they don't run out overnight when you leave them on the
+[11:13.33 - 11:21.29] Speaker 3: and for the same reason, you're only using it for an incredibly short amount of time just to send the signal, and then you're finished with it.
+[11:26.90 - 11:28.37] Speaker 2: referring back to solar charging is
+[11:29.37 - 11:35.53] Speaker 2: with standard batteries? could people put standard batteries in but they could leave it in the sunlight for solar
+[11:37.79 - 11:38.19] Speaker 3: yeah
+[11:39.92 - 11:50.53] Speaker 3: you could have a dual power thing but the thing with the solar cells is you would need to put them on the case because on a calculator
+[11:51.77 - 11:54.36] Speaker 3: they're quite big and they all look at us.
+[11:59.23 - 12:00.50] Speaker 1: for
+[12:02.30 - 12:02.46] Unknown: to
+[12:03.28 - 12:10.13] Speaker 3: the normal batteries would be the cheapest, i presume then it would actually be the solar charging ones.
+[12:10.72 - 12:11.29] Speaker 3: the
+[12:12.47 - 12:18.34] Speaker 3: i think they're not very resistant to dropping because if
+[12:19.15 - 12:20.06] Speaker 3: yeah, if you
+[12:21.71 - 12:28.50] Speaker 3: you'd need to charge a remote wouldn't be that big but i mean if remotes always get thrown around and stuff so
+[12:33.65 - 12:38.99] Speaker 3: i mean calculators you don't really throw around a lot. whereas remotes you do.
+[12:41.04 - 12:42.38] Speaker 1: have a battery in
+[12:43.10 - 12:44.24] Speaker 3: yeah, they've got jill.
+[12:45.31 - 12:46.97] Speaker 3: the batteries are smaller i think.
+[12:48.01 - 12:54.61] Speaker 4: like sorry which one would last the longest because we don't want customers to be like you know charging like a mobile phone every day
+[12:58.26 - 12:59.34] Speaker 4: look at the life also
+[12:59.63 - 13:04.79] Speaker 3: yeah, if you had something using the standard
+[13:06.00 - 13:08.26] Speaker 3: batteries and the solar charging.
+[13:08.88 - 13:10.70] Speaker 3: i don't think you'd
+[13:11.43 - 13:16.41] Speaker 3: i think it would, well you know how long the standard aa's would last in
+[13:18.29 - 13:19.04] Speaker 2: of the whole
+[13:22.23 - 13:26.29] Speaker 1: can we add in an attachment to clothing feature?
+[13:26.95 - 13:27.27] Unknown: okay.
+[13:27.99 - 13:30.93] Speaker 1: can we think about that? because if we're doing the kinetic
+[13:34.20 - 13:36.27] Speaker 2: that first before we add it in because i
+[13:41.88 - 13:42.52] Unknown: because
+[13:43.70 - 13:51.79] Speaker 1: where am i? if it is the kinetic thing and it is small and it is portable and it is a different
+[13:53.58 - 14:06.78] Speaker 1: is something people don't do. we're doing something original and different. but if you wore it, if it's something you could just clip on your pocket, then you would have that less, you wouldn't lose
+[14:07.67 - 14:08.17] Speaker 1: much.
+[14:09.51 - 14:09.73] Speaker 1: for them
+[14:10.23 - 14:12.71] Speaker 1: looking at someone who's just sitting on their own rather than
+[14:14.12 - 14:16.59] Speaker 1: the eternal battle for control of the country.
+[14:17.15 - 14:21.47] Speaker 2: it's not something that's come up in any of our focus groups and market
+[14:22.50 - 14:23.69] Speaker 2: that people are looking for.
+[14:24.04 - 14:24.52] Speaker 1: okay.
+[14:24.84 - 14:25.27] Speaker 1: when we through.
+[14:25.71 - 14:26.45] Speaker 2: field here.
+[14:28.52 - 14:30.20] Speaker 2: to put on the side to think about maybe.
+[14:31.63 - 14:32.01] Speaker 3: okay.
+[14:32.54 - 14:33.29] Speaker 3: while i move on.
+[14:33.37 - 14:33.70] Speaker 3: mm-hmm.
+[14:34.87 - 14:43.53] Speaker 3: my second part of my findings, the most current remade to use this silicon
+[14:44.20 - 14:48.39] Speaker 3: pcb printed circuit board
+[14:49.00 - 15:03.93] Speaker 3: which basically has these contacts that are really close together and then when you press down on the rubber button it will connect the circuit and each switch is connected to different legs on the chip and so sends a different
+[15:03.93 - 15:06.16] Speaker 3: message and
+[15:06.69 - 15:07.92] Speaker 3: that then
+[15:08.88 - 15:17.68] Speaker 3: gets translated by the chip into a code and then it's fired out of this led in a sequence of on and off bursts.
+[15:18.16 - 15:24.68] Speaker 1: what kind of things do we have to consider there? does it come in varying sizes or is it just one size?
+[15:25.62 - 15:26.53] Speaker 1: we would have to fit
+[15:28.08 - 15:30.13] Speaker 3: the thing about it is
+[15:31.57 - 15:45.37] Speaker 3: that they can be as big or as small as you want them to be because you can print a circuit board like that. it's simply spaced like that so you can fit the size of the nine buttons in. if you see how thin the tracks
+[15:46.22 - 15:52.11] Speaker 3: you could put them virtually right next to each other and have a much smaller switch on each one
+[15:52.63 - 16:00.63] Speaker 3: if you wanted to but there is an option to do it like that or you could have
+[16:01.23 - 16:02.16] Speaker 3: some sort of
+[16:03.59 - 16:06.19] Speaker 3: arrays switches which i'll speak about in the next
+[16:07.15 - 16:07.47] Unknown: that
+[16:09.08 - 16:27.41] Speaker 3: and then to conserve battery life from being in a standby mode while not being used. now what i was thinking about that was, because sometimes when you have these things they've got little lights behind the buttons so you can see what all the buttons are like on a mobile phone.
+[16:28.71 - 16:43.04] Speaker 3: and on a tv remote. but you could have lights behind the buttons and after like 5 or 10 seconds and not being used i'd have that turned off if we decided to go for buttons that could light up.
+[16:45.73 - 16:48.02] Speaker 3: the case material of
+[16:48.65 - 16:53.26] Speaker 3: been sent what the factory can actually give us.
+[16:54.19 - 17:00.36] Speaker 3: there's the plastic which i think we were going to go for anyway as the main
+[17:01.45 - 17:03.27] Speaker 3: housing and
+[17:04.60 - 17:07.06] Speaker 3: the main
+[17:07.64 - 17:13.58] Speaker 3: problems with the way you could go for wood, but i think it would be a bit impractical. titanium
+[17:14.45 - 17:17.98] Speaker 3: very expensive just the process
+[17:18.84 - 17:21.60] Speaker 3: to make it is expensive.
+[17:22.21 - 17:26.57] Speaker 3: rubber, were you saying that people like this spongy field?
+[17:28.57 - 17:36.50] Speaker 3: perhaps something made of rubber but i was thinking more of the buttons because the buttons which they've said
+[17:37.88 - 17:40.24] Speaker 3: that they've put across.
+[17:41.56 - 17:45.04] Speaker 3: are what is used in some stress balls.
+[17:46.63 - 17:48.12] Speaker 3: and it's meant to be anti-
+[17:49.94 - 18:02.97] Speaker 3: i'm not sure how that would work because surely your fingers would still be moving over the short distances but that's what they said. the problem with the casing is that
+[18:03.95 - 18:04.82] Speaker 3: there's
+[18:06.12 - 18:12.45] Speaker 3: quite there's quite a few design restrictions that they've got on
+[18:12.97 - 18:29.20] Speaker 3: the shape of the case, if you go for titanium they can only do a standard box shape. whereas if you come to plastic they can be a little more, they can do sort of curved shapes but whether or not, because we'd have it in two separate units.
+[18:32.77 - 18:35.12] Speaker 4: yeah and second question is like mobile you can change the
+[18:36.46 - 18:41.25] Speaker 4: skin or whatever. so in this case if you are looking at like a customer can change the color like from green
+[18:41.81 - 18:43.08] Speaker 4: to chilli right or something like that
+[18:43.95 - 18:46.69] Speaker 4: that feature available in like titanium or
+[18:47.14 - 18:48.09] Speaker 4: only specific to
+[18:48.72 - 18:51.95] Speaker 3: in titanium, i don't think it would be available at all.
+[18:52.40 - 18:53.62] Speaker 3: the just
+[18:54.14 - 19:00.87] Speaker 3: it would, well you could make it available in the titanium, it would just be so expensive to buy a new case for it.
+[19:01.73 - 19:06.98] Speaker 3: because of the expense of how much titanium is. it's light and strong but
+[19:07.74 - 19:11.00] Speaker 3: i think it should be left for aircraft design rather than for
+[19:12.10 - 19:12.25] Unknown: it
+[19:13.31 - 19:16.71] Speaker 2: to if you let it fall i've got a mobile phone myself which is titanium and it
+[19:18.61 - 19:23.87] Speaker 2: i was just wondering if we make the basic mould out of plastic but have like a rubber cover that
+[19:25.15 - 19:28.51] Speaker 2: give the spongy feel. that also allows us to kind of have different
+[19:30.23 - 19:34.04] Speaker 1: so instead of the fascia that comes off being plastic, the fascia that
+[19:37.16 - 19:37.66] Speaker 1: that you get with the
+[19:40.98 - 19:41.26] Speaker 4: mm.
+[19:41.26 - 19:41.61] Speaker 4: hmm.
+[19:42.60 - 19:43.52] Speaker 4: comfortable to hold on.
+[19:45.15 - 19:47.63] Speaker 2: way of changing the look of it and people can just buy a new
+[19:48.72 - 19:51.75] Speaker 1: well, that's been really popular with mobile phones.
+[19:52.94 - 19:53.20] Unknown: yeah.
+[19:53.74 - 19:54.13] Speaker 3: also
+[19:55.60 - 19:59.52] Speaker 3: just going back to the interface designs with the buttons.
+[20:00.12 - 20:02.43] Speaker 3: we were planning to do some sort of
+[20:04.82 - 20:12.04] Speaker 3: now what i was saying before about instead of having you could have just a bare pcb circuit board.
+[20:12.68 - 20:19.57] Speaker 3: and i'm sure you could probably get it in different colors and say just by touching it with your finger it would make the connection.
+[20:20.72 - 20:24.19] Speaker 3: over if you had them close enough, that would be one option.
+[20:24.73 - 20:34.80] Speaker 3: the second option they offer rubber buttons but i thought that an lcd type of screen because one they're incredibly thin
+[20:35.85 - 20:37.77] Speaker 3: and don't take up much space.
+[20:38.34 - 20:38.93] Speaker 3: to
+[20:39.58 - 20:42.73] Speaker 3: you can have them in a sort of
+[20:43.51 - 20:47.47] Speaker 3: array and you can arrange the bonds on the screen in a so set thing
+[20:48.03 - 20:49.57] Speaker 3: you could have them like a touch.
+[20:50.61 - 20:50.84] Unknown: so
+[20:51.66 - 20:53.07] Speaker 4: but
+[20:54.32 - 20:55.52] Speaker 3: oh, what?
+[20:55.66 - 20:58.99] Speaker 4: just what you said i didn't get the meaning of it completely.
+[20:59.43 - 21:00.59] Speaker 3: on the lcd.
+[21:02.09 - 21:07.33] Speaker 3: bigger you could fit it the problem with it basically is that it's flat and so you can't do lots of
+[21:09.03 - 21:15.92] Speaker 3: things with it but you wouldn't have with the lcd you'd have the wires coming off
+[21:16.72 - 21:18.27] Speaker 3: you wouldn't have that with the
+[21:19.42 - 21:21.14] Speaker 3: with the lcd you don't have that with the
+[21:21.86 - 21:22.11] Unknown: board
+[21:23.21 - 21:23.72] Speaker 3: with
+[21:26.80 - 21:30.07] Speaker 2: i don't see why the curved thing is a problem. if we, for example, had
+[21:37.22 - 21:41.94] Speaker 3: want an lcd screen inside it wouldn't be like full color it would just be black and
+[21:43.14 - 21:45.87] Speaker 3: but there'd be touch buttons.
+[21:46.25 - 21:50.96] Speaker 3: pressing down on them. or we could have rubber buttons which are made of this material which is
+[21:52.35 - 21:56.02] Speaker 1: i think it would be good to have a contrast between if the whole thing
+[21:56.79 - 22:01.01] Speaker 1: rubber thing. it would be good to open it up and see something quite fancy
+[22:02.37 - 22:07.54] Speaker 1: now how would you distinguish, if you had it bare, how would you distinguish where you had to press?
+[22:08.41 - 22:09.00] Speaker 3: yeah, i hadn't.
+[22:09.38 - 22:09.80] Speaker 3: really thought
+[22:11.51 - 22:21.00] Speaker 2: with that but just to do with the rsi. is it possible just as an option when we open up people can use their fingers to press the button or we have inside like a small point or
+[22:26.20 - 22:28.66] Speaker 3: i think they could get a bit easily
+[22:33.77 - 22:37.38] Speaker 4: a person who switches channels very often or does reuse a particular function very
+[22:38.14 - 22:39.52] Speaker 4: will find it very irritating to use
+[22:41.17 - 22:44.00] Speaker 4: you might spoil your touchpad very fast compared to a button
+[22:45.24 - 22:47.41] Speaker 4: punching with a point or whatever.
+[22:48.75 - 22:53.95] Speaker 2: thought they wouldn't actually need one in the queues anything they've got couldn't they a pencil a pen so they wouldn't really need a
+[22:54.37 - 22:57.38] Speaker 1: okay, we'll talk about that. so if you finish your
+[23:01.56 - 23:05.03] Speaker 4: like you are listening regarding the circuit since we have having a flip top.
+[23:05.79 - 23:09.90] Speaker 4: the two circuits for different type of buttons like we are keeping the standard buttons on the top
+[23:10.89 - 23:13.04] Speaker 4: under these things so we can divide the circuit like you know.
+[23:13.65 - 23:15.97] Speaker 3: yeah, yeah, that would be fairly simple.
+[23:16.29 - 23:18.65] Speaker 3: you'd actually have two separate
+[23:19.03 - 23:21.85] Speaker 3: two separate circuit boards but they'd be joined by
+[23:22.42 - 23:23.63] Speaker 3: was
+[23:24.46 - 23:26.15] Speaker 3: like some cabling between
+[23:27.40 - 23:31.12] Speaker 3: because in the actual flip that you'd have some linking.
+[23:33.28 - 23:37.79] Speaker 2: i just raised another point, well it occurs to me, it kind of applies to both our designers here, because i'm not sure how
+[23:39.02 - 23:47.54] Speaker 2: if we flip open, you know how you've got some mirrors in nightclubs that are mirrors when you turn to them and you turn away and it gives like an advertising display.
+[23:48.95 - 24:01.02] Speaker 2: and they kind of respond to the turn of your body. is it possible that when we open our flip-top shell, it's a little compact mirror, and when you press a button, it then goes on to the phone display, the remote control display thing?
+[24:02.56 - 24:04.95] Speaker 1: to guys as much as we are to women.
+[24:05.33 - 24:06.38] Speaker 2: they don't look at themselves.
+[24:07.73 - 24:08.35] Speaker 2: just a thought.
+[24:08.66 - 24:10.59] Speaker 1: well, it's a remote control unit. we're sitting and watching
+[24:11.67 - 24:13.11] Speaker 1: you're going to want to sort of open it in
+[24:17.68 - 24:19.38] Speaker 2: so i was using the ideas for mobile phones and kind of
+[24:22.02 - 24:24.34] Speaker 2: trying to think of other features we can build in that wouldn't cost too
+[24:25.24 - 24:26.11] Speaker 2: that one on the side.
+[24:26.12 - 24:26.63] Speaker 2: yeah.
+[24:29.38 - 24:38.04] Speaker 3: i mean you can, you could do it, you could have a, cause if you just put the full charge through an lcd display or completely blanket
+[24:39.24 - 24:41.16] Speaker 3: but i don't know if you can get any mirror effect on it.
+[24:42.28 - 24:44.23] Speaker 2: that was just a very quick passing thought.
+[24:46.89 - 24:47.38] Speaker 4: um
+[24:49.99 - 25:10.03] Speaker 4: would like to share something which i did here. first thing is basically on design we just took the input from the previous meeting especially from the marketing and industrial design to check on the customer needs and feasibility. second is we checked into competitors the picture here shows what are the standard models offered by competitors here. so you generally see there is not much of
+[25:10.99 - 25:15.07] Speaker 4: like marketing team said, people need trendy. they are both of black and white.
+[25:16.33 - 25:21.16] Speaker 4: rectangular shape very monotonous kind of designs here
+[25:22.92 - 25:26.31] Speaker 4: and second thing is there is too much of confusion
+[25:27.92 - 25:29.05] Speaker 4: particular remote is standard.
+[25:31.18 - 25:32.80] Speaker 4: like some people have
+[25:34.58 - 25:37.41] Speaker 4: here you see this this is on uh i i
+[25:38.58 - 25:47.98] Speaker 4: i found that the only common feature is the channel control and the volume control. rest other buttons, they are in a very disorganized and they are not consistent with other models and all.
+[25:48.32 - 25:48.70] Speaker 4: okay.
+[25:49.28 - 25:55.79] Speaker 4: okay and second as already discussed with william, we are going to have maybe a gui interface in
+[25:56.42 - 25:56.92] Speaker 4: the middle of the
+[25:59.24 - 26:00.19] Speaker 4: user interface.
+[26:00.58 - 26:02.12] Speaker 4: which is what we do in computer.
+[26:02.73 - 26:04.12] Speaker 4: or touchpad over to
+[26:04.70 - 26:07.89] Speaker 3: yeah if you have like buttons that appear on the screen in this lcd
+[26:09.22 - 26:14.70] Speaker 4: have another icons or something you have is a good example of gui, graphic user
+[26:16.34 - 26:22.43] Speaker 4: so basically a person need not point or click or press any particular device, he just has to click on that particular
+[26:24.31 - 26:37.76] Speaker 4: and on the top, repetitive buttons which are like volume or channel changing and all could be on the pointing device. that means use of button. so he need not use a pointer to keep changing the channel if a person is frequent surfer.
+[26:38.20 - 26:38.60] Speaker 1: mm-hmm.
+[26:38.78 - 26:43.71] Speaker 4: so we are having a combination of both. so on the simpler board on the top.
+[26:44.46 - 26:47.80] Speaker 4: we have this button, rubber buttons to keep frequently changing the channels.
+[26:49.49 - 26:54.10] Speaker 1: can we swap that round so that the ones that we use all the time are on the bottom part?
+[26:55.64 - 26:57.43] Speaker 1: if you're thinking about holding it.
+[26:58.77 - 27:02.31] Speaker 1: you would be using your thumbs to press just like a mobile
+[27:03.39 - 27:04.89] Speaker 2: you'd flip it open and you'd be...
+[27:07.03 - 27:10.34] Speaker 2: wouldn't you? isn't that the idea? if we just use the shell as an
+[27:11.64 - 27:14.97] Speaker 2: that. you've got your lcd display there and you've got the buttons there.
+[27:18.40 - 27:20.07] Speaker 1: and then have the lcd at the
+[27:21.27 - 27:22.47] Speaker 1: be able to touch that further.
+[27:24.95 - 27:28.84] Speaker 1: the volume and the program, things like that.
+[27:32.03 - 27:32.41] Unknown: okay.
+[27:35.62 - 27:49.12] Speaker 4: so the findings are too many cluttered buttons. repetition of certain patterns which i already explained example the volume and channel control buttons. all are confusing and inconsistent. ok. we had a latest finding of voice recognition. there was a mail.
+[27:50.49 - 28:09.23] Speaker 4: which mentions that our division has developed a new speech recognition feature. we have to check into the financial feasibility whether we can incorporate this at a low cost. but for like we had response from the customers that they would like to have the feature of
+[28:10.61 - 28:14.03] Speaker 4: it. so it could be like where is the remote and the remote answers i am
+[28:15.29 - 28:19.25] Speaker 4: some kind of thing or it gives a blip sound or some kind of
+[28:20.18 - 28:26.64] Speaker 4: and if this can be incorporated, this would be more, you can say, trendy also and technologically innovative also.
+[28:28.38 - 28:28.78] Speaker 4: yeah.
+[28:28.98 - 28:32.43] Speaker 4: so we can check into the financial feasibility of incorporating this.
+[28:36.23 - 28:48.61] Speaker 4: my personal preferences would be like as already highlighted by marketing department they want something to do with fruit so i wouldn't say the design should be like a fruit but yeah we can take inspiration from fruit colors like the vibrant
+[28:49.76 - 28:50.12] Unknown: all right.
+[28:51.42 - 28:51.79] Speaker 4: um
+[28:53.03 - 29:02.36] Speaker 4: tomato red or whatever. and second thing is certain standard buttons we should have. like for example, if you see the previous slide,
+[29:03.54 - 29:05.15] Speaker 3: well, yeah.
+[29:06.09 - 29:10.10] Speaker 4: i think most of the users would now be well acquainted with this central pattern.
+[29:11.69 - 29:17.20] Speaker 4: so we will not change that particular pattern because this is the most consistent thing in all remote controls.
+[29:17.45 - 29:20.07] Speaker 1: i can't see that. is that playing stuff and things?
+[29:20.16 - 29:21.45] Speaker 4: this is central one, the one.
+[29:24.29 - 29:28.79] Speaker 4: so keep that standardized because that's the most common feature across all models.
+[29:29.32 - 29:31.06] Speaker 4: if you look at all the models, it's here.
+[29:33.65 - 29:34.17] Unknown: this
+[29:36.98 - 29:37.57] Speaker 4: and
+[29:40.82 - 29:41.57] Speaker 4: voice recognition.
+[29:42.75 - 29:43.25] Speaker 1: okay.
+[29:47.78 - 29:49.11] Unknown: right, okay.
+[29:49.63 - 29:50.69] Speaker 1: um...
+[29:52.03 - 29:58.43] Speaker 1: i'm not sure how long we've got left, but we need to make a decision about
+[30:01.07 - 30:06.27] Speaker 1: things we've discussed. so we agree on
+[30:07.81 - 30:08.99] Speaker 1: do we agree on the battery?
+[30:13.08 - 30:16.06] Speaker 1: that means that there's no...
+[30:16.59 - 30:19.59] Speaker 1: function for the port, you know, that it sits in then
+[30:21.16 - 30:22.52] Speaker 1: so we could incorporate voice
+[30:25.03 - 30:26.87] Speaker 1: it's like a, it's a gadget, it's a...
+[30:27.07 - 30:27.99] Speaker 3: yeah, it is.
+[30:28.92 - 30:34.41] Speaker 3: quite a cool feature to have and also if they've got these parts already in
+[30:35.76 - 30:43.39] Speaker 3: then it won't be cheap to remanufacture. it will be cheap to remanufacture. so do you reckon that's a good idea?
+[30:44.25 - 30:45.08] Speaker 3: what is the remote?
+[30:45.62 - 30:47.30] Speaker 3: i'm here thing.
+[30:48.00 - 30:49.21] Speaker 1: i think the only
+[30:50.31 - 30:54.67] Speaker 1: i think the only pitfall that we would have would be how much it's going to
+[30:55.57 - 31:02.09] Speaker 1: that means we have to cut down somewhere else. but i think pretty much we've used
+[31:03.92 - 31:04.14] Unknown: chief
+[31:07.60 - 31:08.19] Speaker 3: it's
+[31:08.72 - 31:15.98] Speaker 3: not as expensive as it would be if it was full colour, because if it just got a black and white one, i mean they used them in calculators.
+[31:17.75 - 31:19.25] Speaker 4: we could start with the black and white
+[31:20.02 - 31:20.43] Unknown: yeah.
+[31:22.20 - 31:23.07] Speaker 4: upgrade later on.
+[31:24.62 - 31:25.01] Speaker 2: we talked
+[31:25.23 - 31:29.57] Speaker 2: kinetic charge and we seem to have decided on that. did we decide on double your triple a batteries?
+[31:30.82 - 31:31.42] Speaker 3: you
+[31:32.42 - 31:33.12] Speaker 1: back up.
+[31:33.87 - 31:38.44] Speaker 2: no, one of the decisions we had to make was whether we had aa or aaa batteries because they've still got to be charged this way.
+[31:40.95 - 31:45.02] Speaker 3: come with a sort of watch, a battery that goes in the watch.
+[31:45.07 - 31:46.07] Speaker 2: right, okay, got you.
+[31:46.15 - 31:48.03] Speaker 3: so it's a lot smaller.
+[31:48.52 - 31:50.62] Speaker 2: you on that okay didn't realize
+[31:52.74 - 32:00.62] Speaker 1: okay, so we've got battery. the inside components is pretty standardized across the board, isn't it?
+[32:01.17 - 32:01.78] Speaker 3: yeah.
+[32:02.27 - 32:05.92] Speaker 1: there's not really a decision to be made there.
+[32:08.08 - 32:11.10] Speaker 1: the buttons. what did you give us as though?
+[32:14.74 - 32:15.58] Speaker 1: the bear board.
+[32:17.09 - 32:20.69] Speaker 3: i think we're going for the lcd on that one, on the buttons.
+[32:21.37 - 32:24.52] Speaker 3: on the top.
+[32:28.60 - 32:29.36] Speaker 1: and then
+[32:30.04 - 32:35.15] Speaker 3: on the bottom we are going to have the rubber ones, the anti rsi ones.
+[32:36.54 - 32:38.47] Speaker 1: okay. okay.
+[32:39.77 - 32:41.70] Speaker 2: sorry could you repeat that last part?
+[32:41.78 - 32:42.86] Speaker 3: um, okay.
+[32:46.16 - 32:49.58] Speaker 3: one is going to be the lcd and the bottom one is going to be the rubberized
+[32:51.44 - 32:52.60] Speaker 4: and photos.
+[32:53.36 - 32:54.15] Speaker 1: no, it's fine.
+[32:57.09 - 32:58.39] Speaker 4: for the body design i think
+[33:02.66 - 33:03.22] Speaker 4: for the inside.
+[33:04.03 - 33:07.46] Speaker 4: rubber as a padding or for the grip something like to add to the
+[33:08.20 - 33:11.63] Speaker 2: so we decided on a rubber casing for the plastic
+[33:15.97 - 33:25.96] Speaker 2: and it is just rubberized and spongy. apart from that we're just going to go for vegetable and fruit colours. we're not going to try and make it actually a vegetable or fruit design or anything
+[33:26.67 - 33:26.82] Unknown: you
+[33:28.68 - 33:30.21] Speaker 1: i want to be tacky.
+[33:31.63 - 33:45.06] Speaker 1: different shape anyway. the fact that the material that we would be using would be cheap, so we could make it red, we could make it psychedelic, you know, we could
+[33:45.73 - 33:51.44] Speaker 1: black and white zebra stripes but that's not really what we're focusing on.
+[33:52.58 - 33:54.67] Speaker 1: yes.
+[33:55.99 - 33:56.62] Speaker 1: anything.
+[33:56.89 - 34:15.19] Speaker 2: is that going to be this image i've got in my head of something kind of shaped like that, maybe about that size, made of plastic, fits into the power of the hand, rubberized cover that's spongy? is that really going to fit fancy look and feel which was the major thing that people wanted market research?
+[34:17.43 - 34:23.24] Speaker 1: it's just different from everything else. i'm trying to imagine clean
+[34:24.24 - 34:26.14] Speaker 1: sort of bayesian
+[34:27.72 - 34:31.38] Speaker 1: do you either want something that goes with that, which is
+[34:32.95 - 34:34.58] Speaker 1: or you want something that contrasts
+[34:35.98 - 34:36.58] Unknown: like
+[34:37.15 - 34:38.41] Speaker 1: you get clocks now.
+[34:38.83 - 34:40.28] Speaker 1: a talking point than an actual
+[34:41.61 - 34:42.19] Speaker 1: because they're so
+[34:43.14 - 34:50.10] Speaker 2: at that to see if you came out with anything else. but i mean, i totally agree. we looked at those remotes. i mean, they are kind of anonymous, very similar looking
+[34:50.83 - 34:54.18] Speaker 2: this would definitely be different enough. i just wondered if anybody could come up with something even better.
+[34:54.40 - 35:05.30] Speaker 1: you would have so many different options that you could do. you could have a plain black one, you could have sparkly pink
+[35:07.01 - 35:13.76] Speaker 2: to be so relatively cheap to produce that if in a year's time we get feedback from the design fears that show something else is coming, it's so easy to
+[35:14.51 - 35:15.65] Speaker 2: produce that and it can be slipped.
+[35:18.04 - 35:21.22] Speaker 1: that have rubbery spikes.
+[35:25.21 - 35:28.43] Speaker 1: you could just take it wherever. so i think that's quite
+[35:31.96 - 35:36.57] Speaker 4: should be detachable.
+[35:37.43 - 35:41.02] Speaker 4: it should be molded with the design in such a way you can change it every time.
+[35:41.32 - 35:45.20] Speaker 3: yeah, yeah with these rubber these rubberized capabilities
+[35:47.03 - 35:47.88] Speaker 3: plastic
+[35:49.98 - 35:51.32] Speaker 3: thing that goes around the instance.
+[35:52.26 - 35:56.39] Speaker 1: okay, we've got five minutes. or that might have been
+[35:57.25 - 35:58.56] Speaker 2: so can i just recap?
+[35:59.95 - 36:18.53] Speaker 2: for the decisions that we've made, kinetic charging, the watch-type batteries, lcd display on the top side of the flip top, rubberized buttons on the bottom side. we're going to use fruit and vegetable colors for the rubber cover. the case itself is plastic. that's how far we've got. what else do we have to add to our decisions here?
+[36:20.25 - 36:22.88] Speaker 4: fine we are talking of voice recognition
+[36:24.43 - 36:29.91] Speaker 4: that we have not addressed the issue of how to locate remote control if it's lost.
+[36:33.13 - 36:35.44] Speaker 2: that but it's a good idea we just need to check on the
+[36:36.39 - 36:39.81] Speaker 4: william was suggesting in the last thing some devices you put on keychains
+[36:44.25 - 36:48.13] Speaker 4: so we can, financially voice recognition is not feasible, we could go for a whistle.
+[36:57.03 - 36:59.64] Speaker 2: and incorporating the company logo.
+[37:00.58 - 37:00.75] Unknown: yeah.
+[37:01.33 - 37:02.08] Speaker 1: have you?
+[37:02.60 - 37:05.40] Speaker 4: sorry i didn't mention that but we'll be incorporating on the design
+[37:05.71 - 37:06.56] Speaker 4: mm.
+[37:07.18 - 37:15.45] Speaker 2: from the feedback you gave in the last meeting from your report. it's not just a case of having a little rr hidden somewhere. they do want it to be obvious that it's our product.
+[37:15.98 - 37:16.92] Speaker 1: do but i think we
+[37:21.30 - 37:23.31] Speaker 1: i think you just addressed that with
+[37:24.76 - 37:27.50] Speaker 1: you associate the name with the individual
+[37:28.94 - 37:36.20] Speaker 1: and that does the work for you. obviously you'll have a logo on it just like everything but everything else has a logo on it. the point is that it's got to stand out somehow.
+[37:37.74 - 37:40.15] Speaker 1: it does look like that so i'm not worried about it.
+[37:41.53 - 37:48.42] Speaker 2: did we, i know at the last meeting we spoke about a beeper, i think that was you talked about a beeper for a location and we just rejected that in favour of voice recognition then.
+[37:48.77 - 37:49.76] Speaker 1: depending on her.
+[37:51.69 - 37:55.94] Speaker 1: i mean we've got this memo saying that it's something that the company's looking into.
+[37:56.49 - 37:57.48] Speaker 3: stocks
+[37:58.32 - 38:06.47] Speaker 1: that seems to make sense but if it turns out that it's hugely expensive we'd have to cut down somewhere else then it's worth thinking about.
+[38:07.02 - 38:08.70] Speaker 1: i think we'll find out more about that.
+[38:10.30 - 38:11.51] Speaker 1: afterwards.
+[38:12.12 - 38:13.25] Speaker 1: i'm going to wrap it up there.
+[38:15.07 - 38:15.59] Speaker 2: wow.
+[38:16.32 - 38:18.38] Speaker 1: i got to end meeting now
+[38:25.19 - 38:26.62] Speaker 1: so i think we've probably got
+[38:27.61 - 38:32.55] Speaker 1: we have 40 minutes. so i think we've probably got about that time before we come back.
+[38:34.36 - 38:41.10] Speaker 1: it's either that or we only had 40 minutes to discuss what we discussed and don't know how long that took you in.
+[38:41.72 - 38:43.97] Speaker 4: i think we are pretty going in a clear direction now.
+[38:45.90 - 38:46.77] Speaker 1: is everyone happy?
+[38:51.26 - 38:51.79] Speaker 1: okay.

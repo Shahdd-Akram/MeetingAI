@@ -1,0 +1,187 @@
+[01:11.42 - 01:12.12] Speaker 1: right so
+[01:14.44 - 01:15.20] Speaker 1: start of the first
+[01:17.13 - 01:17.86] Speaker 1: yeah
+[01:21.45 - 01:26.64] Speaker 1: right so agenda of the first meeting where we uh
+[01:30.12 - 01:31.38] Speaker 1: we have twenty five minutes for this
+[01:32.61 - 01:34.44] Speaker 1: we uh
+[01:34.97 - 01:42.85] Speaker 1: or to get acquainted so does everyone want to say who they are like that
+[01:43.48 - 01:44.24] Speaker 1: sensible
+[01:44.86 - 01:46.78] Speaker 2: i'm robin i'm the marketing manager
+[01:47.64 - 01:50.13] Speaker 3: i'm louisa i'm the user interface designer
+[01:50.40 - 01:52.59] Speaker 4: i'm nick i am the industrial designer
+[01:53.35 - 02:02.57] Speaker 1: and i'm an investor and i'm the project leader alright okay so two training um
+[02:05.90 - 02:10.85] Speaker 1: project plan so does anyone have any uh thoughts
+[02:12.57 - 02:16.22] Speaker 1: as to the tool training that uh is required
+[02:16.52 - 02:16.80] Speaker 1: to
+[02:17.54 - 02:20.02] Speaker 3: exactly show what you mean by tool training
+[02:20.43 - 02:22.65] Speaker 1: never am i from being
+[02:25.91 - 02:27.54] Speaker 1: oh i see so we shouldn't really be
+[02:36.89 - 02:41.08] Speaker 1: alright okay so so we have the project team which is to um
+[02:41.69 - 02:46.56] Speaker 1: basically to come up with a new remote control device uh
+[02:47.84 - 02:52.01] Speaker 1: we have uh starting base was the original
+[02:52.66 - 02:58.03] Speaker 1: which has been in existence now for a period of time and uh
+[02:58.82 - 03:00.44] Speaker 1: our idea is to uh
+[03:01.72 - 03:07.33] Speaker 1: to make the new remote control device uh more user friendly than the previous one and to
+[03:07.94 - 03:08.31] Unknown: uh
+[03:09.03 - 03:11.73] Speaker 1: to be trendy or to be with it and therefore to
+[03:13.63 - 03:19.26] Speaker 1: to get a bigger market share and bigger audience so um
+[03:20.28 - 03:25.73] Speaker 1: the method of doing this is uh split up as you can see into uh
+[03:27.20 - 03:34.22] Speaker 1: the functional design the conceptual design and the detailed design so um
+[03:37.43 - 03:43.60] Speaker 1: and each of these uh phases will uh basically be handing over to yourselves
+[03:44.49 - 03:46.29] Speaker 1: of this uh
+[03:47.78 - 03:56.48] Speaker 1: this device and uh having uh meetings so that we can uh during the course of today um come up with uh
+[03:59.29 - 04:08.47] Speaker 1: better better en implement than we had before and therefore um have a successful uh conclusion to the d um
+[04:10.41 - 04:14.57] Speaker 1: and you'll be doing uh various designs uh
+[04:16.07 - 04:18.83] Speaker 1: to meet this end so we've got tool chain
+[04:19.44 - 04:26.75] Speaker 1: try out whiteboard so we'll uh
+[04:27.69 - 04:37.38] Speaker 1: right so basically everyone's to uh supposedly uh draw their favourite animal over on the whiteboard over there i guess this is uh make sure the whiteboard works
+[04:39.02 - 04:42.18] Speaker 1: i don't know who wishes to go first
+[04:43.97 - 04:45.41] Speaker 1: bash it uh whatever
+[04:46.21 - 04:46.96] Unknown: um
+[04:51.02 - 04:51.65] Speaker 3: city
+[04:51.78 - 04:51.88] Speaker 3: you
+[04:52.95 - 04:57.07] Speaker 1: you'll move out from the microphone and the camera
+[04:57.84 - 04:58.78] Speaker 3: right now do you think
+[04:59.94 - 05:00.71] Speaker 1: i would guess so
+[05:02.69 - 05:03.48] Speaker 4: your microphone
+[05:03.55 - 05:04.20] Unknown: oh
+[05:10.05 - 05:10.45] Speaker 2: hehe
+[05:22.68 - 05:29.84] Speaker 3: walky i think that i would have to see that my favourite animal is the cat
+[05:36.08 - 05:37.31] Speaker 3: got a smiley cat there
+[05:39.58 - 05:41.24] Speaker 3: um and this would be
+[05:42.76 - 05:56.26] Speaker 3: because they're very independent uh they're very intelligent compared to dogs maybe um and they can be very very affectionate some people don't think so but are no very affectionate
+[05:56.83 - 05:57.24] Unknown: um
+[05:59.65 - 06:01.67] Speaker 3: um and they're gonna look after themselves
+[06:06.06 - 06:06.41] Unknown: yeah
+[06:06.96 - 06:07.84] Speaker 3: oh actually
+[06:08.72 - 06:14.04] Speaker 1: i don't see is there's any need to there's plenty of space i mean
+[06:15.08 - 06:15.31] Unknown: a whole
+[06:17.76 - 06:20.19] Speaker 4: shall see if i can get the cross-right just tangling everything
+[06:23.65 - 06:24.03] Speaker 1: mm
+[06:24.49 - 06:28.17] Speaker 1: more time to prevail over this side so we've all stuck our bits and pieces
+[06:32.93 - 06:33.36] Unknown: 'kay
+[06:36.17 - 06:37.60] Speaker 4: try the red pen
+[06:40.08 - 06:41.54] Speaker 4: okay um
+[06:42.35 - 06:46.75] Speaker 4: i'm gonna go for
+[06:47.43 - 06:51.93] Speaker 4: the bear which i'm gonna be able to draw very well but i'll have a bash with it
+[06:52.98 - 06:53.24] Unknown: i can't
+[06:54.18 - 06:56.70] Speaker 4: impression
+[07:03.06 - 07:07.86] Speaker 4: mm mm i lost it there i have to fix that like a bit
+[07:08.75 - 07:09.44] Speaker 1: you're just doing the
+[07:13.25 - 07:15.47] Speaker 4: uh a s a small small bare button
+[07:22.47 - 07:28.79] Speaker 4: um and i like my animal that looks nothing like a bear because um
+[07:30.19 - 07:38.54] Speaker 4: as no maybe because there's so many cartoon characters made up out of the bear like the jungle blue characters and stuff like that
+[07:40.60 - 07:41.03] Speaker 2: right
+[07:50.90 - 07:56.92] Speaker 2: hello um i'm gonna go for the dog i'm gonna draw one badly as well um
+[08:05.83 - 08:08.57] Speaker 2: looks like it's going to be a tax and or something
+[08:16.25 - 08:18.10] Speaker 3: that's quite good
+[08:22.77 - 08:27.31] Speaker 2: right there's my dog um i like dogs because they're very loyal
+[08:28.07 - 08:31.26] Speaker 2: and they're always happy so whenever whenever you're feeling sort of a bit
+[08:31.89 - 08:36.61] Speaker 2: it down or tired they're always coming up and they're always uh quite excited
+[08:37.13 - 08:39.92] Speaker 2: so um you can always have a lot of fun with the dog
+[08:40.46 - 08:44.87] Speaker 2: and they're also good for exercise as well you can sort of get out and they they sort of never get tired
+[08:45.69 - 08:47.96] Speaker 2: when they're tied they're quite cute as well so
+[08:49.00 - 08:50.54] Speaker 2: okay that's why i like books
+[08:56.17 - 09:06.85] Speaker 1: right um well i've not actually had too many pets uh over my uh time cause to be honest with you uh
+[09:09.89 - 09:23.35] Speaker 1: um not too keen on them anyway not to worry so what my daughters have got at the moment is they've got uh a few fish and so hopefully um won't prove too difficult to draw uh mm-hmm
+[09:23.87 - 09:24.44] Speaker 1: mm
+[09:36.42 - 09:48.77] Speaker 1: as you can see that my uh artist artistic work is useless as well anyway um and uh one of the best uh things about fish is that they don't really take uh
+[09:49.65 - 09:56.86] Speaker 1: too much looking after because uh with most of the animals if you're gonna win holiday or whatever you've gotta
+[09:57.89 - 10:06.37] Speaker 1: spend money or get a friend or whatever to look after them for you whereas if you got fish you just gotta put the food in a a a dripper feed which
+[10:06.37 - 10:08.98] Speaker 1: feeds them over the uh couple of weeks at your way and uh
+[10:10.98 - 10:13.13] Speaker 1: change the water every couple of months and
+[10:14.05 - 10:24.61] Speaker 1: buying a few plants so other than the fact they keep dying uh fish or uh are not are are reasonable pets in that uh they are low
+[10:29.73 - 10:30.00] Unknown: right
+[10:33.10 - 10:40.23] Speaker 1: okay uh we're still all with us right okay so
+[10:41.72 - 10:43.30] Speaker 1: work has been done on uh
+[10:45.16 - 10:47.78] Speaker 1: this uh project whereby um
+[10:48.49 - 10:49.43] Unknown: mm
+[10:49.94 - 10:54.16] Speaker 1: twenty five euros as uh the uh expected uh
+[10:54.70 - 10:54.92] Unknown: sound
+[10:56.22 - 10:58.27] Speaker 1: information has come from our marketing manager
+[11:03.08 - 11:08.51] Speaker 1: so we're looking to sell internationally not just in europe we're looking at um
+[11:09.26 - 11:15.82] Speaker 1: having your production costs limited to uh twelve and a half udle per unit
+[11:16.87 - 11:19.64] Speaker 1: and therefore making a profit margin
+[11:20.29 - 11:24.51] Speaker 1: of uh well not actually a profit margin it's uh
+[11:25.07 - 11:30.47] Speaker 1: because obviously you're gonna have overheads and various other costs to uh take uh from uh
+[11:31.97 - 11:34.86] Speaker 1: from that to give you your profit margin per unit
+[11:36.94 - 11:43.11] Speaker 1: and so depending what the uh the overhead uh costs are will determine uh
+[11:43.74 - 11:49.20] Speaker 1: how many units were uh look at a cell or projecting to cell at this point in time
+[11:50.02 - 11:51.33] Speaker 1: so um
+[11:56.42 - 11:59.21] Speaker 1: experienced with remote control for studios
+[11:59.87 - 12:01.25] Speaker 1: new remote so
+[12:01.92 - 12:03.29] Speaker 1: i guess we're
+[12:04.13 - 12:11.15] Speaker 1: looking at um have any discussion at this point in time to help y you um
+[12:11.69 - 12:13.03] Speaker 1: the folks design are are
+[12:14.31 - 12:19.35] Speaker 1: as it were so uh any any thoughts
+[12:19.49 - 12:26.75] Speaker 4: um uh maybe if i'm with some remote controls the buttons are a little small they're quite hard to press so maybe we can look something with uh
+[12:27.80 - 12:30.39] Speaker 4: you see the press buttons as that is the main function
+[12:31.00 - 12:38.18] Speaker 1: okay so so basically we're looking for some um we're looking for a device
+[12:38.83 - 12:41.68] Speaker 1: that is um
+[12:45.83 - 12:52.64] Speaker 1: and therefore uh won't get damaged too easily um we're looking for a device
+[12:56.54 - 12:59.34] Speaker 1: that is uh what was the other things you said there
+[12:59.49 - 13:01.43] Speaker 4: um so it would be easy to use uh
+[13:02.39 - 13:03.42] Unknown: oh accessible
+[13:03.94 - 13:04.70] Speaker 1: use
+[13:06.28 - 13:07.34] Speaker 4: as is easy to use and see
+[13:08.35 - 13:08.60] Unknown: and
+[13:09.71 - 13:11.56] Speaker 1: okay
+[13:13.75 - 13:17.60] Speaker 3: is this just a television remote because a lot of um
+[13:18.97 - 13:22.82] Speaker 3: systems are kinda t-v-v-d-d-d-d-d-d-d-combined
+[13:23.65 - 13:29.66] Speaker 3: knowing things it's having like five remotes in a house so if you've got a combined system it could be a combined remote
+[13:31.03 - 13:32.88] Speaker 3: is it just the television that was supposed to be doing
+[13:34.13 - 13:44.25] Speaker 1: oh um we still get back to you on that but it seems to me sensible cause as you rightly said there's nothing more annoying than having three or four devices littered about the
+[13:45.32 - 13:48.29] Speaker 1: room and uh
+[13:51.15 - 13:52.59] Speaker 1: so a device for
+[13:54.63 - 13:55.89] Speaker 1: for all remotes
+[13:59.65 - 14:00.21] Speaker 4: one that looks like
+[14:01.34 - 14:10.82] Speaker 2: yeah um one of the things um we found from the market research is that people have to get confused by the number of buttons on them as well because there's quite often lots and lots
+[14:11.36 - 14:13.10] Speaker 2: and um
+[14:13.77 - 14:31.12] Speaker 2: sometimes uh they'd sort of remote controls defeat their own purpose because you're sat in the chair and the remote is somewhere else in the room so whereas in the past you'd have to get up to change the channel now you have to get up to sort of pick up the remote so so i don't we need to sort of
+[14:31.12 - 14:32.34] Speaker 2: maybe think about how
+[14:33.14 - 14:35.82] Speaker 2: um we could maybe a
+[14:36.52 - 14:40.66] Speaker 2: develop a remote control which moves around through i don't know
+[14:43.66 - 14:45.56] Speaker 2: for the future when you talk to your television
+[14:47.36 - 14:51.31] Speaker 1: but is in a sense it's sort of um mutually exclusive you can't have
+[14:52.80 - 14:57.54] Speaker 1: the the one device and then have few buttons on it
+[14:58.05 - 15:03.01] Speaker 1: to because you want you want simplicity as well you want any idiot to be able to use
+[15:04.22 - 15:08.77] Speaker 1: at the same time you want as you rightly said one remote for all
+[15:09.61 - 15:09.85] Speaker 1: mm-hmm
+[15:10.04 - 15:14.40] Speaker 1: and so these are probably mutually exclusive
+[15:18.51 - 15:27.52] Speaker 1: hmm you could argue that experience of using devices and similar devices as people get more and more used to using remotes therefore they're more off-key with
+[15:28.53 - 15:30.86] Speaker 1: you can make them more complicated as time goes on
+[15:30.97 - 15:37.73] Speaker 4: maybe we could um have better instructions with the remote or are we just doing the design of the remote control itself or sort of the instructions that we come with it
+[15:39.89 - 15:41.09] Speaker 1: better instructions
+[15:41.78 - 15:42.06] Unknown: yeah
+[15:43.34 - 15:43.66] Unknown: i mean
+[15:45.23 - 15:55.56] Speaker 2: we've done some research um about sort of you know what the cutting edge sort of handheld devices are and a lot of them sort of use you know they're like they're like many
+[15:57.14 - 16:13.76] Speaker 2: so it's possible that we could devise a system where where you're you're basically sort of holding a a miniature computer which is controlling all your your sort of your television your stereo and where you know if you buy a new thing then it's sort of you can link it to that as well maybe
+[16:14.53 - 16:27.84] Speaker 1: okay um well we've got five minutes before the end of the meeting so uh we have to uh start winding up um is there next meeting in thirty minutes
+[16:28.72 - 16:29.22] Unknown: 'kay
+[16:29.88 - 16:30.22] Speaker 1: okay
+[16:30.67 - 16:32.86] Speaker 1: so um
+[16:35.19 - 16:39.93] Speaker 1: right so we've got i d the come on where's my
+[16:40.31 - 16:44.32] Speaker 2: you just click return it should be okay get rid of the message
+[16:48.35 - 16:51.49] Speaker 4: or not
+[16:51.49 - 16:54.17] Speaker 2: if you hit just hit return it should get rid of the message
+[17:10.26 - 17:13.70] Speaker 1: right so we've got functional
+[17:15.62 - 17:16.80] Speaker 1: uh oh what happened to
+[17:18.37 - 17:18.56] Unknown: the
+[17:20.24 - 17:22.21] Speaker 3: if you grab the kind of a
+[17:24.98 - 17:25.23] Unknown: yeah
+[17:33.54 - 17:34.06] Speaker 3: right
+[17:44.12 - 17:48.57] Speaker 1: sorry about that okay so we've got um the working design
+[17:49.91 - 18:04.47] Speaker 1: for i-d the u-i-d the technical functions design marketing the user requirement specification specific instructions sent to you about your person by your personal coach so
+[18:05.67 - 18:09.50] Speaker 1: we all clear what objectives we're looking to meet in the next thirty
+[18:10.98 - 18:14.10] Speaker 1: i'll try and write up some minutes of uh this meeting
+[18:14.81 - 18:17.68] Speaker 1: to uh to give it to you for
+[18:18.36 - 18:18.49] Unknown: so
+[18:19.75 - 18:19.96] Speaker 3: mm
+[18:20.20 - 18:28.27] Speaker 3: i'm not exactly clear on what we're designing the ro remote for is this a m multi functional one or do we f decide that ourselves as we go and work on it
+[18:29.09 - 18:31.05] Speaker 4: i think you just said at the start there was a television remote
+[18:33.14 - 18:34.37] Speaker 4: unless we get told otherwise
+[18:35.11 - 18:42.31] Speaker 1: that's true cause during during the course of our day we might make decisions based on information or meetings that would
+[18:45.27 - 18:51.24] Speaker 1: but at this point in time i think you're right that uh so i would make it just a t.v
+[18:52.78 - 18:58.86] Speaker 1: so we'll depart we will stay here and uh and break off
+[18:59.48 - 19:02.24] Speaker 1: and i'll do minutes and and we'll see you in half an
+[19:06.52 - 19:08.92] Speaker 1: right s

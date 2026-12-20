@@ -43,6 +43,7 @@ class SpeakerEvalMetrics:
     ref_coverage_agreement: float
     clip_level_accuracy: float
     speaker_mapping: Dict[str, str]
+    diarization_error_rate: float | None = None
 
 
 def resolve_ami_clip_path(audio_path: str) -> Path:
@@ -132,6 +133,7 @@ def evaluate_speaker_diarization(
             ref_coverage_agreement=0.0,
             clip_level_accuracy=0.0,
             speaker_mapping={},
+            diarization_error_rate=1.0 if total_ref_sec > 0 else None,
         )
 
     ref_idx = {s: i for i, s in enumerate(ref_speakers)}
@@ -158,6 +160,12 @@ def evaluate_speaker_diarization(
 
     total_ref_sec = float(sum(t.duration for t in ref_turns))
     total_overlap_covered = float(overlap_matrix.sum())
+    # Non-overlapping reference/prediction timeline: missed speech + false alarms + confusion.
+    total_pred_sec = sum(t.duration for t in pred_turns)
+    missed = max(0.0, total_ref_sec - total_overlap_covered)
+    false_alarm = max(0.0, total_pred_sec - total_overlap_covered)
+    confusion = max(0.0, total_overlap_covered - matched_sec)
+    der = (missed + false_alarm + confusion) / total_ref_sec if total_ref_sec > 0 else None
     time_weighted_agreement = (
         matched_sec / total_overlap_covered if total_overlap_covered > 0.0 else 0.0
     )
@@ -195,6 +203,7 @@ def evaluate_speaker_diarization(
         ref_coverage_agreement=float(ref_coverage_agreement),
         clip_level_accuracy=float(clip_acc),
         speaker_mapping=mapping,
+        diarization_error_rate=der,
     )
 
 
@@ -220,3 +229,4 @@ def load_baseline_wer_summary(path: Path = BASELINE_SUMMARY_JSON) -> Dict[str, o
         return json.loads(path.read_text(encoding="utf-8"))
     except Exception:
         return None
+
