@@ -17,3 +17,4 @@ __all__ = [
     "TARGET_SAMPLE_RATE",
     "VADConfig",
 ]
+

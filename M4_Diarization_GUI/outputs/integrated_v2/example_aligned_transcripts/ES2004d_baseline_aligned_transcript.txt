@@ -1,0 +1,478 @@
+[00:03.68 - 00:06.86] Speaker 1: if you leave them on the whole time, you get to look like a noodle the whole time.
+[00:13.41 - 00:14.14] Speaker 1: mmm.
+[00:15.11 - 00:15.99] Speaker 2: is that someone's?
+[00:19.95 - 00:20.74] Unknown: what's that?
+[00:22.99 - 00:23.44] Unknown: thank you.
+[00:24.12 - 00:25.26] Unknown: to be apparently.
+[00:26.09 - 00:26.84] Speaker 2: i'm
+[00:27.38 - 00:27.82] Speaker 1: okay, yeah.
+[00:29.06 - 00:29.63] Speaker 3: yep.
+[00:32.72 - 00:35.52] Speaker 1: okay.
+[00:36.64 - 00:39.52] Speaker 1: minutes. we decided to use a kinetic charger.
+[00:39.85 - 00:40.11] Speaker 1: mm-hmm.
+[00:40.93 - 00:45.64] Speaker 1: standard chip because it can come in various different sizes. it wasn't a
+[00:47.09 - 01:16.31] Speaker 1: going to be a problem factor. we wanted a standby function. the case materials could be soft, rubbery, changeable. buttons with a combination of lcd and rubber according to the design. bright, funky designs inspired by fruit, keeping with the hip kind of feel. and to try and incorporate voice recognition software into our design until we can find out more about the cost of things like that.
+[01:16.31 - 01:22.47] Speaker 1: and the rubber buttons that we'll use will be anti-rsi.
+[01:28.58 - 01:30.29] Speaker 1: prototyped presentation.
+[01:31.37 - 01:32.29] Speaker 4: something for us.
+[01:33.45 - 01:33.81] Speaker 3: you
+[01:34.10 - 01:34.48] Speaker 3: okay.
+[01:34.68 - 01:38.97] Speaker 3: me and william worked on a prototype and i think william is going to make a presentation on that.
+[01:39.49 - 01:40.03] Speaker 4: yeah, so i
+[01:41.13 - 01:41.43] Unknown: site.
+[01:42.02 - 01:42.74] Speaker 4: so dear to
+[01:45.60 - 01:45.85] Unknown: and
+[01:48.30 - 01:49.01] Speaker 4: can i just make.
+[01:49.40 - 01:50.86] Speaker 1: yes, you can't really say, i'll get it out.
+[01:54.80 - 01:55.32] Speaker 4: blue.
+[01:56.67 - 01:57.74] Speaker 4: a bit crazy over here.
+[01:57.88 - 01:58.82] Speaker 3: crazy
+[01:59.25 - 01:59.67] Unknown: thank you.
+[02:00.76 - 02:01.40] Speaker 4: thank you.
+[02:06.71 - 02:07.16] Unknown: it's definitely
+[02:07.73 - 02:09.15] Speaker 1: things and you can just take it.
+[02:12.10 - 02:14.53] Speaker 3: oh, where are the hinges?
+[02:18.63 - 02:19.38] Speaker 4: okay, so this
+[02:19.80 - 02:20.79] Speaker 4: look and feel.
+[02:22.38 - 02:30.93] Speaker 4: our final presentation and we'll first look at the exterior of what we've come up with over there.
+[02:32.77 - 02:33.04] Unknown: it's
+[02:33.90 - 02:34.67] Speaker 4: a plastic
+[02:35.92 - 02:47.59] Speaker 4: with a sort of standard colour, either we're thinking something fairly neutral like a white or a light blue or something. this is underneath the
+[02:48.83 - 02:57.61] Speaker 4: the rubber outer casing, which there would be a wide choice, they would be attached, but we can't
+[02:60.00 - 03:06.19] Speaker 4: the wide choice of colors and patterns. so you've got to love customization with it.
+[03:07.36 - 03:12.44] Speaker 4: it's obviously in a sort of clamshell design.
+[03:13.36 - 03:17.04] Speaker 4: and the
+[03:17.59 - 03:21.16] Speaker 4: top lcd screen that you can see there would be silver.
+[03:21.93 - 03:22.59] Speaker 4: um,
+[03:24.26 - 03:24.57] Unknown: how do you
+[03:27.59 - 03:28.97] Speaker 4: inset into the
+[03:31.44 - 03:34.20] Speaker 4: so it will fully close.
+[03:36.17 - 03:45.59] Speaker 4: yeah. and working on the inside, we've already decided on the kinetic batteries, which
+[03:46.28 - 03:53.12] Speaker 4: actually thinking about it now, you could also probably attach to the flipping open and shut as well so that you could probably
+[03:54.23 - 03:55.38] Speaker 1: section rather than bottom section.
+[03:59.99 - 04:17.80] Speaker 4: we decided that the voice recognition system did actually say on the email that they were sort of coming in and they were fairly easy to get hold of. so we presumed that they'd also be quite cheap. so you'd have something like, you'd shout out where is the remote.
+[04:19.12 - 04:21.27] Speaker 4: it'll shout back, i'm here or something.
+[04:27.23 - 04:30.81] Speaker 4: it won't shout out on here or something. it'll just shout out on here.
+[04:36.01 - 04:40.90] Speaker 4: getting that... well that could be something for next time maybe.
+[04:41.61 - 04:50.98] Speaker 4: you can have a remote that tells you exactly where it is. there's standard transmission with the tv using all the standard chips that we've talked
+[04:52.74 - 05:03.60] Speaker 4: would have, obviously because it's split over two different layers, it would need two separate pcbs that would be joined at the hinge through some sort of cabling.
+[05:04.47 - 05:05.49] Speaker 4: and, uh...
+[05:06.66 - 05:18.36] Speaker 4: because obviously all tvs use this same infrared medium, we would just be using the same thing to transmit the data and the infrared
+[05:19.88 - 05:20.52] Speaker 4: um,
+[05:21.26 - 05:28.83] Speaker 4: sender would be on the bottom layer just at the front of the... i don't think we
+[05:30.80 - 05:32.10] Speaker 4: yeah, yeah, someone like that.
+[05:36.62 - 05:37.46] Speaker 1: oh right, yeah.
+[05:38.40 - 05:39.60] Speaker 3: if it's open here.
+[05:42.06 - 05:42.14] Unknown: you
+[05:43.93 - 05:47.12] Speaker 4: and then finally, on the interface.
+[05:47.66 - 05:53.31] Speaker 4: the top screen as we said would be an inset
+[05:53.87 - 05:56.32] Speaker 4: black and white lcd touchscreen.
+[05:57.80 - 05:58.14] Unknown: with
+[05:59.30 - 06:04.56] Speaker 4: have all of the available functions for the remote.
+[06:05.40 - 06:15.04] Speaker 4: on it, whereas the bottom screen would just contain the standard buttons, like the volume up and down, channel up and down, power on and
+[06:16.29 - 06:18.02] Speaker 4: and things.
+[06:18.73 - 06:30.89] Speaker 4: to that effect. and now we also decided on the inside we could possibly either have some kind of bezelled
+[06:32.40 - 06:37.67] Speaker 4: logo on it or something insert or maybe an engraving of the logo on the top.
+[06:43.07 - 06:44.79] Speaker 4: interfering with the whole look
+[06:45.97 - 06:46.92] Speaker 4: when it's
+[06:47.61 - 06:53.15] Speaker 4: out on the thing and finally that's how we put the fashion back into electronics.
+[06:59.12 - 07:01.99] Speaker 1: i've now got evaluation criteria.
+[07:02.20 - 07:02.74] Speaker 1: certainly.
+[07:04.26 - 07:06.75] Speaker 3: so this is the one.
+[07:11.70 - 07:12.17] Unknown: you
+[07:18.47 - 07:19.06] Speaker 3: evaluation.
+[07:28.34 - 07:30.37] Speaker 3: i think this is a good shape.
+[07:32.26 - 07:34.15] Speaker 1: it's quite similar to what it was before there.
+[07:36.00 - 08:05.41] Speaker 2: this stage of the evaluation is really for us as a team to evaluate if we have now got a product specification and prototype design that meets the criteria that we got from our market research. so this is the first stage of the evaluation. now the collection of the criteria as we saw in our previous meeting was based on the user requirements and trends found in the marketing reports and marketing strategy of our company. so it's what we've discussed in the last meeting. are we actually meeting those trends and
+[08:05.41 - 08:06.19] Speaker 2: requirements.
+[08:08.36 - 08:23.96] Speaker 2: now the findings that we came up with, just a recap, are here. the criteria that we want in this remote control are a fancy look and feel, technological innovation, it should be easy to use, it should incorporate current fashion trends, and those, the two main ones, they were the spongy
+[08:25.45 - 08:43.18] Speaker 2: fruit and vegetable strong design colours. the design should minimise rsi and be easy to locate and we were still a slightly ambivalent as to whether to use voice recognition there, though that did seem to be the favoured strategy, but there was also on the sideline the thought of maybe having a beeper function.
+[08:45.04 - 09:03.78] Speaker 2: okay, so we can come back to that slide if you don't have a note of those. i'll just show you how we're going to evaluate our own feedback to this, to what we have so far. we're going to use a seven point scale where one is true and seven is false. we'll look at each of those criteria that i've just mentioned, i'll call that slide back up, and i will
+[09:04.64 - 09:07.84] Speaker 2: do a preliminary rating of all those criteria on the whiteboard here.
+[09:08.94 - 09:10.56] Speaker 2: does that seem clear? any questions?
+[09:11.31 - 09:11.82] Speaker 3: i'm just buffing.
+[09:12.41 - 09:13.20] Speaker 2: so we're going to look at
+[09:13.91 - 09:15.10] Speaker 3: is going to evaluate or just
+[09:16.23 - 09:18.04] Speaker 2: going to come to what we'll discuss each
+[09:18.86 - 09:21.33] Speaker 2: to our consensus rating between one and
+[09:22.26 - 09:22.47] Unknown: i'm sorry.
+[09:23.05 - 09:25.20] Speaker 2: one is true, seven is false.
+[09:27.17 - 09:39.08] Speaker 2: so i won't write all of that out again. it will just be criteria 1, 2, 3, 4, 5, 6, or a, b, c, d, e, f, to confuse it with the number rating, b, c, d, e, f.
+[09:40.00 - 09:44.16] Speaker 2: this is wherever you like so tiny i actually am.
+[09:44.38 - 09:45.33] Speaker 1: just right, smalling.
+[09:46.32 - 09:47.19] Speaker 2: criteria.
+[09:50.99 - 09:52.05] Speaker 2: and ratings.
+[09:55.77 - 10:00.60] Speaker 2: actually, it might be an idea if we each did give our own individual rating and we could take an average at the end. how about that?
+[10:02.78 - 10:07.64] Speaker 2: so i'll just separate the ratings by obliques and if we go 1, 2, 3, 4 we know who's here.
+[10:16.02 - 10:31.41] Speaker 2: okay, criteria a, the fancy look and feel. how do we feel about this prototype model relating to fancy, is a fancy look and feel? one is true, seven is false. my own rating for that would be a two.
+[10:32.52 - 10:34.48] Speaker 2: one is true and seven is false.
+[10:37.05 - 10:37.65] Speaker 1: i would agree.
+[10:40.67 - 10:44.66] Speaker 4: put it to yeah
+[10:45.68 - 10:46.76] Speaker 4: no, three.
+[10:46.79 - 10:47.44] Speaker 1: okay.
+[10:49.51 - 10:50.05] Speaker 2: as it
+[10:50.27 - 10:50.70] Speaker 2: to
+[10:53.18 - 10:53.48] Unknown: out
+[10:56.09 - 11:02.54] Speaker 2: those up, we've got 6 and 5, 11 divided by 4 is what?
+[11:05.51 - 11:06.18] Speaker 2: don't think about it.
+[11:07.56 - 11:08.16] Speaker 3: thank you.
+[11:08.39 - 11:08.91] Speaker 3: yeah.
+[11:11.92 - 11:19.45] Speaker 2: 2.75, there we go. okay, criteria b, criterion b, technologically innovative.
+[11:20.80 - 11:23.70] Speaker 2: i would give that a 3.
+[11:26.45 - 11:27.37] Speaker 4: i'd give it a one.
+[11:27.77 - 11:29.27] Speaker 2: okay.
+[11:32.09 - 11:32.92] Speaker 2: the designer.
+[11:36.02 - 11:36.59] Speaker 1: a 2
+[11:38.92 - 11:44.29] Speaker 3: so, sorry i got it wrong. the first one rating i am sorry, can you just make it 2?
+[11:45.32 - 11:45.40] Unknown: they
+[11:47.65 - 11:48.63] Speaker 2: rating to be a 2.
+[11:48.98 - 11:49.71] Speaker 3: in aa.
+[11:50.37 - 11:50.81] Speaker 2: is that what you're saying?
+[11:54.96 - 11:57.97] Speaker 2: so i'll work out the average for that again at the end. it's a very slightly altered.
+[11:59.59 - 12:00.59] Speaker 2: okay.
+[12:01.94 - 12:02.86] Speaker 1: for that one.
+[12:03.65 - 12:04.20] Unknown: ok.
+[12:07.55 - 12:08.73] Speaker 2: losing one decimal
+[12:10.18 - 12:10.85] Speaker 2: also kind
+[12:10.99 - 12:12.35] Speaker 2: so you're waiting for this one.
+[12:13.13 - 12:14.05] Speaker 2: to okay.
+[12:15.81 - 12:18.27] Speaker 2: so that is eight, that brings it down to two.
+[12:18.67 - 12:19.91] Speaker 2: yeah.
+[12:21.55 - 12:24.83] Speaker 2: okay, ease of use, easy to use.
+[12:25.99 - 12:29.46] Speaker 2: based on what you've said there, i would say a one. true.
+[12:33.08 - 12:33.41] Speaker 4: too.
+[12:33.92 - 12:34.53] Speaker 4: too
+[12:38.53 - 12:39.44] Speaker 1: i would say
+[12:41.16 - 12:41.58] Unknown: thank you.
+[12:43.62 - 12:44.08] Speaker 1: too.
+[12:44.14 - 12:44.55] Speaker 1: to.
+[12:46.42 - 12:52.21] Speaker 2: i should have said it too to make the arithmetic. we'll just put almost two.
+[12:55.66 - 12:58.98] Speaker 2: or if we want to really bring it down, we can do later.
+[13:01.08 - 13:05.20] Speaker 2: now we're looking at it incorporates current fashion trends.
+[13:05.90 - 13:13.00] Speaker 2: relation to our market research findings about the spongy texture to the exterior and the fruit and vegetable design colours.
+[13:13.57 - 13:13.84] Unknown: yeah.
+[13:14.46 - 13:20.86] Speaker 2: right. so i'm just thinking before i give it my rating, you were limited in the use of materials for your prototype.
+[13:22.28 - 13:23.33] Speaker 2: going to be the colors that
+[13:24.16 - 13:25.80] Speaker 4: the base colour was
+[13:28.78 - 13:30.46] Speaker 4: or sort of a light blue.
+[13:31.08 - 13:35.26] Speaker 4: the changeable faces would allow you to get any
+[13:36.67 - 13:38.41] Speaker 4: any one of a number of colours.
+[13:40.48 - 13:41.34] Speaker 2: veg colors and that's
+[13:44.93 - 13:45.85] Speaker 2: there's no problem with that.
+[13:47.67 - 13:49.56] Speaker 4: the spongy fail would
+[13:51.22 - 13:52.08] Speaker 4: you put around it.
+[13:52.79 - 13:54.83] Speaker 4: otherwise it's just sort of hard plastic.
+[13:55.01 - 13:56.83] Speaker 2: in that case, it's got to be a one for me.
+[13:58.01 - 13:59.18] Speaker 4: yeah, i'll give it a one as well.
+[14:00.98 - 14:01.39] Speaker 2: okay.
+[14:03.30 - 14:03.81] Speaker 3: one
+[14:04.67 - 14:05.53] Speaker 2: that part was nice and easy.
+[14:06.76 - 14:12.94] Speaker 2: okay. moving on to, does the design minimize repetitive strain injury?
+[14:15.95 - 14:16.49] Speaker 2: touched on
+[14:17.10 - 14:20.08] Speaker 2: we've discussed it. we haven't really come up with anything that
+[14:21.56 - 14:27.19] Speaker 2: we felt could feasibly reduce that. we've talked about pointers, but the very use of a remote control, if you're someone who's zapping,
+[14:28.17 - 14:31.04] Speaker 2: so many people did. how do you minimize that in such a small
+[14:31.81 - 14:34.86] Speaker 1: button that we're going to use in the bottom half.
+[14:37.19 - 14:37.58] Unknown: it's meant to be.
+[14:38.89 - 14:39.57] Speaker 1: um
+[14:41.91 - 14:47.48] Speaker 1: maybe because it's slightly with the size that we've got it's quite small but with the amount of stuff we're putting on it isn't that?
+[14:48.55 - 14:52.31] Speaker 1: so maybe because there's more space, it's not kind of moving around kind of
+[14:54.02 - 14:54.74] Speaker 1: the buttons in
+[14:55.72 - 14:57.53] Speaker 1: it's quite obvious, just big
+[14:59.81 - 15:02.23] Speaker 2: i think i'm going to have to be neutral on that and give it
+[15:05.59 - 15:07.82] Speaker 4: yeah, i'd go for a...
+[15:11.53 - 15:11.87] Speaker 2: for.
+[15:11.94 - 15:12.47] Speaker 2: for
+[15:13.77 - 15:15.03] Unknown: four, okay.
+[15:17.63 - 15:22.02] Speaker 2: 21 so that's 4.25
+[15:22.35 - 15:22.55] Unknown: yeah.
+[15:25.61 - 15:32.75] Speaker 2: and finally, last but not least, easy to locate. now we talked about voice recognition, we talked about a beeper, we really
+[15:35.68 - 15:35.73] Unknown: the
+[15:40.33 - 15:42.75] Speaker 2: and we're happy with the costs on that. that is going to be great.
+[15:44.48 - 15:45.35] Speaker 4: that was feasible.
+[15:45.46 - 15:50.29] Speaker 2: that sounds good then, i'd go for, we can adjust the volume on that just as we could volume on tv.
+[15:51.26 - 15:52.04] Speaker 4: i
+[15:53.57 - 15:55.36] Speaker 2: more tvs in different rooms.
+[15:56.02 - 15:57.89] Speaker 4: i think it would probably be
+[15:59.27 - 16:00.91] Speaker 4: it will be standard. it will be quality.
+[16:04.69 - 16:07.27] Speaker 1: in the room you were standing in and you realized it wasn't in that room.
+[16:07.78 - 16:07.98] Unknown: to
+[16:08.99 - 16:11.57] Speaker 2: logical. so that's a one for me.
+[16:12.22 - 16:12.50] Unknown: yeah,
+[16:14.39 - 16:15.64] Speaker 2: and one get.
+[16:17.75 - 16:22.05] Speaker 4: i do realize that we might be being fairly biased because it is our product.
+[16:23.12 - 16:52.97] Speaker 2: so, how do we feel about this? we've got the highest rating of meeting the specifications, that is definitely true for two of the six criteria there. that is for incorporates current fashion trends and is easy to locate. the lowest rating we've got, which is really, it's not terribly low, it's close around neutral, is for the minimization of repetitive strain injury. do we feel on the basis of these
+[16:52.97 - 16:59.58] Speaker 2: evaluation findings that we can go ahead and now produce this as a prototype and market it or do we have to make further modifications.
+[17:01.40 - 17:02.18] Speaker 1: i don't think so.
+[17:02.90 - 17:03.43] Speaker 4: i think
+[17:06.90 - 17:12.01] Speaker 2: i think for most of those ratings it's high enough at the upper end of the scale for us to go ahead with that and i really doubt if
+[17:13.08 - 17:17.65] Speaker 2: on the basis of current technology and our current capabilities, we could actually do
+[17:19.99 - 17:20.28] Speaker 2: big.
+[17:20.36 - 17:28.17] Speaker 2: i know. ok. well, i hope that's clear to the team. is there anything you would like to ask me about the findings before i?
+[17:29.28 - 17:29.65] Unknown: some up.
+[17:30.24 - 17:30.42] Unknown: to me.
+[17:30.90 - 17:34.64] Speaker 2: it. fine then, i'll just leave it there.
+[17:45.57 - 17:50.59] Speaker 1: i've got finance here now. i'm going to plug this in so you can all see it if that's okay.
+[17:58.78 - 18:00.04] Speaker 3: you want me to unplug that?
+[18:16.55 - 18:17.68] Speaker 3: that's what it is.
+[18:18.28 - 18:18.81] Unknown: you
+[18:28.89 - 18:29.31] Unknown: right.
+[18:30.38 - 18:31.03] Speaker 3: see ya.
+[18:32.62 - 18:33.73] Speaker 1: now i presume...
+[18:35.56 - 18:36.72] Speaker 1: that scream will go blind.
+[18:37.91 - 18:39.60] Speaker 1: that
+[18:46.00 - 18:54.85] Speaker 1: okay, we just type numbers into this and we come out with the final value. so are we still on for kinetic?
+[18:55.10 - 18:55.43] Speaker 1: yeah.
+[18:55.45 - 18:55.70] Speaker 1: you
+[18:56.15 - 19:02.17] Speaker 1: okay. see, it would have been handy to have this at the beginning. it might have influenced our choice.
+[19:05.10 - 19:07.89] Speaker 1: right, what's happening with the electronics?
+[19:08.38 - 19:09.55] Speaker 4: it was regular.
+[19:10.86 - 19:11.83] Speaker 4: and
+[19:18.93 - 19:19.58] Speaker 4: the
+[19:21.34 - 19:26.78] Speaker 4: yeah, it's... you've put in 3 for the number of kinetic cells, this should just be 1.
+[19:28.02 - 19:29.86] Speaker 4: in the top it's the number
+[19:32.39 - 19:32.95] Speaker 1: thanks.
+[19:34.66 - 19:34.92] Unknown: yeah.
+[19:36.41 - 19:39.26] Speaker 4: just no one reg.
+[19:39.73 - 19:40.28] Speaker 1: one chip.
+[19:40.66 - 19:43.18] Speaker 4: yeah, one of them and one sample sensor in sample
+[19:47.64 - 19:48.14] Speaker 4: thank you.
+[19:48.20 - 19:49.99] Speaker 4: in that double curve. no.
+[19:52.93 - 19:53.57] Speaker 4: to
+[19:54.81 - 19:57.21] Speaker 2: but it has a slightly flattened bottom so it can sit.
+[19:57.69 - 19:58.45] Speaker 1: single curve.
+[19:58.71 - 19:59.30] Speaker 4: i'd say
+[20:04.03 - 20:04.31] Unknown: of
+[20:08.83 - 20:10.58] Speaker 4: yeah, one's double curved.
+[20:11.75 - 20:13.38] Speaker 2: slightly flattened at the bottom so it doesn't roll up.
+[20:18.74 - 20:20.35] Speaker 1: plastic and rubber, haven't we?
+[20:20.58 - 20:20.80] Speaker 1: yeah.
+[20:21.03 - 20:22.88] Speaker 3: a plastic one
+[20:27.56 - 20:27.73] Speaker 3: nice
+[20:28.24 - 20:30.99] Speaker 3: since it's being used just as a casing we can put 0.5
+[20:33.49 - 20:34.40] Speaker 3: yeah, because there are.
+[20:35.49 - 20:38.94] Speaker 3: i think it allows 0.5 here, we can use that
+[20:40.69 - 20:42.47] Speaker 2: what does it mean if you put 0.5 for that?
+[20:42.52 - 20:44.77] Speaker 3: we are not using a lot of rubber actually.
+[20:45.47 - 20:46.42] Speaker 1: saying we're using
+[20:46.79 - 20:49.56] Speaker 3: a very low quantity of rubber compared to plastic.
+[20:50.76 - 20:52.62] Speaker 1: see, it says case material.
+[20:53.40 - 20:53.76] Speaker 1: mm-hmm.
+[20:53.86 - 20:56.85] Speaker 1: so we're not actually using plastic in the
+[21:00.93 - 21:06.79] Speaker 4: shouldn't be actually on there because that's not incorporated in the cost of the remote. you get
+[21:07.28 - 21:16.76] Speaker 2: but it is going to be part of the total cost and there's nowhere else we can put that in, is there? there's nowhere else we can code for the rubber used in the casing. so do we not have to account for it in the cost somewhere there?
+[21:18.40 - 21:21.24] Speaker 1: okay, we'll just put it in his half.
+[21:21.25 - 21:21.47] Unknown: okay.
+[21:23.57 - 21:25.93] Speaker 1: we should just put it in as one because plastic is zero
+[21:27.06 - 21:27.64] Speaker 4: okay.
+[21:29.38 - 21:33.94] Speaker 1: we don't step on anyone's toes. okay, special color. do we need that?
+[21:34.34 - 21:36.14] Speaker 2: might do, figure out if some of them were
+[21:37.43 - 21:39.35] Speaker 2: and such like colors.
+[21:40.49 - 21:41.53] Speaker 1: interface
+[21:42.12 - 21:42.72] Speaker 3: push button.
+[21:44.21 - 21:44.65] Speaker 4: yeah, that's
+[21:45.82 - 21:46.81] Speaker 4: one and
+[21:47.66 - 21:48.25] Speaker 4: everyone.
+[21:49.63 - 21:50.08] Speaker 3: one
+[21:51.34 - 21:51.49] Unknown: and
+[22:50.74 - 22:50.87] Unknown: you
+[22:51.93 - 22:55.94] Speaker 3: i think we could change the battery also instead of going for kinetic how about going for a standard battery
+[22:57.35 - 23:00.87] Speaker 2: is that not made any, if you click off that square now, does that not made any
+[23:03.83 - 23:06.17] Speaker 1: 5 it's changed.
+[23:06.77 - 23:09.93] Speaker 2: it's uncurved completely and just actually making the rubber case the curved thing.
+[23:10.35 - 23:11.26] Speaker 2: to make a difference.
+[23:11.61 - 23:12.63] Speaker 3: uncurve flat
+[23:15.63 - 23:16.73] Speaker 2: oh, it's not made any different, huh?
+[23:20.64 - 23:22.07] Speaker 4: off to calculate it again.
+[23:22.80 - 23:23.55] Speaker 1: okay, there we go.
+[23:23.87 - 23:25.07] Speaker 2: spread it down slightly.
+[23:26.69 - 23:31.87] Speaker 4: you might be assuming that that is in euros, it could be in dollars.
+[23:32.77 - 23:36.26] Speaker 4: and then would be fine because the exchange rate would make it better.
+[23:40.19 - 23:40.65] Speaker 3: i think it's the
+[23:41.43 - 23:44.00] Speaker 1: so the highest we've got is the electronics here.
+[23:45.41 - 23:46.01] Speaker 1: um,
+[23:47.47 - 23:47.71] Unknown: if
+[23:49.88 - 23:53.66] Speaker 2: if we moved away from our much loved idea of a kinetic battery
+[23:55.23 - 23:56.45] Speaker 2: would that make a huge difference?
+[23:56.48 - 23:56.74] Speaker 1: yes.
+[23:57.33 - 24:03.21] Speaker 4: it would make one difference the biggest one would be taking away if you took away
+[24:04.22 - 24:05.34] Speaker 3: what i feel is customers never
+[24:05.79 - 24:08.25] Speaker 3: about the battery and all its internal nobody looks into the
+[24:09.39 - 24:10.15] Speaker 3: but shape and
+[24:15.23 - 24:17.18] Speaker 4: the voice recognition then you've got it
+[24:18.66 - 24:20.22] Speaker 3: why is that special form?
+[24:21.33 - 24:21.53] Unknown: you
+[24:23.66 - 24:24.18] Speaker 4: yes
+[24:26.22 - 24:28.06] Speaker 4: samples, sense samples
+[24:29.73 - 24:32.06] Speaker 4: that that'll make it 12.35.
+[24:32.12 - 24:35.29] Speaker 1: well the kinetic is 3 if we change it to the battery.
+[24:36.53 - 24:40.15] Speaker 4: yeah, but you minus three plus two
+[24:40.23 - 24:42.41] Speaker 1: oh, right. keeps things clear.
+[24:43.56 - 24:44.28] Speaker 1: um
+[24:49.17 - 24:57.65] Speaker 1: we can do it in some other way. it doesn't have to be voice recognition. we could do the voice recognition for business class or something.
+[24:58.20 - 24:59.42] Speaker 1: upgraded
+[25:02.29 - 25:11.29] Speaker 4: but i mean, i don't see why we have to sell it for 25 euros now because they were saying they were quite willing to pay more for a better product.
+[25:11.80 - 25:12.81] Speaker 2: but we're still working.
+[25:14.70 - 25:15.64] Speaker 1: specification.
+[25:17.61 - 25:17.76] Unknown: the
+[25:18.41 - 25:21.94] Speaker 2: head office specifications. this is what this project team is working for.
+[25:23.26 - 25:26.58] Speaker 2: of what we've found and the consensus that we've come to the
+[25:29.23 - 25:29.74] Speaker 2: to start.
+[25:31.25 - 25:44.88] Speaker 2: the voice recognition sounds wonderful, but our object is so distinctive that that in itself is going to make it easier to locate in a first instance. as you say, we can offer the voice recognition initially to business class customers.
+[25:44.93 - 25:46.05] Speaker 1: okay, we can...
+[25:47.13 - 25:47.48] Speaker 1: yeah, i
+[25:47.82 - 25:49.83] Speaker 1: the price fit and then see.
+[25:53.83 - 25:54.99] Speaker 1: that also sets apart.
+[25:58.38 - 25:59.05] Unknown: it's completely
+[26:00.99 - 26:04.64] Speaker 1: because i'm completely different associated with your company.
+[26:05.40 - 26:07.68] Speaker 2: so if we take voice recognition out...
+[26:07.94 - 26:12.02] Speaker 4: that'll do it 12.9
+[26:13.89 - 26:14.66] Speaker 4: is a 12.5.
+[26:17.21 - 26:19.07] Speaker 1: no, it's 12.25.
+[26:19.89 - 26:21.89] Speaker 2: are you sure? sorry, not meaning to doubt your
+[26:23.25 - 26:24.82] Speaker 1: 12.25 times 2.
+[26:31.45 - 26:35.66] Speaker 2: 0.01 of a euro, which is less than 10 people.
+[26:41.50 - 26:44.69] Speaker 3: i don't remember what it said 50% is the cost.
+[26:46.59 - 26:48.67] Speaker 1: where the price was, isn't it? no.
+[26:52.95 - 26:53.88] Speaker 3: i think it was the first one.
+[26:54.53 - 26:55.34] Speaker 2: that's today's.
+[26:59.40 - 27:00.69] Speaker 1: okay, thank you.
+[27:02.62 - 27:03.38] Speaker 1: 12.5.
+[27:06.45 - 27:07.20] Unknown: well done people.
+[27:07.91 - 27:08.73] Speaker 2: so we're okay?
+[27:12.20 - 27:14.45] Speaker 1: got us covered for the electronics then.
+[27:14.90 - 27:15.58] Speaker 1: else to take that
+[27:17.79 - 27:22.11] Speaker 4: because that was just a bolt on extra, you could just take that out.
+[27:23.77 - 27:24.34] Speaker 4: and
+[27:33.17 - 27:33.75] Speaker 3: team is fine.
+[27:35.05 - 27:35.66] Speaker 3: yeah, i think that's pretty good.
+[27:36.10 - 27:37.12] Speaker 3: voice recognition everything
+[27:38.38 - 27:39.21] Speaker 1: done that.
+[27:42.03 - 27:45.61] Speaker 1: okay, product evaluation.
+[27:46.92 - 27:48.83] Speaker 1: we've done room for creativity, haven't we?
+[27:50.43 - 27:55.74] Speaker 1: decisions that we would have made that we weren't, didn't feel able to make.
+[27:57.48 - 27:59.97] Speaker 1: i presume we discuss leadership and teamwork?
+[28:00.41 - 28:00.67] Unknown: mm-hmm.
+[28:05.36 - 28:07.36] Speaker 1: in the sense that
+[28:09.15 - 28:15.02] Speaker 1: did you feel like a team or did you feel like...
+[28:18.29 - 28:18.41] Speaker 2: the
+[28:18.92 - 28:20.82] Speaker 2: interaction so much that we needed to
+[28:23.15 - 28:30.77] Speaker 2: and i've certainly felt heard, listened to and that in relevant areas we've been able to give and take and adjust our
+[28:33.31 - 28:39.60] Speaker 3: yeah, i think it is a very constructive feedback by everybody. it's not like people trying to cut each other.
+[28:40.27 - 28:43.69] Speaker 3: it is more of a through cohesive teamwork. we came to a very pretty.
+[28:44.68 - 28:45.57] Speaker 3: creative design.
+[28:46.72 - 28:47.52] Speaker 3: and...
+[28:48.92 - 28:51.37] Speaker 3: yeah, i think and sara you coordinated the work very well.
+[28:51.84 - 28:54.46] Speaker 1: thank you. how did you find it?
+[28:54.66 - 28:58.15] Speaker 4: yeah, no, i thought it went really well.
+[28:58.69 - 29:06.79] Speaker 4: i feel that everyone was lessened to and all the points that were raised seem to have been
+[29:07.33 - 29:12.68] Speaker 4: sorted out. we didn't quite make the voice recognition in there, but that's
+[29:13.66 - 29:23.26] Speaker 4: i think i would have made it into the final product if it was actually, if we'd seen the marketing before the initial specification was put out, i think.
+[29:23.79 - 29:26.87] Speaker 4: maybe it would have come out a little different.
+[29:28.32 - 29:37.50] Speaker 1: i like the fact that we could say an idea and it be suggested that there wasn't the best idea but no one felt my shot.
+[29:38.98 - 29:46.43] Speaker 1: it didn't matter saying what you thought because if it wasn't something that was that relevant then it didn't matter because it was just another idea.
+[29:48.28 - 29:48.90] Speaker 1: um
+[29:50.12 - 29:53.98] Speaker 1: teamwork while you two created that wonderful specimen of a play-do.
+[29:54.49 - 29:54.86] Speaker 1: mother.
+[29:55.18 - 29:55.69] Speaker 1: yeah.
+[30:00.49 - 30:05.95] Speaker 1: i'm still not caught up. that's nothing to do with the teamwork at all.
+[30:06.77 - 30:09.64] Speaker 2: maybe we should think of branching out into children's toys.
+[30:10.83 - 30:12.92] Speaker 2: phones as a sideline.
+[30:13.77 - 30:14.19] Speaker 1: see you.
+[30:14.44 - 30:20.55] Speaker 1: that was quite fun. it means whiteboard, digital pens, etc. what does that mean?
+[30:23.76 - 30:25.50] Speaker 2: and sharing information.
+[30:25.79 - 30:26.10] Speaker 4: yeah.
+[30:26.90 - 30:28.72] Speaker 2: could it have been better? was it adequate?
+[30:29.63 - 30:35.03] Speaker 4: yeah, i think we probably would have used the actual email system more had we actually
+[30:35.62 - 30:36.48] Speaker 1: had time to kind
+[30:37.51 - 30:41.38] Speaker 4: had more time and if we'd been separated
+[30:41.92 - 30:42.76] Speaker 1: because we could just search.
+[30:43.83 - 30:45.62] Speaker 1: what did you say about that or what do you think about that?
+[30:46.39 - 30:47.30] Speaker 1: than having to email
+[30:48.42 - 30:49.84] Speaker 1: but it was nice having it there.
+[30:51.03 - 30:53.50] Speaker 1: like the whole picture of the thing.
+[30:54.16 - 30:55.81] Speaker 3: yeah, but in like moving around the
+[30:57.17 - 30:59.06] Speaker 3: i think it's good like
+[30:59.88 - 31:02.63] Speaker 3: we spend times individually
+[31:34.74 - 31:37.41] Speaker 3: i never thought of a remote controller with a flip top.
+[31:39.96 - 31:40.75] Speaker 1: yeah, i think it's...
+[31:42.58 - 31:45.96] Speaker 2: it's bringing things from other areas in. i mean nothing is
+[31:47.40 - 31:49.22] Speaker 2: supplying it in a different area.
+[31:49.27 - 31:50.17] Speaker 4: vegetables
+[31:51.33 - 31:52.04] Speaker 3: that's mine.
+[31:52.25 - 31:52.70] Speaker 3: yeah.
+[31:55.75 - 31:56.02] Unknown: yeah.
+[31:57.09 - 31:58.31] Speaker 1: well, they have to come from somewhere.
+[31:59.01 - 31:59.44] Speaker 2: yeah
+[32:00.04 - 32:00.13] Unknown: the
+[32:00.75 - 32:01.63] Speaker 1: to asward, sorry.
+[32:02.91 - 32:10.22] Speaker 1: as was shown by your presentation with all of the other controls remote controls no one's thought about it
+[32:11.97 - 32:17.00] Speaker 1: i mean, there's slightly different, so someone's been shut in a room and said, make ours a bit different from everyone else's, because
+[32:18.04 - 32:20.12] Speaker 1: we should think about. but obviously no one's put
+[32:22.16 - 32:31.82] Speaker 4: i don't think the companies are really concerned. they're just like, we've got a dvd player. does anyone remember the roamake control? can't you get the one that we used for the last one?
+[32:32.77 - 32:33.38] Speaker 4: jazz out.
+[32:35.31 - 32:39.92] Speaker 4: think about it because normally the remote control isn't the product which they're trying to ship. they're trying to
+[32:42.91 - 32:43.59] Speaker 1: it is really
+[32:45.09 - 32:46.80] Speaker 1: and you've just got this big chunk of
+[32:47.49 - 32:49.84] Speaker 1: sitting on your coffee table. it doesn't go.
+[32:50.67 - 32:52.77] Speaker 1: could have something that's proper.
+[32:53.39 - 33:04.05] Speaker 1: thing, a funky item that's individual, individual to you. i mean, they could even go into, you go in with an idea and they design it on photoshop and then they just get it printed on the
+[33:05.02 - 33:11.06] Speaker 1: you'd pay a lot extra because it's individually being plastic was being made for you.
+[33:12.06 - 33:15.01] Speaker 1: but people could have anything that they wanted.
+[33:18.13 - 33:21.07] Speaker 3: people give a lot of attention to modifying mobile
+[33:22.32 - 33:25.46] Speaker 3: every month you see a new launch or something like
+[33:26.16 - 33:30.48] Speaker 3: and new television products coming up but nobody giving much idea to
+[33:32.99 - 33:35.10] Speaker 2: been very market research.
+[33:36.87 - 33:50.36] Speaker 2: just going back to mobile phones, i mean this is the first change in remote control devices that i can really, you know, say is obvious and visible. we see it in mobile phones a lot and that's where we've borrowed a lot of our ideas from. there are innovations in that that people don't really
+[33:51.93 - 33:54.53] Speaker 2: wanting a model of the phone they're really happy with and they can't get it.
+[33:55.07 - 33:59.61] Speaker 2: innovation for innovation's sake and i think it's wonderful that our company is so r&d based.
+[33:59.73 - 34:00.00] Speaker 1: well
+[34:00.89 - 34:03.08] Speaker 1: for money sake.
+[34:06.18 - 34:07.87] Speaker 2: that they might want to buy the thing
+[34:08.95 - 34:11.29] Speaker 1: you've got your handset that works fine, but you can't get the battery
+[34:13.50 - 34:14.41] Speaker 1: have moved on.
+[34:17.78 - 34:19.04] Unknown: that's madness.
+[34:22.24 - 34:23.47] Speaker 1: in closing.
+[34:24.60 - 34:25.38] Speaker 3: cough
+[34:26.22 - 34:26.70] Speaker 1: um...
+[34:27.43 - 34:32.20] Speaker 1: our costs are below budget with recommendations that the budget be increased.
+[34:33.03 - 34:37.52] Speaker 1: i think, i don't know, what do you think? do you think that takes into account
+[34:39.97 - 34:45.51] Speaker 1: overheads like us being well paid kind of a thing.
+[34:46.19 - 34:49.56] Speaker 1: building do you think our budget includes everything all the costs that are growing
+[34:49.85 - 34:51.00] Speaker 2: it was just the product.
+[34:53.62 - 34:56.61] Speaker 1: it looks like it's going to be 50% profit.
+[34:57.73 - 34:59.95] Speaker 1: all of the overheads to come out of that.
+[35:00.53 - 35:01.61] Speaker 1: increasing it.
+[35:02.50 - 35:05.25] Speaker 1: you would also have to increase the price to eight.
+[35:10.67 - 35:12.48] Speaker 2: specific i think we've done what we required today
+[35:13.14 - 35:20.49] Speaker 2: there'll be another project team or a new project for us to look at those kind of things. i don't think that's something we have to look at.
+[35:21.32 - 35:22.45] Speaker 2: raising the cash for.
+[35:23.27 - 35:23.81] Speaker 4: yeah.
+[35:24.41 - 35:25.81] Speaker 2: very well to get within budget.
+[35:26.61 - 35:28.89] Speaker 2: make such an innovative
+[35:30.15 - 35:31.52] Speaker 2: that i think people are really going to want.
+[35:32.53 - 35:32.96] Unknown: yeah.
+[35:33.17 - 35:34.40] Speaker 1: to shame it won't ever get.
+[35:40.40 - 35:42.35] Speaker 4: is this conspiracy gang on here?
+[35:44.10 - 35:46.16] Speaker 1: the project has been evaluated well in
+[35:48.16 - 35:50.43] Speaker 1: and we've got the meeting summary.
+[35:52.40 - 35:54.26] Speaker 1: we've got about 50 minutes.
+[35:55.20 - 36:00.66] Speaker 1: to catch up with everything that i felt behind it. so i'll be delegating.
+[36:03.73 - 36:04.50] Speaker 1: so good luck.
+[36:07.51 - 36:09.49] Speaker 3: celebration, you didn't talk about that.
+[36:09.61 - 36:14.40] Speaker 1: i think the celebration is at £25. i'm glad we'll be dancing on the day.
+[36:16.68 - 36:16.91] Speaker 2: oh.
+[36:16.91 - 36:17.77] Speaker 2: it's dinner here.
+[36:22.59 - 36:24.23] Speaker 4: okay, is that it then?
+[36:24.79 - 36:26.77] Speaker 1: um, yeah, just the last, i think.
+[36:32.69 - 36:35.00] Speaker 1: i've got minutes for two of the meetings and the
+[36:36.20 - 36:37.03] Speaker 1: last thingy.
+[36:37.92 - 36:39.58] Speaker 2: that's generic don't.
+[36:40.84 - 36:43.91] Speaker 2: i didn't have to rate you on how much you influenced the meeting this time.
+[36:44.99 - 36:48.81] Speaker 4: not the questioner for the how you felt you'd done in your
+[36:49.99 - 36:50.17] Unknown: thanks.
+[36:50.77 - 36:51.51] Speaker 2: alright.
+[36:54.54 - 36:59.16] Speaker 4: yeah, questioner seven was the one i did just before the meeting.
+[37:00.03 - 37:00.34] Unknown: yeah.
+[37:01.15 - 37:01.33] Unknown: hmm
+[37:01.68 - 37:02.25] Unknown: i just got confused.

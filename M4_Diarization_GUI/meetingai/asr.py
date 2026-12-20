@@ -91,12 +91,12 @@ class WhisperTranscriber:
             if adapter_cfg.exists():
                 from peft import PeftModel
 
-                base_name = DEFAULT_WHISPER_MODEL
-                try:
-                    cfg_data = json.loads(adapter_cfg.read_text(encoding="utf-8"))
-                    base_name = cfg_data.get("base_model_name_or_path") or base_name
-                except Exception:
-                    pass
+                cfg_data = json.loads(adapter_cfg.read_text(encoding="utf-8"))
+                base_name = cfg_data.get("base_model_name_or_path") or DEFAULT_WHISPER_MODEL
+                if base_name != DEFAULT_WHISPER_MODEL:
+                    raise ValueError(f"M3 adapter must target {DEFAULT_WHISPER_MODEL}; found {base_name}")
+                if not (ckpt_dir / "adapter_model.safetensors").is_file():
+                    raise FileNotFoundError("Missing M3 adapter_model.safetensors")
 
                 proc_src = str(ckpt_dir) if (ckpt_dir / "preprocessor_config.json").exists() else base_name
                 self._processor = WhisperProcessor.from_pretrained(
@@ -136,10 +136,10 @@ class WhisperTranscriber:
     def transcribe_chunk(self, chunk: np.ndarray, sr: int = TARGET_SAMPLE_RATE) -> str:
         if self._processor is None or self._model is None:
             raise RuntimeError("Whisper model not loaded. Call load_model() first.")
-        inputs = self._processor(chunk, sampling_rate=sr, return_tensors="pt")
+        inputs = self._processor(chunk, sampling_rate=sr, return_attention_mask=True, return_tensors="pt")
         input_features = inputs.input_features.to(self.device)
         with torch.inference_mode():
-            predicted_ids = self._model.generate(input_features)
+            predicted_ids = self._model.generate(input_features, attention_mask=inputs.attention_mask.to(self.device), do_sample=False, num_beams=1)
         text = self._processor.batch_decode(predicted_ids, skip_special_tokens=True)[0]
         return text.strip()
 
@@ -151,6 +151,7 @@ class WhisperTranscriber:
         mode: str = "baseline",
         finetuned_path: str | Path | None = None,
         progress_cb=None,
+        deduplicate_boundaries: bool = True,
     ) -> ASRResult:
         """Transcribe speech chunks preserving global timestamps and removing boundary repeats."""
         model_label = self.load_model(mode=mode, finetuned_path=finetuned_path)
@@ -166,11 +167,15 @@ class WhisperTranscriber:
             if len(chunk_audio) == 0:
                 continue
 
+            if str(self.device).startswith("cuda"):
+                torch.cuda.synchronize()
             t0 = time.perf_counter()
             raw_text = self.transcribe_chunk(chunk_audio, sr=sr)
+            if str(self.device).startswith("cuda"):
+                torch.cuda.synchronize()
             total_time += time.perf_counter() - t0
 
-            cleaned = remove_boundary_repetition(previous_text, raw_text)
+            cleaned = remove_boundary_repetition(previous_text, raw_text) if deduplicate_boundaries else normalize_text(raw_text)
             if cleaned:
                 segments.append(
                     TranscriptSegment(
@@ -190,3 +195,4 @@ class WhisperTranscriber:
             processing_time_sec=float(total_time),
             model_label=model_label,
         )
+

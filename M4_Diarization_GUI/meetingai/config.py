@@ -23,6 +23,8 @@ MODEL_CACHE_DIR = _SIBLING_CACHE if _SIBLING_CACHE.exists() else (MEMBER4_DIR / 
 HF_CACHE_DIR = MODEL_CACHE_DIR / "huggingface"
 SPEECHBRAIN_CACHE_DIR = MODEL_CACHE_DIR / "speechbrain_ecapa"
 OUTPUTS_DIR = MEMBER4_DIR / "outputs"
+M3_RESULTS_DIR = Path(os.environ.get("MEETINGAI_M3_RESULTS_DIR", str(PROJECT_ROOT / "M3_Whisper_FineTuning" / "results")))
+M3_ADAPTER_DIR = M3_RESULTS_DIR / "best_adapter"
 
 MODEL_CACHE_DIR.mkdir(parents=True, exist_ok=True)
 HF_CACHE_DIR.mkdir(parents=True, exist_ok=True)
@@ -42,6 +44,7 @@ TARGET_SAMPLE_RATE = 16000
 MAX_CHUNK_SECONDS = 30.0
 
 TEST_CLIPS_CSV = _resolve_existing(
+    Path(os.environ["MEETINGAI_DATASET_DIR"]) / "test_clips.csv" if os.environ.get("MEETINGAI_DATASET_DIR") else PROJECT_ROOT / "MeetingAI_Team_Package" / "test_clips.csv",
     PROJECT_ROOT / "test_clips.csv",
     PROJECT_ROOT / "M1_Dataset_Preparation" / "test_clips.csv",
     PROJECT_ROOT.parent / "project" / "test_clips.csv",
@@ -66,6 +69,7 @@ BASELINE_SUMMARY_JSON = _resolve_existing(
     default=PROJECT_ROOT / "whisper_baseline_summary-1.json",
 )
 AUDIO_PACKAGE_DIR = _resolve_existing(
+    Path(os.environ["MEETINGAI_DATASET_DIR"]) if os.environ.get("MEETINGAI_DATASET_DIR") else PROJECT_ROOT / "MeetingAI_Team_Package",
     PROJECT_ROOT / "MeetingAI_Team_Package",
     PROJECT_ROOT / "M1_Dataset_Preparation" / "MeetingAI_Team_Package",
     PROJECT_ROOT.parent / "project" / "MeetingAI_Team_Package",
@@ -77,8 +81,8 @@ AUDIO_PACKAGE_DIR = _resolve_existing(
 class VADConfig:
     frame_ms: int = 30
     hop_ms: int = 15
-    threshold: float = 0.008
-    min_speech_ms: int = 120
+    threshold: float = 0.003
+    min_speech_ms: int = 60
     merge_gap_ms: int = 500
     max_chunk_sec: float = MAX_CHUNK_SECONDS
 
@@ -94,8 +98,8 @@ class DiarizationConfig:
 
 
 OVERLAPPING_SPEECH_LIMITATION = (
-    "Simultaneous speech separation is not performed: each time segment is assigned "
-    "to the single dominant speaker cluster with maximum timestamp overlap. "
-    "When multiple speakers talk simultaneously, the transcript reflects the dominant "
-    "or mixed ASR output under one speaker label."
+    "VAD speech is split at estimated speaker boundaries before Whisper transcription. "
+    "Simultaneous speech is not separated, and short turns or inaccurate clustering can "
+    "still cause speaker attribution errors. Uncovered speech is labeled Unknown."
 )
+

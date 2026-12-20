@@ -89,3 +89,4 @@ def split_long_intervals(
             out.append(SpeechInterval(float(cur), float(nxt)))
             cur = nxt
     return out
+

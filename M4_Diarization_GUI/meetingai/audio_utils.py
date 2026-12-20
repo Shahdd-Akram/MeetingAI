@@ -210,3 +210,4 @@ class WindowsAudioPlayer:
             self._loaded_path = None
             self._is_playing = False
             self._is_paused = False
+

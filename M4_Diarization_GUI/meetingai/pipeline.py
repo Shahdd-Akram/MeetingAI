@@ -13,6 +13,7 @@ from .alignment import (
     SpeakerTurn,
     align_transcript_with_speakers,
     export_aligned_txt,
+    speaker_conditioned_chunks,
 )
 from .asr import WhisperTranscriber
 from .audio_utils import LoadedAudio, load_and_normalize_audio
@@ -116,20 +117,7 @@ class MeetingAIPipeline:
                 empty_speech=True,
             )
 
-        chunks = split_long_intervals(vad_intervals, max_sec=v_cfg.max_chunk_sec)
-
-        notify(f"Loading Whisper ({whisper_mode}) and transcribing {len(chunks)} chunk(s)...")
-        asr_res = self.transcriber.transcribe_intervals(
-            audio=loaded.samples,
-            chunks=chunks,
-            sr=loaded.sample_rate,
-            mode=whisper_mode,
-            finetuned_path=finetuned_checkpoint,
-            progress_cb=lambda idx, total: notify(
-                f"Transcribing chunk {idx}/{total} with {whisper_mode} Whisper..."
-            ),
-        )
-
+        # Detect speaker boundaries BEFORE recognition, not after a long mixed-speaker chunk.
         d_cfg = diarization_config or DiarizationConfig(num_speakers=num_speakers)
         d_cfg.num_speakers = num_speakers
         notify("Extracting frozen ECAPA-TDNN embeddings & clustering speakers...")
@@ -139,11 +127,26 @@ class MeetingAIPipeline:
             sr=loaded.sample_rate,
             config=d_cfg,
         )
+        speaker_chunks = speaker_conditioned_chunks(vad_intervals, diar_res.turns, v_cfg.max_chunk_sec)
+        chunks = [SpeechInterval(t.start, t.end) for t in speaker_chunks]
+
+        notify(f"Loading Whisper ({whisper_mode}) and transcribing {len(chunks)} chunk(s)...")
+        asr_res = self.transcriber.transcribe_intervals(
+            audio=loaded.samples,
+            chunks=chunks,
+            sr=loaded.sample_rate,
+            mode=whisper_mode,
+            finetuned_path=finetuned_checkpoint,
+            deduplicate_boundaries=False,  # Disjoint speaker chunks: preserve genuine repeated words.
+            progress_cb=lambda idx, total: notify(
+                f"Transcribing chunk {idx}/{total} with {whisper_mode} Whisper..."
+            ),
+        )
 
         notify("Aligning recognized text with speaker turns...")
         aligned = align_transcript_with_speakers(
             transcript_segments=asr_res.segments,
-            speaker_turns=diar_res.turns,
+            speaker_turns=speaker_chunks,
             merge_consecutive_same_speaker=merge_consecutive_same_speaker,
         )
 
@@ -171,3 +174,4 @@ class MeetingAIPipeline:
             model_label=asr_res.model_label,
             empty_speech=False,
         )
+

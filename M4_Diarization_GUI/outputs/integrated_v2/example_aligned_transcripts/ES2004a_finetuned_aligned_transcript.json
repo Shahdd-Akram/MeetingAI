@@ -1,0 +1,1674 @@
+[
+  {
+    "speaker": "Speaker 1",
+    "start": 0.37,
+    "end": 1.76,
+    "text": "mm-hmm-hmm-hmm-hmm",
+    "overlap_sec": 1.335,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 10.99,
+    "end": 14.53,
+    "text": "we we're not allowed to dim the lights so everyone can see that a bit better",
+    "overlap_sec": 3.54,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 17.88,
+    "end": 18.15,
+    "text": "yeah",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 18.87,
+    "end": 20.29,
+    "text": "okay that's fine",
+    "overlap_sec": 1.17,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 22.37,
+    "end": 23.81,
+    "text": "am i supposed to be standing up there",
+    "overlap_sec": 1.185,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 25.74,
+    "end": 26.83,
+    "text": "of these clipped on",
+    "overlap_sec": 0.795,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 29.12,
+    "end": 29.82,
+    "text": "she gonna answer",
+    "overlap_sec": 0.7,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 32.12,
+    "end": 33.39,
+    "text": "mm okay",
+    "overlap_sec": 1.27,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 34.26,
+    "end": 34.72,
+    "text": "yes",
+    "overlap_sec": 0.46,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 42.63,
+    "end": 43.29,
+    "text": "go",
+    "overlap_sec": 0.6,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 49.75,
+    "end": 53.18,
+    "text": "gee if it's gonna fall off it doesn't like it but it'll",
+    "overlap_sec": 3.305,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 63.81,
+    "end": 66.33,
+    "text": "yep yep",
+    "overlap_sec": 0.42,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 71.95,
+    "end": 72.06,
+    "text": "i",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 81.9,
+    "end": 82.35,
+    "text": "hello",
+    "overlap_sec": 0.45,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 84.525,
+    "end": 94.53,
+    "text": "i'm sarah the project manager and this is our first meeting surprisingly enough okay this is our agenda um",
+    "overlap_sec": 8.325,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 95.68,
+    "end": 115.89,
+    "text": "we will do some stuff get to know each other a bit better to feel more comfortable with each other um then we'll go do tool training talk about the project plan discuss our own ideas and everything um and we've got twenty five minutes to do that as far as i can understand",
+    "overlap_sec": 17.52,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 117.62,
+    "end": 142.025,
+    "text": "now we're developing a remote control which you probably already know um we want it to be original something that s people haven't thought of that's not out in the shops um trendy appealing to a wide market but you know not a hunk of metal and user friendly grannies to kids maybe even pooches should be able to use it",
+    "overlap_sec": 17.7,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 142.61,
+    "end": 147.46,
+    "text": "okay um first is the functional design um this is where we all",
+    "overlap_sec": 2.995,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 147.46,
+    "end": 160.95,
+    "text": "go off and do our individual work um what needs need to be fulfilled by the product um what effect the product has to have and how it's actually going to do that um conceptual design",
+    "overlap_sec": 10.745,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 162.31,
+    "end": 167.8,
+    "text": "what we're thinking how it's gonna go and then the detailed design how we're actually gonna put it into practice and make it work",
+    "overlap_sec": 4.92,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 168.79,
+    "end": 168.88,
+    "text": "okay",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 170.41,
+    "end": 171.52,
+    "text": "okay right",
+    "overlap_sec": 1.095,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 172.06,
+    "end": 173.965,
+    "text": "we're gonna practise with the pens",
+    "overlap_sec": 1.74,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 174.52,
+    "end": 178.69,
+    "text": "and draw our favourite animal on the whiteboard i'll go",
+    "overlap_sec": 4.14,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 179.71,
+    "end": 185.725,
+    "text": "and sum up the characteristics of that animal so",
+    "overlap_sec": 4.815,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 188.28,
+    "end": 188.43,
+    "text": "mm",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 188.83,
+    "end": 192.93,
+    "text": "okay i'll leave space for everyone else um",
+    "overlap_sec": 3.965,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 211.46,
+    "end": 211.97,
+    "text": "that's missing",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 243.22,
+    "end": 244.33,
+    "text": "we're running out of glue",
+    "overlap_sec": 0.945,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 246.945,
+    "end": 250.6,
+    "text": "okay i'm not gonna ask you to guess i'm going to tell you that's supposed to be a tiger",
+    "overlap_sec": 2.68,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 252.48,
+    "end": 252.56,
+    "text": "mm",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 254.53,
+    "end": 255.74,
+    "text": "and i see",
+    "overlap_sec": 1.205,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 256.44,
+    "end": 257.24,
+    "text": "magestic",
+    "overlap_sec": 0.465,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 258.31,
+    "end": 258.64,
+    "text": "mm-hmm",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 259.89,
+    "end": 262.25,
+    "text": "and independent",
+    "overlap_sec": 1.46,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 266.18,
+    "end": 266.97,
+    "text": "and",
+    "overlap_sec": 0.495,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 268.71,
+    "end": 269.06,
+    "text": "pro",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 272.31,
+    "end": 273.88,
+    "text": "now who would like to go",
+    "overlap_sec": 1.54,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 279.18,
+    "end": 279.75,
+    "text": "got",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 285.15,
+    "end": 286.61,
+    "text": "where did this come from",
+    "overlap_sec": 1.445,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 287.57,
+    "end": 288.36,
+    "text": "i think you're a power",
+    "overlap_sec": 0.465,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 290.68,
+    "end": 296.02,
+    "text": "thank you uh maybe you can guess what i'm trying to make",
+    "overlap_sec": 4.425,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 306.38,
+    "end": 307.2,
+    "text": "a kind of dog",
+    "overlap_sec": 0.81,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 309.22,
+    "end": 310.08,
+    "text": "yup",
+    "overlap_sec": 0.72,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 313.47,
+    "end": 314.78,
+    "text": "it's actually sitting",
+    "overlap_sec": 1.31,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 317.59,
+    "end": 317.9,
+    "text": "it's not",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 319.15,
+    "end": 321.86,
+    "text": "okay i see it as one thing it's very supportive",
+    "overlap_sec": 2.55,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 324.13,
+    "end": 332.35,
+    "text": "it's your best friend in your you can talk to a dog it can be a best friend it doesn't discriminate between you based on what you are second it's",
+    "overlap_sec": 7.335,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 333.415,
+    "end": 334.3,
+    "text": "loyal",
+    "overlap_sec": 0.48,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 335.455,
+    "end": 338.44,
+    "text": "and third thing it's got intuition",
+    "overlap_sec": 2.805,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 340.6,
+    "end": 343.67,
+    "text": "means dogs can some sometimes make out between a thief and",
+    "overlap_sec": 3.005,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 345.49,
+    "end": 349.08,
+    "text": "so basically these are the three unique features i think belong to a",
+    "overlap_sec": 3.59,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 351.33,
+    "end": 351.47,
+    "text": "mm",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 353.48,
+    "end": 354.01,
+    "text": "mm",
+    "overlap_sec": 0.52,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 357.37,
+    "end": 359.11,
+    "text": "space at the bottom i'm little",
+    "overlap_sec": 1.74,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 362.29,
+    "end": 364.66,
+    "text": "you guys have chosen the ones i wanted to do",
+    "overlap_sec": 2.35,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 371.445,
+    "end": 373.5,
+    "text": "and also my drawing skill isn't that",
+    "overlap_sec": 1.995,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 375.44,
+    "end": 376.48,
+    "text": "of the work today is",
+    "overlap_sec": 1.04,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 376.88,
+    "end": 378.94,
+    "text": "think it's outstandingly good",
+    "overlap_sec": 2.06,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 379.6,
+    "end": 384.48,
+    "text": "okay now i'm gonna have to change what it was originally gonna be because that looks like a beak now so",
+    "overlap_sec": 4.725,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 391.13,
+    "end": 391.74,
+    "text": "crocodile",
+    "overlap_sec": 0.595,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 393.99,
+    "end": 394.15,
+    "text": "and",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 394.93,
+    "end": 396.27,
+    "text": "a crocodile eight camera",
+    "overlap_sec": 1.34,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 400.21,
+    "end": 403.03,
+    "text": "it was an attempt at a t-rex and then it",
+    "overlap_sec": 2.82,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 403.4,
+    "end": 406.27,
+    "text": "change into a pelican but it can be a curve",
+    "overlap_sec": 2.41,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 420.11,
+    "end": 420.95,
+    "text": "that's lovely",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 422.59,
+    "end": 426.55,
+    "text": "i'll have to think on the spot of uh things that it is um",
+    "overlap_sec": 3.06,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 428.12,
+    "end": 430.22,
+    "text": "uh scary",
+    "overlap_sec": 1.98,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 432.495,
+    "end": 434.37,
+    "text": "a strong",
+    "overlap_sec": 1.86,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 438.74,
+    "end": 439.69,
+    "text": "yeah that's about it and i",
+    "overlap_sec": 0.925,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 443.16,
+    "end": 445.04,
+    "text": "i'm i'm very impressed with your artistic",
+    "overlap_sec": 1.865,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 447.95,
+    "end": 450.44,
+    "text": "oops this is now coming apart let me just put the top",
+    "overlap_sec": 2.49,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 454.0,
+    "end": 456.94,
+    "text": "i hope that clicks in i'll just i'll hold it on okay",
+    "overlap_sec": 2.94,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 457.97,
+    "end": 460.57,
+    "text": "oops oh dear what happened there",
+    "overlap_sec": 1.79,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 461.09,
+    "end": 462.16,
+    "text": "technical help",
+    "overlap_sec": 0.81,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 466.14,
+    "end": 467.31,
+    "text": "day on two-handed",
+    "overlap_sec": 1.095,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 469.58,
+    "end": 470.42,
+    "text": "uh",
+    "overlap_sec": 0.67,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 474.425,
+    "end": 476.645,
+    "text": "again this is off the top of my head i was gonna do a big",
+    "overlap_sec": 2.22,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 478.11,
+    "end": 479.35,
+    "text": "um",
+    "overlap_sec": 0.57,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 481.87,
+    "end": 483.02,
+    "text": "look like what i want it to",
+    "overlap_sec": 1.15,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 488.83,
+    "end": 489.7,
+    "text": "not a vampire bat",
+    "overlap_sec": 0.87,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 492.915,
+    "end": 494.25,
+    "text": "uh and somewhere there's a body",
+    "overlap_sec": 1.335,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 500.47,
+    "end": 501.16,
+    "text": "it's meant to be any",
+    "overlap_sec": 0.69,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 505.0,
+    "end": 510.955,
+    "text": "uh could have been a seagull i never thought of a seagull an eagle um again i'm thinking on my feet goodness",
+    "overlap_sec": 5.945,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 511.495,
+    "end": 514.135,
+    "text": "i suppose they're all so independent i'd put that one down again",
+    "overlap_sec": 2.595,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 515.155,
+    "end": 515.23,
+    "text": "yeah",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 515.77,
+    "end": 516.535,
+    "text": "didn't",
+    "overlap_sec": 0.63,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 517.915,
+    "end": 518.66,
+    "text": "um",
+    "overlap_sec": 0.735,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 519.87,
+    "end": 520.21,
+    "text": "like get a",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 521.37,
+    "end": 523.84,
+    "text": "independent right did you say they're good at",
+    "overlap_sec": 2.47,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 529.215,
+    "end": 531.105,
+    "text": "i'll say they're quite free-spirited",
+    "overlap_sec": 1.77,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 531.885,
+    "end": 533.31,
+    "text": "flying around everywhere",
+    "overlap_sec": 1.32,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 534.3,
+    "end": 534.435,
+    "text": "mm",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 535.59,
+    "end": 536.6,
+    "text": "doing their own thing",
+    "overlap_sec": 1.005,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 541.46,
+    "end": 542.765,
+    "text": "and uh",
+    "overlap_sec": 1.105,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 543.77,
+    "end": 545.06,
+    "text": "birds of prey aren't they oh",
+    "overlap_sec": 1.29,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 546.08,
+    "end": 549.53,
+    "text": "intrepid intrepid",
+    "overlap_sec": 2.67,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 553.66,
+    "end": 553.96,
+    "text": "there we",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 555.26,
+    "end": 556.31,
+    "text": "pen's gonna be okay",
+    "overlap_sec": 1.045,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 558.67,
+    "end": 559.33,
+    "text": "pff",
+    "overlap_sec": 0.58,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 561.11,
+    "end": 561.6,
+    "text": "okay",
+    "overlap_sec": 0.415,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 563.12,
+    "end": 574.84,
+    "text": "that was fine right um finance wise we've got uh selling price at twenty five euros which i don't actually know what that is in pounds at all any",
+    "overlap_sec": 7.14,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 577.66,
+    "end": 580.65,
+    "text": "something like that one point four euro would make a pound",
+    "overlap_sec": 2.465,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 581.55,
+    "end": 582.43,
+    "text": "saying on it",
+    "overlap_sec": 0.48,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 588.385,
+    "end": 590.76,
+    "text": "should we be making notes of this we can just refer to this later",
+    "overlap_sec": 2.28,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 592.39,
+    "end": 593.78,
+    "text": "be able to um pull it up",
+    "overlap_sec": 1.23,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 595.94,
+    "end": 602.81,
+    "text": "they if you wanna get one of those the the ones on the market at the moment they're s they're about twenty pounds anyway",
+    "overlap_sec": 5.5,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 604.35,
+    "end": 605.82,
+    "text": "we yeah we have",
+    "overlap_sec": 1.44,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 609.26,
+    "end": 613.39,
+    "text": "if we want to undercut the price we d or or is it going to make our product look a cheapy cheapy",
+    "overlap_sec": 4.13,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 615.36,
+    "end": 617.18,
+    "text": "cost at twelve fifty",
+    "overlap_sec": 1.68,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 618.36,
+    "end": 618.77,
+    "text": "pretty huge",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 620.12,
+    "end": 621.37,
+    "text": "of the selling price",
+    "overlap_sec": 0.96,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 622.29,
+    "end": 623.59,
+    "text": "by building it",
+    "overlap_sec": 0.765,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 624.26,
+    "end": 629.37,
+    "text": "um and profit aim is fifteen million euros which is uh",
+    "overlap_sec": 3.99,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 630.37,
+    "end": 631.2,
+    "text": "in our first year",
+    "overlap_sec": 0.81,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 631.29,
+    "end": 635.04,
+    "text": "y yes um yeah i presume",
+    "overlap_sec": 0.96,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 638.1,
+    "end": 644.61,
+    "text": "you've got market range international and you did say earlier it's got to be um accessible and usable by sort of all age",
+    "overlap_sec": 6.51,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 646.17,
+    "end": 649.02,
+    "text": "we're not focusing on business market any particular thing",
+    "overlap_sec": 2.85,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 650.34,
+    "end": 651.49,
+    "text": "everyone okay",
+    "overlap_sec": 1.135,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 655.64,
+    "end": 661.1,
+    "text": "i don't think we have to i don't think it's a case of worrying about different languages and things like",
+    "overlap_sec": 5.355,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 662.22,
+    "end": 666.38,
+    "text": "um making that key point just that it's going to be in the international market",
+    "overlap_sec": 2.955,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 667.48,
+    "end": 670.24,
+    "text": "america things like that okay",
+    "overlap_sec": 1.665,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 675.2,
+    "end": 687.19,
+    "text": "what are your experiences with remote controls i mean i've got we got um we had three videos a t.v. and a sort of amp thing",
+    "overlap_sec": 7.83,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 688.53,
+    "end": 690.21,
+    "text": "we got one of the universal remote",
+    "overlap_sec": 1.65,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 692.22,
+    "end": 700.56,
+    "text": "program each of your things into but that kept losing the signals so we'd have to reprogram it every now and again i think it was quite cheapy as",
+    "overlap_sec": 7.575,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 701.92,
+    "end": 704.72,
+    "text": "had something to do with it but that was quite good the fact that you could",
+    "overlap_sec": 2.52,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 705.18,
+    "end": 705.84,
+    "text": "you saw the",
+    "overlap_sec": 0.63,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 707.2,
+    "end": 707.96,
+    "text": "remote controls",
+    "overlap_sec": 0.705,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 709.16,
+    "end": 710.93,
+    "text": "you want to integrate everything into one like",
+    "overlap_sec": 1.665,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 713.61,
+    "end": 726.93,
+    "text": "has only been been given the remote control with the object i buy not doing any tampering with it in programming using it to program t-v er uh uh videos and things but basically on off volume up and down channel one two th that basic",
+    "overlap_sec": 13.32,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 728.17,
+    "end": 729.34,
+    "text": "could go any further with it",
+    "overlap_sec": 1.17,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 730.51,
+    "end": 734.72,
+    "text": "than that so i suppose it's got to be something usable by someone like me as",
+    "overlap_sec": 4.205,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 736.11,
+    "end": 736.77,
+    "text": "main stuff",
+    "overlap_sec": 0.615,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 738.69,
+    "end": 746.05,
+    "text": "and you don't want to i hate i hate looking at a control and seeing a million tiny little buttons with tiny little",
+    "overlap_sec": 7.33,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 746.84,
+    "end": 747.54,
+    "text": "the old day and",
+    "overlap_sec": 0.69,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 748.67,
+    "end": 749.8,
+    "text": "sitting there searching for the",
+    "overlap_sec": 1.13,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 751.8,
+    "end": 752.11,
+    "text": "you don't",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 753.44,
+    "end": 755.01,
+    "text": "symbols you're meant to understand that you",
+    "overlap_sec": 1.5,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 756.2,
+    "end": 757.04,
+    "text": "so multi-upric",
+    "overlap_sec": 0.625,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 759.07,
+    "end": 768.26,
+    "text": "when you've got the main things on the front of it and a section opens up or something to the other functions when you can do sound or",
+    "overlap_sec": 8.4,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 769.13,
+    "end": 771.97,
+    "text": "of recording things like that inside",
+    "overlap_sec": 1.77,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 772.83,
+    "end": 775.51,
+    "text": "'cause it doesn't make when you pick it up it doesn't make it really complicated",
+    "overlap_sec": 2.475,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 776.45,
+    "end": 777.1,
+    "text": "it's",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 780.11,
+    "end": 784.16,
+    "text": "it just raises a point i wonder what our design people think but you know on a mobile",
+    "overlap_sec": 4.05,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 785.29,
+    "end": 787.04,
+    "text": "can press the key and it gives you a menu",
+    "overlap_sec": 1.73,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 788.22,
+    "end": 792.14,
+    "text": "i wonder if incorporating that into the design of a remote control might be",
+    "overlap_sec": 3.92,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 792.62,
+    "end": 792.88,
+    "text": "you've got",
+    "overlap_sec": 0.26,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 794.85,
+    "end": 803.07,
+    "text": "i was thinking on the same lines you instead of having too many b buttons and make it complicated for the user m maybe have an l-c-d display or something like that like a",
+    "overlap_sec": 8.16,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 806.06,
+    "end": 810.65,
+    "text": "and if it's somewhat similar to what you have on mobile phone people might find it easier to browse and navigate",
+    "overlap_sec": 4.53,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 811.8,
+    "end": 812.03,
+    "text": "maybe",
+    "overlap_sec": 0.215,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 812.35,
+    "end": 814.99,
+    "text": "what about the older generation what about granny and granddads",
+    "overlap_sec": 2.375,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 818.96,
+    "end": 819.84,
+    "text": "a little bit of fun",
+    "overlap_sec": 0.88,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 820.96,
+    "end": 821.28,
+    "text": "even",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 823.82,
+    "end": 825.96,
+    "text": "can he programme his remote control or is he",
+    "overlap_sec": 2.14,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 826.45,
+    "end": 827.97,
+    "text": "that too",
+    "overlap_sec": 0.78,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 828.12,
+    "end": 829.13,
+    "text": "i don't think they take",
+    "overlap_sec": 1.01,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 831.53,
+    "end": 832.84,
+    "text": "me using teletext",
+    "overlap_sec": 1.12,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 834.655,
+    "end": 838.39,
+    "text": "so that's the problem regardless of of any design modifications you you come up",
+    "overlap_sec": 3.7,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 839.3,
+    "end": 840.83,
+    "text": "that's gonna be a problem anyway with the order",
+    "overlap_sec": 1.52,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 844.88,
+    "end": 849.58,
+    "text": "it just needs to be as long as it's all self intuitive and you can you can work out",
+    "overlap_sec": 4.12,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 850.995,
+    "end": 861.94,
+    "text": "why everything's doing because i mean menus on sort of nee phones now they're sort of got all these pictures and stuff which makes it fairly obvious what you're trying to do",
+    "overlap_sec": 9.79,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 862.33,
+    "end": 862.76,
+    "text": "mm",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 863.21,
+    "end": 863.53,
+    "text": "mm-hmm",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 864.3,
+    "end": 864.37,
+    "text": "it",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 866.26,
+    "end": 868.78,
+    "text": "i don't like the you know the new phones that kind of got a",
+    "overlap_sec": 2.485,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 870.77,
+    "end": 871.74,
+    "text": "running system",
+    "overlap_sec": 0.94,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 872.2,
+    "end": 872.59,
+    "text": "mm-hmm",
+    "overlap_sec": 0.37,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 872.95,
+    "end": 878.36,
+    "text": "i find it really confusing i kept getting lost in the phone i d i have not got a new one but i",
+    "overlap_sec": 4.84,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 878.85,
+    "end": 883.24,
+    "text": "go a new one and i was trying to do things with it and i just kept getting lost but",
+    "overlap_sec": 4.23,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 884.38,
+    "end": 885.17,
+    "text": "that's just me",
+    "overlap_sec": 0.755,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 885.18,
+    "end": 893.4,
+    "text": "yeah i don't i don't know how for twenty five or twelve euros fifty how much of a excellent screen you could",
+    "overlap_sec": 6.57,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 894.39,
+    "end": 895.34,
+    "text": "have to sort",
+    "overlap_sec": 0.66,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 895.9,
+    "end": 898.36,
+    "text": "to um black and white l c d thing",
+    "overlap_sec": 2.46,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 899.41,
+    "end": 904.41,
+    "text": "look th for the older generation you could have like an extra button that you press for large print like you do in large print",
+    "overlap_sec": 5.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 908.3,
+    "end": 911.66,
+    "text": "it displays less on the screen but as long as they can read it that's the main thing",
+    "overlap_sec": 3.36,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 911.86,
+    "end": 912.35,
+    "text": "yeah",
+    "overlap_sec": 0.41,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 913.69,
+    "end": 923.22,
+    "text": "or what about kind of a dual function in that you've got the basic buttons just for your play volume program",
+    "overlap_sec": 7.895,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 924.28,
+    "end": 930.715,
+    "text": "and also and then a menu to go into with obvious pictures obvious symbols",
+    "overlap_sec": 5.34,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 931.72,
+    "end": 932.29,
+    "text": "that's where you",
+    "overlap_sec": 0.55,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 933.87,
+    "end": 934.57,
+    "text": "and things like",
+    "overlap_sec": 0.51,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 935.18,
+    "end": 945.35,
+    "text": "the other thing is just t tacking into mobile phone design features again you could have a flip-top remote control so that when you flip over the top your screen is you can have a bigger screen",
+    "overlap_sec": 10.165,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 946.72,
+    "end": 947.56,
+    "text": "over",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 948.48,
+    "end": 948.53,
+    "text": "i",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 953.06,
+    "end": 954.75,
+    "text": "save a bit of space and it",
+    "overlap_sec": 1.675,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 955.34,
+    "end": 956.02,
+    "text": "bulky it might",
+    "overlap_sec": 0.67,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 3",
+    "start": 958.65,
+    "end": 959.24,
+    "text": "implications",
+    "overlap_sec": 0.51,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 960.42,
+    "end": 964.54,
+    "text": "we need to make it look as fashionable and stylish as a mobile phone it can still be lightweight",
+    "overlap_sec": 4.12,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 965.6,
+    "end": 965.74,
+    "text": "you",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 966.63,
+    "end": 968.31,
+    "text": "that's easily moulded and",
+    "overlap_sec": 1.125,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 969.5,
+    "end": 970.54,
+    "text": "i'm trading on your territory",
+    "overlap_sec": 1.04,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 972.92,
+    "end": 979.94,
+    "text": "um right okay we've got half an hour before the next meeting so we're all gonna go off and do our individual things um",
+    "overlap_sec": 6.33,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 981.2,
+    "end": 984.69,
+    "text": "i think that's probably about it and then we'll come back and lose",
+    "overlap_sec": 2.71,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 989.74,
+    "end": 990.97,
+    "text": "just a quick thing",
+    "overlap_sec": 1.165,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 991.65,
+    "end": 992.385,
+    "text": "um",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 992.985,
+    "end": 1004.27,
+    "text": "uh what you were saying about the it doesn't doesn't need to be fashionable the so if i i had a quick look at the company website and it's like the the uh we put the fashion into",
+    "overlap_sec": 10.46,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 1006.5,
+    "end": 1006.86,
+    "text": "thing",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 1007.51,
+    "end": 1008.83,
+    "text": "designed thing might be",
+    "overlap_sec": 1.285,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 4",
+    "start": 1011.41,
+    "end": 1013.54,
+    "text": "still have plastic in it look",
+    "overlap_sec": 1.39,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 1014.73,
+    "end": 1018.43,
+    "text": "yeah i mean it doesn't have to be that you know th that was my main",
+    "overlap_sec": 3.695,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 1018.97,
+    "end": 1019.96,
+    "text": "to use metal i don't know if",
+    "overlap_sec": 0.99,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 1020.54,
+    "end": 1021.8,
+    "text": "does make it cheaper i presume it",
+    "overlap_sec": 1.245,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 1024.1,
+    "end": 1024.41,
+    "text": "yeah",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 1025.04,
+    "end": 1032.59,
+    "text": "i mean the sky remote controls and everything they're kind of moulded and look a bit different and the telly west remote controls are silver plastic",
+    "overlap_sec": 6.905,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 1033.6,
+    "end": 1037.12,
+    "text": "looks a bit smarter so yeah i guess that's definitely",
+    "overlap_sec": 1.665,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 1038.65,
+    "end": 1041.56,
+    "text": "okay so let's break it up there",
+    "overlap_sec": 1.31,
+    "language": "en"
+  },
+  {
+    "speaker": "Unknown",
+    "start": 1042.19,
+    "end": 1042.3,
+    "text": "okay",
+    "overlap_sec": 0.0,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 1043.51,
+    "end": 1044.16,
+    "text": "you in half an hour",
+    "overlap_sec": 0.64,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 1",
+    "start": 1046.42,
+    "end": 1047.56,
+    "text": "do we go back to our",
+    "overlap_sec": 1.105,
+    "language": "en"
+  },
+  {
+    "speaker": "Speaker 2",
+    "start": 1048.64,
+    "end": 1049.04,
+    "text": "yeah",
+    "overlap_sec": 0.4,
+    "language": "en"
+  }
+]
