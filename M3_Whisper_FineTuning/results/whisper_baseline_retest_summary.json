@@ -1,0 +1,12 @@
+{
+  "model": "whisper_baseline_retest",
+  "num_test_clips": 2804,
+  "mean_WER": 0.46606215442537224,
+  "median_WER": 0.3333333333333333,
+  "corpus_WER": 0.29812321619050364,
+  "total_processing_time_sec": 896.3516034520289,
+  "mean_processing_time_sec_per_clip": 0.31966890280029564,
+  "total_transcript_segments": 3147,
+  "vad_fallback_count": 3,
+  "gpu": "Tesla T4"
+}
